@@ -8,6 +8,7 @@ identifier into `assets/js/config.js`. While a value is empty, that tool does no
 | Value in `assets/js/config.js` | Where it comes from | What it switches on |
 |---|---|---|
 | `web3formsKey` | web3forms.com → enter the inbox that should receive leads → the key arrives by email | Emails every lead to that inbox (free tier: 250 a month) |
+| `bookingUrl` | Your booking page (Cal.com, Calendly or Google Calendar appointment schedule) → copy the public link (`https://…`). Set to `https://cal.com/d7tec/intro`: a free Cal.com account under the Pop Media Google sign-in, username `d7tec`, event "D7Tec intro call" (30 minutes, Cal Video, Mon–Fri 9:00–17:00 Asia/Jerusalem). No calendar is connected yet, so Cal.com does not see existing meetings; connect one under Settings → Calendars | A "Book a call" button under the form right after a lead is sent |
 | `ga4Id` | Google Analytics → Admin → Data streams → Web → Measurement ID (`G-…`) | Google Analytics 4 |
 | `firebase` | Firebase console → Project settings → Your apps → Web app → config object | Firebase Analytics (then leave `ga4Id` empty, or set it to the same `measurementId`). Off today: the Google tag does the measuring. If it is ever switched on, add Firebase back to the cookie banner, `privacy.html`, `cookies.html` and the translations |
 | `googleAds.id`, `googleAds.leadLabel` | Google Ads → Goals → Conversions → new "Submit lead form" action → "Use Google tag" → `AW-…/label` | Google Ads lead conversion with enhanced conversions |
@@ -60,10 +61,39 @@ Every event also carries `lp_variant` when a `?focus=` headline variant is activ
 
 After the first data arrives, in GA4:
 
-1. Admin → Events → mark **`generate_lead`** as a key event.
-2. Admin → Custom definitions → register `stage`, `package`, `cta_location`, `section_id`, `lp_variant`, `field` as event-scoped dimensions.
+1. Admin → Events → mark **`generate_lead`** as a key event. Done on 2026-12-09; key-event counts start
+   from that day.
+2. Admin → Custom definitions → event-scoped dimensions. Registered on 2026-12-09 in the "D7Tec Website" property:
+   `stage`, `package`, `cta_location`, `cta_text`, `section_id`, `percent`, `field`, `reason`, `trigger`,
+   `lp_variant`, `link_text`, `feature`. A dimension only holds data from the day it was registered, so
+   register any new event parameter here before a report needs it.
 3. Admin → Data streams → Enhanced measurement: leave "Form interactions" off (the form is tracked above).
-4. Link GA4 to Google Ads and to Search Console (Admin → Product links).
+4. Link GA4 to Google Ads (Admin → Product links). Done on 2026-12-09: the property is linked to the
+   Google Ads account "Pop Media mcc" (255-281-6796), the one that holds the website "Lead form"
+   conversion, with personalized advertising and auto-tagging on. Ads cost and click data reach GA4 up to
+   a day after the link, and only once campaigns run.
+5. Link GA4 to Search Console (Admin → Product links). Not done yet.
+
+Dashboard: "D7Tec Website Dashboard" in Data Studio (formerly Looker Studio), owned by the Pop Media
+Google account and private until shared from its Share button:
+<https://datastudio.google.com/reporting/0cfcdee8-4a52-4b97-8836-8a169548a344>. Seven pages, all on the
+GA4 property:
+
+- Overview: users, sessions, views, key events, source, country, device, language.
+- Lead funnel: form opens to confirmed leads, errors by field, blocked or failed sends, open trigger.
+- Engagement: CTA clicks, sections seen, scroll depth, stage and package choices.
+- Booking: `booking_offer` and `booking_click` by stage.
+- Acquisition: source / medium and campaign, landing page, channel group, each with sessions and key
+  events. Google Ads traffic shows as `google / cpc`.
+- Heatmaps: day of week by hour, page path and page section as heatmap tables, plus a link to the Clarity
+  heatmaps. Click and scroll heatmaps and recordings cannot be pulled into Data Studio; they stay in the
+  Clarity dashboard (project `zpt34dryeq`).
+- Google Ads: impressions, clicks, cost and cost per click by campaign, ad group and keyword, next to
+  sessions and key events. These come through the GA4 link, so there is no separate Google Ads data
+  source. GA4 only returns the Ads metrics together with a "Session Google Ads ..." dimension, which is
+  why this page has tables and no scorecards.
+
+Each event table filters on the event name, so a new event needs its own table or a wider filter.
 
 Conversion after a form is sent: `generate_lead` (GA4) plus a Google Ads `conversion` event with
 `transaction_id = lead_id` (deduplication) and the hashed email for enhanced conversions. The Ads

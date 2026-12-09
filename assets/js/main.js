@@ -221,6 +221,20 @@ const packName = $('b', formPack);
 const DRAFT_KEY = 'd7_draft', DRAFT_DAYS = 14, SENT_KEY = 'd7_sent';
 let openedAt = 0, human = 0, started = false, sending = false, seen = false, trigger = 'scroll';
 
+/* After a lead is sent, offer a calendar slot straight away. Off until CONFIG.bookingUrl is set. */
+const book = $('#formBook'), bookLink = $('#formBookLink');
+const bookingOn = /^https:\/\/\S+$/.test(CONFIG.bookingUrl || '');
+let bookStage = '';
+if (bookingOn) {
+  bookLink.href = CONFIG.bookingUrl;
+  bookLink.addEventListener('click', () => track('booking_click', { stage: bookStage || '(none)' }));
+}
+function offerBooking(on, stage) {
+  bookStage = stage || '';
+  book.hidden = !(on && bookingOn);
+  if (!book.hidden) { replay(book, 'is-new'); track('booking_offer', { stage: bookStage || '(none)' }); }
+}
+
 function say(text, kind) {
   msg.textContent = text;
   msg.className = 'form-msg ' + (kind || '');
@@ -316,6 +330,7 @@ form.addEventListener('submit', async e => {
   if (sending) return;
   formSeen();
   const em = ctEmail.value.trim(), ln = ctLink.value.trim(), stage = ctStage.value, pack = packInput.value;
+  offerBooking(false);
   const fail = (input, field, text) => { mark(input, true); say(text, 'err'); input.focus(); track('lead_form_error', { field }); };
   if (!emailOK(em)) return fail(ctEmail, 'email', t('Add your work email so a Growth Lead can reply.'));
   if (!ln && !linkOptional()) return fail(ctLink, 'game_link', t('Add a link to your game. Not in a store yet? Pick Pre-launch as the stage.'));
@@ -329,7 +344,7 @@ form.addEventListener('submit', async e => {
   /* soft signals: filled faster than a person can, or without touching the form. Ask for one more press. */
   if (performance.now() - openedAt < 2500 || human < 2) { track('lead_form_blocked', { reason: 'too_fast' }); say(t('That was quick. Give it a second and press send again.')); return; }
   const recent = (store.get(SENT_KEY) || []).filter(ts => Date.now() - ts < 36e5);
-  if (recent.length >= 3) { say(t('We already have your message. A Growth Lead will reply within 24 hours.'), 'ok'); return; }
+  if (recent.length >= 3) { say(t('We already have your message. A Growth Lead will reply within 24 hours.'), 'ok'); offerBooking(true, stage); return; }
 
   const btn = $('.ct-send', form);
   if (!/^[0-9a-f-]{36}$/i.test(CONFIG.web3formsKey)) { say(t('Sending is being connected right now. Please try again shortly.'), 'err'); track('lead_form_fail', { reason: 'not_configured' }); return; }
@@ -357,6 +372,7 @@ form.addEventListener('submit', async e => {
     const data = await res.json().catch(() => ({}));
     if (!res.ok || data.success === false) throw new Error('send failed');
     say(okText, 'ok');
+    offerBooking(true, stage);
     trackLead({ leadId, stage, pack, email: em });
     store.set(SENT_KEY, recent.concat(Date.now()));
     clearDraft(); form.reset(); syncLink(); setPack('');

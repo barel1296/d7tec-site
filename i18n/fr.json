@@ -427,5 +427,7 @@
  "This form needs JavaScript to send. Turn it on in your browser and reload the page.": "Ce formulaire a besoin de JavaScript pour être envoyé. Activez-le dans votre navigateur, puis rechargez la page.",
  "Game link (optional)": "Lien du jeu (facultatif)",
  "Not in a store yet? Skip this.": "Pas de store ? Laissez vide.",
- "Add a link to your game. Not in a store yet? Pick Pre-launch as the stage.": "Ajoutez un lien vers votre jeu. Pas encore sur un store ? Choisissez la phase « Pré-lancement »."
+ "Add a link to your game. Not in a store yet? Pick Pre-launch as the stage.": "Ajoutez un lien vers votre jeu. Pas encore sur un store ? Choisissez la phase « Pré-lancement ».",
+ "Skip the wait: pick a time for a call now.": "Sans attendre : choisissez dès maintenant un créneau pour un appel.",
+ "Book a call": "Réserver un appel"
 }

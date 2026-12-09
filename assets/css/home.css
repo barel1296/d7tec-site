@@ -295,6 +295,8 @@ html:not(.js) .form{display:none}
 .form-msg:empty{display:none}
 .form-msg.err{color:#F0A29B}
 .form-msg.ok{color:var(--blue-k)}
+.form-book{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;font-size:.9375rem}
+.form-book[hidden]{display:none}
 .form-note{font-size:.875rem;color:var(--grey-k)}
 .form-note a{color:var(--blue-k);text-decoration:underline;text-underline-offset:.2em}
 
@@ -472,7 +474,7 @@ html:not(.js) .form{display:none}
   .lb-name.is-swap{animation:swap var(--t1) var(--ease-out)}
   .menu[open] ul{transform-origin:100% 0;animation:menu-in var(--t1) var(--ease-out)}
   .field.is-nudge{animation:nudge .32s var(--ease)}
-  .form-msg.is-new{animation:rise-in var(--t1) var(--ease-out)}
+  .form-msg.is-new,.form-book.is-new{animation:rise-in var(--t1) var(--ease-out)}
   .fine li:target{animation:mark 1.6s var(--ease)}
   @keyframes swap{from{opacity:0;transform:translateY(calc(var(--d,1)*.55em))}}
   @keyframes nudge{20%{transform:translateX(-6px)}50%{transform:translateX(5px)}80%{transform:translateX(-2px)}}

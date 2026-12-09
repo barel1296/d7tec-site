@@ -24,6 +24,10 @@ export const CONFIG = {
   /* Web3Forms access key: emails each lead to the inbox the key was created for */
   web3formsKey: '31fddfdf-ea3c-415b-9b39-ead2e3fcdfea',
 
+  /* Booking page (Cal.com, Calendly, Google Calendar…): full https:// link. When set, the form
+     offers a calendar slot right after a lead is sent. */
+  bookingUrl: 'https://cal.com/d7tec/intro',
+
   /* Cookie consent: bump `version` whenever the list of tools or purposes changes (re-asks everyone) */
   consent: { version: 1, maxAgeDays: 180 }
 };
