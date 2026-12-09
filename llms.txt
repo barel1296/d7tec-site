@@ -1,0 +1,41 @@
+# D7Tec
+
+> D7Tec is a mobile game growth studio. It scales mobile games with growth strategy, user acquisition (UA), ad creative, app store optimization (ASO) and analytics, from soft launch to profitable scale. Teams in Tel Aviv and Warsaw.
+
+Key facts:
+
+- Who it is for: mobile game studios and publishers at any of four stages: pre-launch, soft launch, scale, live ops.
+- How it works: a dedicated squad (Growth Lead, UA Manager, Creative Strategist, Creative Team, Data Analyst) instead of an account manager, running "The Scale Loop": Measure, Learn, Create, Acquire, Optimize, Scale.
+- Where it buys media: Meta, Google Ads, TikTok, Apple Ads, Unity, Snapchat, AppLovin, Moloco, Mintegral, ironSource, Liftoff.
+- House rules: the client owns the ad accounts, the MMP and the raw data; the fee is invoiced separately and media is never marked up; no ROAS promises before the data has been audited; the seniors who pitch run the account; every case study states its baseline, time window and measurement method.
+- Packages are scoped with a Growth Lead; prices are not published on the site.
+- Languages: English, Russian (/ru/), French (/fr/), German (/de/), Spanish (/es/).
+- The "UA control room" at the top of the home page shows a sample account, not a live client.
+
+## Services
+
+- [Growth Strategy](https://www.d7tec.com/#pillars): go-to-market, market analysis, unit economics, forecasting.
+- [User Acquisition](https://www.d7tec.com/#pillars): Meta, Google, TikTok, AppLovin, Unity, Apple Ads and DSPs.
+- [Creative Lab](https://www.d7tec.com/#pillars): video, UGC, playable ads, AI-assisted concepts, creative testing.
+- [App Store Growth](https://www.d7tec.com/#pillars): ASO, custom product pages (CPP), store testing, localization.
+- [Analytics & Attribution](https://www.d7tec.com/#pillars): AppsFlyer / Adjust, SKAN, dashboards, cohort economics.
+- [Monetization & Retention](https://www.d7tec.com/#pillars): IAP, ads, LTV, retention, re-engagement.
+
+## Packages
+
+- [Packages](https://www.d7tec.com/#packages): Startup pack (account setup, creative production, UA, ASO and SMM for a launch), Creative sprint (30+ concepts and 120+ variants a month), ASO & CPP program (keywords, metadata, screenshots, custom product pages, 30+ locales), Managed UA (the client owns the ad accounts, the fee is invoiced separately) and Full funnel (UA, creative, ASO and measurement with one squad).
+
+## How D7Tec works
+
+- [Stages](https://www.d7tec.com/#how): what is done at pre-launch, soft launch, scale and live ops.
+- [Why D7Tec](https://www.d7tec.com/#why): creative testing volume, cohort-level reporting, squad model.
+
+## Contact
+
+- [Talk to a Growth Lead](https://www.d7tec.com/#contact): send a work email, a link to the game and its stage. A Growth Lead replies within 24 hours.
+
+## Optional
+
+- [Privacy policy](https://www.d7tec.com/privacy.html)
+- [Cookie policy](https://www.d7tec.com/cookies.html)
+- [Accessibility statement](https://www.d7tec.com/accessibility.html)

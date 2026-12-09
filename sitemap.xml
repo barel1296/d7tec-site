@@ -1,4 +1,143 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.d7tec.com/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://www.d7tec.com/</loc><lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.d7tec.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.d7tec.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.d7tec.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.d7tec.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.d7tec.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.d7tec.com/"/></url>
+  <url><loc>https://www.d7tec.com/ru/</loc><lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.d7tec.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.d7tec.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.d7tec.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.d7tec.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.d7tec.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.d7tec.com/"/></url>
+  <url><loc>https://www.d7tec.com/fr/</loc><lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.d7tec.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.d7tec.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.d7tec.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.d7tec.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.d7tec.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.d7tec.com/"/></url>
+  <url><loc>https://www.d7tec.com/de/</loc><lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.d7tec.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.d7tec.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.d7tec.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.d7tec.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.d7tec.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.d7tec.com/"/></url>
+  <url><loc>https://www.d7tec.com/es/</loc><lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.d7tec.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.d7tec.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.d7tec.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.d7tec.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.d7tec.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.d7tec.com/"/></url>
+  <url><loc>https://www.d7tec.com/privacy.html</loc><lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.d7tec.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.d7tec.com/ru/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.d7tec.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.d7tec.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.d7tec.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.d7tec.com/privacy.html"/></url>
+  <url><loc>https://www.d7tec.com/ru/privacy.html</loc><lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.d7tec.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.d7tec.com/ru/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.d7tec.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.d7tec.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.d7tec.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.d7tec.com/privacy.html"/></url>
+  <url><loc>https://www.d7tec.com/fr/privacy.html</loc><lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.d7tec.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.d7tec.com/ru/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.d7tec.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.d7tec.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.d7tec.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.d7tec.com/privacy.html"/></url>
+  <url><loc>https://www.d7tec.com/de/privacy.html</loc><lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.d7tec.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.d7tec.com/ru/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.d7tec.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.d7tec.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.d7tec.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.d7tec.com/privacy.html"/></url>
+  <url><loc>https://www.d7tec.com/es/privacy.html</loc><lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.d7tec.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.d7tec.com/ru/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.d7tec.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.d7tec.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.d7tec.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.d7tec.com/privacy.html"/></url>
+  <url><loc>https://www.d7tec.com/cookies.html</loc><lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.d7tec.com/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.d7tec.com/ru/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.d7tec.com/fr/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.d7tec.com/de/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.d7tec.com/es/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.d7tec.com/cookies.html"/></url>
+  <url><loc>https://www.d7tec.com/ru/cookies.html</loc><lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.d7tec.com/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.d7tec.com/ru/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.d7tec.com/fr/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.d7tec.com/de/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.d7tec.com/es/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.d7tec.com/cookies.html"/></url>
+  <url><loc>https://www.d7tec.com/fr/cookies.html</loc><lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.d7tec.com/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.d7tec.com/ru/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.d7tec.com/fr/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.d7tec.com/de/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.d7tec.com/es/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.d7tec.com/cookies.html"/></url>
+  <url><loc>https://www.d7tec.com/de/cookies.html</loc><lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.d7tec.com/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.d7tec.com/ru/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.d7tec.com/fr/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.d7tec.com/de/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.d7tec.com/es/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.d7tec.com/cookies.html"/></url>
+  <url><loc>https://www.d7tec.com/es/cookies.html</loc><lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.d7tec.com/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.d7tec.com/ru/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.d7tec.com/fr/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.d7tec.com/de/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.d7tec.com/es/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.d7tec.com/cookies.html"/></url>
+  <url><loc>https://www.d7tec.com/accessibility.html</loc><lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.d7tec.com/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.d7tec.com/ru/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.d7tec.com/fr/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.d7tec.com/de/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.d7tec.com/es/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.d7tec.com/accessibility.html"/></url>
+  <url><loc>https://www.d7tec.com/ru/accessibility.html</loc><lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.d7tec.com/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.d7tec.com/ru/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.d7tec.com/fr/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.d7tec.com/de/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.d7tec.com/es/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.d7tec.com/accessibility.html"/></url>
+  <url><loc>https://www.d7tec.com/fr/accessibility.html</loc><lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.d7tec.com/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.d7tec.com/ru/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.d7tec.com/fr/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.d7tec.com/de/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.d7tec.com/es/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.d7tec.com/accessibility.html"/></url>
+  <url><loc>https://www.d7tec.com/de/accessibility.html</loc><lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.d7tec.com/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.d7tec.com/ru/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.d7tec.com/fr/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.d7tec.com/de/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.d7tec.com/es/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.d7tec.com/accessibility.html"/></url>
+  <url><loc>https://www.d7tec.com/es/accessibility.html</loc><lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.d7tec.com/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.d7tec.com/ru/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.d7tec.com/fr/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.d7tec.com/de/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.d7tec.com/es/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.d7tec.com/accessibility.html"/></url>
 </urlset>

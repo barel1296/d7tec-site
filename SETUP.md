@@ -1,0 +1,190 @@
+# D7Tec site: setup and tracking map
+
+Static site, no build step. Everything that needs an account is switched on by pasting a public
+identifier into `assets/js/config.js`. While a value is empty, that tool does nothing.
+
+## 1. Values to fill in
+
+| Value in `assets/js/config.js` | Where it comes from | What it switches on |
+|---|---|---|
+| `web3formsKey` | web3forms.com → enter the inbox that should receive leads → the key arrives by email | Emails every lead to that inbox (free tier: 250 a month) |
+| `ga4Id` | Google Analytics → Admin → Data streams → Web → Measurement ID (`G-…`) | Google Analytics 4 |
+| `firebase` | Firebase console → Project settings → Your apps → Web app → config object | Firebase Analytics (then leave `ga4Id` empty, or set it to the same `measurementId`). Off today: the Google tag does the measuring. If it is ever switched on, add Firebase back to the cookie banner, `privacy.html`, `cookies.html` and the translations |
+| `googleAds.id`, `googleAds.leadLabel` | Google Ads → Goals → Conversions → new "Submit lead form" action → "Use Google tag" → `AW-…/label` | Google Ads lead conversion with enhanced conversions |
+| `clarityId` | clarity.microsoft.com → new project → Settings → Setup → project ID | Heatmaps and session recordings |
+
+Also one line in `index.html` `<head>`: the Search Console verification tag (see section 6).
+
+None of these are secrets. Real secrets (service-account JSON, private API keys, passwords) must
+never be committed to this repository: a static site has nowhere to hide them.
+
+## 2. Cookie consent
+
+- Google Consent Mode v2, basic implementation: everything optional is `denied` by default and
+  no Google, Firebase or Clarity script is requested until the visitor opts in.
+- Banner: Reject all / Accept all / Customize (Analytics, Marketing), equal weight, nothing pre-ticked.
+- Choice stored in `localStorage` as `d7_consent`, re-asked after 180 days or when
+  `CONFIG.consent.version` is bumped. Bump it whenever a tool or purpose is added.
+- "Cookie settings" in the footer reopens it. Withdrawing consent deletes the first-party cookies and reloads.
+- Global Privacy Control: marketing stays off unless switched on by hand.
+- `cookies.html` lists every cookie. Keep that table in step with `config.js`.
+
+## 3. Event map (the Google tag)
+
+All events go through `track()` in `assets/js/analytics.js` → `gtag('event', …)` → GA4 / Firebase,
+and the event name is mirrored to Clarity. Add `?debug_tracking=1` to the URL to log each event to the console.
+
+| Event | Fires when | Parameters |
+|---|---|---|
+| `page_view` | Page load (automatic) | standard |
+| `section_view` | A section crosses the middle of the screen, once per page view | `section_id`, `section_index` |
+| `scroll_depth` | 25 / 50 / 75% scrolled (90% is GA4's own `scroll`) | `percent` |
+| `nav_click` | Top bar, phone menu or chapter bar link | `link_text`, `link_target` |
+| `cta_click` | Any button-style link or the logo | `cta_text`, `cta_location`, `cta_target` |
+| `stage_tab` | A stage tab (Pre-launch, Soft launch, Scale, Live ops) is chosen | `stage` |
+| `stage_select` | "I'm in soft launch" and the other stage links | `stage`, `cta_location` |
+| `package_select` | Any package button | `package`, `cta_location` |
+| `case_study_click` | "See exactly how we did it" under the results | `cta_location` |
+| `footer_click` | Footer link | `link_text` |
+| `lead_form_open` | The form is first reached: scrolled into view, or opened from a button | `trigger` (`scroll`, `cta`, `stage`, `package`, `draft_restored`) |
+| `lead_form_start` | First focus in a field | none |
+| `lead_form_error` | Validation stops a send | `field` |
+| `lead_form_blocked` | A bot check stops a send | `reason` |
+| `lead_form_submit` | A valid form starts sending | `stage`, `package` |
+| **`generate_lead`** | Web3Forms confirms delivery | `lead_id`, `form_id`, `stage`, `package`, `value`, `currency` |
+| `lead_form_fail` | Delivery failed | `reason` |
+| `lead_draft_restored` | A saved draft was put back | none |
+| `a11y_menu_open`, `a11y_change` | Accessibility menu | `feature`, `state` |
+
+Every event also carries `lp_variant` when a `?focus=` headline variant is active (section 5).
+
+After the first data arrives, in GA4:
+
+1. Admin → Events → mark **`generate_lead`** as a key event.
+2. Admin → Custom definitions → register `stage`, `package`, `cta_location`, `section_id`, `lp_variant`, `field` as event-scoped dimensions.
+3. Admin → Data streams → Enhanced measurement: leave "Form interactions" off (the form is tracked above).
+4. Link GA4 to Google Ads and to Search Console (Admin → Product links).
+
+Conversion after a form is sent: `generate_lead` (GA4) plus a Google Ads `conversion` event with
+`transaction_id = lead_id` (deduplication) and the hashed email for enhanced conversions. The Ads
+event fires only with marketing consent. The same `lead_id` is in the lead email, so offline
+conversions (qualified lead, signed client) can be imported later against it.
+
+## 4. Lead form
+
+- Delivery: Web3Forms → email. Each email includes the stage, package, `lead_id`, landing page,
+  referrer and any `utm_*` / click id the visitor arrived with.
+- Draft autosave: fields are saved to `localStorage` (`d7_draft`) 0.4 s after typing stops, restored
+  on the next visit for 14 days, cleared on send.
+- Bot blocking without a CAPTCHA: two hidden trap fields, a minimum fill time of 2.5 s, a
+  requirement for real pointer or key activity in the form, automated-browser detection, and a
+  limit of three sends an hour per device. Web3Forms adds its own server-side spam filter.
+
+## 5. PPC
+
+**Message match.** `?focus=` swaps the hero copy so the landing page repeats the ad group's promise.
+Only these keys work; anything else shows the default page.
+
+| Final URL | Hero headline |
+|---|---|
+| `https://www.d7tec.com/?focus=ua` | Mobile game user acquisition that scales. |
+| `https://www.d7tec.com/?focus=creative` | Mobile game ad creatives that win. |
+| `https://www.d7tec.com/?focus=aso` | ASO for mobile games. |
+| `https://www.d7tec.com/?focus=softlaunch` | Soft launch your mobile game. |
+| `https://www.d7tec.com/?focus=launch` | Launch your mobile game. |
+
+**Keyword map** (starting point; validate volumes and CPCs in Keyword Planner before spending):
+
+| Ad group | Landing URL | Seed keywords (phrase / exact) |
+|---|---|---|
+| UA | `?focus=ua` | mobile game user acquisition, mobile game ua agency, user acquisition agency for games, mobile game marketing agency, game growth agency, managed ua mobile games |
+| Creative | `?focus=creative` | mobile game ad creatives, playable ads agency, ugc ads for mobile games, game ad creative studio, mobile game video ads |
+| ASO | `?focus=aso` | aso for mobile games, app store optimization agency games, custom product pages agency, mobile game aso agency |
+| Soft launch | `?focus=softlaunch` | mobile game soft launch, soft launch marketing, soft launch ua, game kpi validation |
+| Launch | `?focus=launch` | mobile game launch marketing, game launch agency, go to market mobile game |
+| Brand | `/` | d7tec, d7 tec |
+
+Negative keywords for every group: jobs, job, career, salary, internship, course, tutorial, free,
+download, apk, mod, cheat, hack, template, "what is", definition, unity asset, play online.
+
+**Tagging.** Turn on auto-tagging in Google Ads (adds `gclid`). For other networks use
+`utm_source`, `utm_medium=cpc`, `utm_campaign`, `utm_term`, `utm_content`. All of them, plus
+`gclid`, `gbraid`, `wbraid`, `fbclid`, `ttclid`, `msclkid` and `li_fat_id`, land in the lead email.
+
+**Before spending:** the proof numbers, the results cards and the control room still hold sample
+figures, and the page no longer carries a "sample data" note. Replace them with real, sourced
+figures first: Google Ads can disapprove ads for unverifiable claims, and prospects will ask.
+
+## 6. Search Console
+
+1. search.google.com/search-console → Add property → URL prefix `https://www.d7tec.com/`.
+2. Choose "HTML tag", copy the `<meta name="google-site-verification" …>` tag and paste it over the
+   placeholder comment in `index.html` `<head>`. Deploy, then press Verify.
+   (A DNS TXT record in Cloudflare on a Domain property also works and covers every subdomain.)
+3. Sitemaps → submit `sitemap.xml`.
+
+## 7. Security
+
+- A Content-Security-Policy `<meta>` on every page limits scripts to this site, Google, Firebase and
+  Clarity, and form posts to Web3Forms. Adding a new third-party tool means adding its hosts there.
+- Google Ads also reports each conversion to the visitor's local Google domain (`www.google.co.il`,
+  `www.google.de`, …). A CSP cannot wildcard a TLD, so `connect-src` lists the main markets by hand.
+  A visitor from an unlisted country is still counted through `www.google.com`; add a market's
+  domain to that list (in the four English pages and `404.html`, then run the build) when it matters.
+- No inline scripts, no secrets in the repository, fonts and icons are self-hosted.
+- Add these response headers on the host (Render dashboard → the static site → Headers, path `/*`):
+  `Strict-Transport-Security: max-age=31536000; includeSubDomains`,
+  `X-Frame-Options: DENY`, `Referrer-Policy: strict-origin-when-cross-origin`,
+  `Permissions-Policy: camera=(), microphone=(), geolocation=()`.
+- Restrict the Firebase web API key to `https://www.d7tec.com/*` (Google Cloud console → Credentials)
+  and keep Firestore / Storage rules closed if those products are ever enabled.
+
+## 8. Sharing previews (WhatsApp, Slack, LinkedIn)
+
+`assets/og.jpg` (1200×630, under 100 KB; WhatsApp ignores images above roughly 300 KB) is the preview
+image. WhatsApp caches previews per URL: after deploying, test with a fresh URL such as
+`https://www.d7tec.com/?v=2`. Always share the `https://www.` address, never a shortened link.
+
+## 9. Languages
+
+English is the source language. `index.html`, `privacy.html`, `cookies.html` and `accessibility.html`
+in the repository root are the only pages edited by hand. Russian, French, German and Spanish are
+generated into `/ru/`, `/fr/`, `/de/` and `/es/`.
+
+```bash
+python3 tools/build.py
+```
+
+The build:
+
+- reads every piece of text from the English pages and from the scripts (`t('…')` / `th('…')` calls)
+  and writes the list to `i18n/source.json`;
+- looks each string up in `i18n/<lang>.json` (`{"English": "Translation"}`) and writes the translated
+  pages, `assets/js/lang/<lang>.js` (strings used by the cookie banner, the form and the
+  accessibility menu) and `sitemap.xml` with hreflang alternates;
+- refreshes the generated blocks in the English pages: canonical and hreflang tags
+  (`<!--i18n:head-->`) and the language switcher (`<!--i18n:switch-->`);
+- lists every string that has no translation yet. Untranslated strings stay in English on the page.
+
+After changing any English text: run the build, add the strings it reports as missing to the four
+`i18n/<lang>.json` files, run it again and commit the generated files together with the source.
+`python3 tools/check_i18n.py de` checks one translation file without writing anything.
+
+Rules for translations: keep inline HTML tags and `&amp;` exactly as in the English string, and keep
+the form values in English (`data-stage`, `data-pack`, `<option value>`): they go into the lead email
+and the analytics events, so reports stay in one language whatever page the lead came from.
+
+To add a language, add it to `LANGS` in `tools/build.py` and create its `i18n/<code>.json`.
+Type: Apple devices use the system face (SF Pro); every other device uses Manrope (variable font,
+self-hosted in `assets/fonts/`, Latin and Cyrillic subsets), which `assets/js/boot.js` preloads only
+where it is needed. A new language outside those scripts also needs a font file. To use Manrope
+everywhere, put it first in `--font` in `assets/css/site.css`. Weights in use: 600 headings and
+buttons, 400 text.
+
+Ads in another language should land on that language: `https://www.d7tec.com/de/?focus=ua`.
+
+## 10. Local preview
+
+```bash
+python3 -m http.server 4173
+```

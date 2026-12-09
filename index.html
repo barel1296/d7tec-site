@@ -3,1140 +3,676 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>We scale mobile games · D7Tec</title>
-<meta name="description" content="D7Tec scales mobile games: strategy, creative, user acquisition and analytics, from soft launch to profitable scale.">
-<link rel="canonical" href="https://www.d7tec.com/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.gstatic.com https://www.clarity.ms https://scripts.clarity.ms https://www.googleadservices.com https://googleads.g.doubleclick.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://api.web3forms.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://ad.doubleclick.net https://google.com https://www.google.com https://www.google.co.il https://www.google.pl https://www.google.de https://www.google.fr https://www.google.es https://www.google.co.uk https://www.google.it https://www.google.nl https://www.google.se https://www.google.fi https://www.google.com.tr https://www.google.com.cy https://www.google.com.ua https://www.google.ca https://www.google.com.au https://www.google.co.jp https://www.google.co.kr https://www.google.co.in https://www.google.com.br https://www.google.com.sg https://www.google.com.vn https://www.google.ae https://pagead2.googlesyndication.com https://www.googleadservices.com https://firebase.googleapis.com https://firebaseinstallations.googleapis.com https://*.clarity.ms https://c.bing.com; frame-src https://www.googletagmanager.com https://td.doubleclick.net; base-uri 'self'; form-action 'self' https://api.web3forms.com; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Mobile Game User Acquisition &amp; Growth Studio | D7Tec</title>
+<meta name="description" content="D7Tec scales mobile games: user acquisition, ad creative, ASO and analytics, from soft launch to profitable ROAS.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="7bF90Inkt-2jpWcKkgLbRdmvOx7N8Rr8ci9wglNxsOQ">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="D7Tec">
-<meta property="og:url" content="https://www.d7tec.com/">
 <meta property="og:title" content="D7Tec · We scale mobile games">
-<meta property="og:description" content="D7Tec scales mobile games: strategy, creative, user acquisition and analytics, from soft launch to profitable scale.">
-<meta property="og:image" content="https://www.d7tec.com/assets/og.png">
+<meta property="og:description" content="User acquisition, creative, ASO and analytics for mobile games. From soft launch to profitable scale.">
+<meta property="og:image" content="https://www.d7tec.com/assets/og.jpg">
+<meta property="og:image:secure_url" content="https://www.d7tec.com/assets/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="D7Tec: we scale mobile games. A UA control room showing spend, ROAS and CPI.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#F1E4D6">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
-<link rel="icon" type="image/svg+xml" href="assets/brand/d7tec-favicon.svg">
-<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Figtree:wght@400;500;600;700&display=swap">
-<style>
-:root{
-  /* environment (driven by JS from page scroll) */
-  --env-top:#F4E7D8;--env-mid:#E6E2E4;--env-bot:#CCD9E8;--env-glow:#FFE8C6;
-  /* blocks */
-  --tomato:#F2583E;--sun:#FFB92E;--mint:#3ED6A8;--cobalt:#3A5BEA;--porcelain:#EEE9E3;--graphite:#232838;
-  /* text */
-  --ink:#0E1530;--ink-2:#4A5372;--paper:#F3F5FB;--paper-2:#AEB7D4;
-  /* actions */
-  --gold-1:#FFD66E;--gold-2:#F4A71B;--green-1:#5CE9AB;--green-2:#1EBE7B;
-  --display:'Unbounded','Figtree',system-ui,sans-serif;
-  --ui:'Figtree',system-ui,-apple-system,'Segoe UI',sans-serif;
-  --gutter:clamp(16px,4.5vw,64px);
-  --glass-l:rgba(255,255,255,.56);--glass-l-b:rgba(255,255,255,.7);
-  --glass-d:rgba(17,23,50,.62);--glass-d-b:rgba(255,255,255,.09);
-  --focus:#0E1530;
-}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%;background:#0B1028}
-body{margin:0;font:400 1.0625rem/1.55 var(--ui);color:var(--ink);background:transparent;overflow-x:clip;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
-a{color:inherit}
-button,input{font:inherit;color:inherit}
-h1,h2,h3,p,ul,ol,dl,dd{margin:0}
-:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
-.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-.skip-link{position:fixed;z-index:100;left:12px;top:-80px;padding:10px 16px;border-radius:12px;background:#fff;color:var(--ink);font-weight:600;text-decoration:none;box-shadow:0 8px 24px rgba(14,21,48,.2)}
-.skip-link:focus{top:12px}
-section[id]{scroll-margin-top:84px}
-.num{font-family:var(--display);font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
-
-/* ---------- environment: one softly lit gradient behind everything ---------- */
-.env{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(110% 70% at 72% 6%,var(--env-glow) 0%,rgba(255,255,255,0) 62%),linear-gradient(180deg,var(--env-top) 0%,var(--env-mid) 52%,var(--env-bot) 100%)}
-.env::after{content:"";position:absolute;inset:0;background:radial-gradient(140% 90% at 50% 120%,rgba(10,14,40,.18),transparent 60%)}
-body.dark{--focus:#F3F5FB}
-
-/* ---------- type ---------- */
-.display{font-family:var(--display);font-weight:700;letter-spacing:-.035em;line-height:1;color:inherit}
-
-/* ---------- buttons ---------- */
-.btn{--b1:var(--green-1);--b2:var(--green-2);--bs:rgba(30,190,123,.45);--bt:#03291C;position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:52px;padding:0 22px;border:0;border-radius:14px;background:linear-gradient(180deg,var(--b1),var(--b2));box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -2px 0 rgba(0,0,0,.1),0 10px 24px -8px var(--bs),0 2px 4px rgba(14,21,48,.12);font:700 16.5px/1 var(--ui);letter-spacing:.005em;color:var(--bt);text-decoration:none;cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none;transition:transform .12s ease,filter .15s ease,box-shadow .15s ease}
-.btn::before{content:"";position:absolute;inset:1px 1px 50% 1px;border-radius:13px 13px 6px 6px;background:linear-gradient(rgba(255,255,255,.28),rgba(255,255,255,0));pointer-events:none}
-.btn>span{position:relative}
-.btn:hover{filter:brightness(1.05)}
-.btn:active{transform:scale(.97);transition-duration:.06s}
-.btn:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
-.btn-gold{--b1:var(--gold-1);--b2:var(--gold-2);--bs:rgba(244,167,27,.5);--bt:#2B1B00}
-.btn-lg{min-height:58px;padding:0 26px;font-size:18px;border-radius:16px}
-.btn-sm{min-height:42px;padding:0 16px;font-size:14.5px;border-radius:12px}
-
-/* ---------- D7 mark ---------- */
-
-/* ---------- glass surfaces ---------- */
-.glass{background:var(--glass-l);border:1px solid var(--glass-l-b);box-shadow:0 10px 30px -10px rgba(14,21,48,.25);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5)}
-body.dark .glass{background:var(--glass-d);border-color:var(--glass-d-b);box-shadow:0 14px 34px -12px rgba(0,0,0,.5)}
-
-/* ---------- top bar ---------- */
-.topbar{position:fixed;z-index:60;top:12px;left:16px;right:16px;display:flex;align-items:center;gap:4px;height:60px;padding:0 9px 0 9px;border-radius:18px;color:var(--ink);transition:background .4s,border-color .4s,color .4s}
-body.dark .topbar{color:var(--paper)}
-.tb-brand{display:flex;align-items:center;gap:11px;margin-right:auto;padding:4px 10px 4px 2px;border-radius:12px;color:inherit;text-decoration:none;font:700 17px/1 var(--display);letter-spacing:-.035em}
-
-.tb-nav{display:flex;align-items:center;gap:2px}
-.tb-nav a{padding:11px 13px;border-radius:11px;color:inherit;font:600 14.5px/1 var(--ui);text-decoration:none;opacity:.8;transition:background .2s ease,opacity .2s ease}
-.tb-nav a:hover{opacity:1;background:rgba(14,21,48,.06)}
-body.dark .tb-nav a:hover{background:rgba(255,255,255,.08)}
-.tb-cta{margin-left:8px}
-
-/* ---------- concept badge (link to the concept hub; strip in production) ---------- */
-.concept-badge{position:fixed;z-index:50;left:16px;bottom:14px;display:block;padding:8px 11px;border-radius:11px;color:var(--ink);font:600 11.5px/1 var(--ui);text-decoration:none;opacity:.9;transition:opacity .3s ease,visibility .3s ease}
-.concept-badge.off{opacity:0;visibility:hidden}
-body.dark .concept-badge{color:var(--paper)}
-@media (max-width:1023px){.concept-badge{display:none}}
-</style>
-<style>
-/* ---------- hero: copy + UA control room ---------- */
-.hero{position:relative;min-height:100vh;min-height:100svh;display:grid;align-items:center;padding:112px var(--gutter) 72px}
-.hero-in{width:min(1240px,100%);margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,620px);gap:clamp(32px,4.4vw,72px);align-items:center}
-.hero-copy{min-width:0}
-.brand{display:flex;align-items:center;gap:12px;margin-bottom:26px;font:600 15px/1.2 var(--ui);color:var(--ink)}
-.brand b{font-weight:700}
-.h1-main{display:block;font:800 clamp(44px,6.1vw,100px)/.92 var(--display);letter-spacing:-.05em;color:var(--ink);margin-bottom:.3em;text-wrap:balance}
-.h1-sub{display:block;font:600 clamp(18px,1.55vw,22px)/1.3 var(--ui);letter-spacing:-.005em;color:var(--ink);text-wrap:balance}
-.pitch{margin-top:10px;max-width:40ch;font:400 17px/1.55 var(--ui);color:var(--ink-2)}
-.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
-.btn-light{--bt:var(--ink);background:rgba(255,255,255,.62);box-shadow:inset 0 0 0 1px rgba(255,255,255,.85),0 10px 24px -12px rgba(14,21,48,.35);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
-.btn-light::before{display:none}
-@media (prefers-reduced-motion:no-preference){
-  .h1-main{animation:titleIn .9s cubic-bezier(.2,.8,.2,1) .1s both}
-  .brand,.h1-sub,.pitch,.hero-cta{animation:fadeIn .8s ease .35s both}
-  .cr{animation:crIn 1s cubic-bezier(.2,.8,.2,1) .25s both}
-}
-@keyframes titleIn{0%{opacity:0;transform:translateY(28px);filter:blur(8px)}100%{opacity:1;transform:none;filter:none}}
-@keyframes fadeIn{from{opacity:0}}
-@keyframes crIn{0%{opacity:0;transform:translateY(26px) scale(.985)}100%{opacity:1;transform:none}}
-
-/* ---------- the UA control room ---------- */
-.cr{position:relative;min-width:0;padding:16px;border-radius:26px;color:var(--paper);background:radial-gradient(90% 60% at 100% 0%,rgba(91,134,255,.16),rgba(91,134,255,0) 60%),linear-gradient(160deg,rgba(30,38,80,.93),rgba(12,17,38,.95));box-shadow:inset 0 0 0 1px rgba(255,255,255,.09),0 44px 90px -40px rgba(14,21,48,.75),0 2px 6px rgba(14,21,48,.12);-webkit-backdrop-filter:blur(18px) saturate(1.3);backdrop-filter:blur(18px) saturate(1.3)}
-.cr-head{display:flex;align-items:center;gap:9px;padding:2px 4px 13px;font:500 12.5px/1 var(--ui);color:var(--paper-2)}
-.cr-live{flex:none;width:8px;height:8px;border-radius:50%;background:#3ED6A8;box-shadow:0 0 0 3px rgba(62,214,168,.18)}
-@media (prefers-reduced-motion:no-preference){.cr-live{animation:live 2s ease-in-out infinite}}
-@keyframes live{50%{box-shadow:0 0 0 7px rgba(62,214,168,0)}}
-.cr-name{font:600 13px/1 var(--ui);color:#fff}
-.cr-meta{margin-left:auto;white-space:nowrap}
-.cr-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.cr-t{position:relative;min-width:0;padding:13px 14px 14px;border-radius:15px;background:rgba(255,255,255,.045);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);transition:background .6s ease}
-.cr-t.hit{background:rgba(62,214,168,.11);transition-duration:.15s}
-.cr-t dt{font:500 12px/1.2 var(--ui);color:var(--paper-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.cr-t dd{margin-top:9px}
-.cr-v{display:block;font:700 clamp(22px,2.05vw,30px)/1 var(--display);letter-spacing:-.045em;color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap}
-.cr-v.good{color:#7FF0CC}
-.cr-d{display:flex;flex-wrap:wrap;gap:2px 8px;margin-top:8px;font:500 12px/1.25 var(--ui);color:var(--paper-2)}
-.cr-d .up{color:#7FF0CC;font-weight:600;white-space:nowrap}
-.cr-d .lv{white-space:nowrap}
-.cr-d .lv b{color:#fff;font-weight:600;font-variant-numeric:tabular-nums}
-.cr-chart{margin-top:8px;padding:12px 14px 10px;border-radius:15px;background:rgba(255,255,255,.03);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
-.cr-ch{display:flex;align-items:center;gap:14px;font:500 12px/1 var(--ui);color:var(--paper-2)}
-.cr-ch b{margin-right:auto;font:600 12.5px/1 var(--ui);color:#fff}
-.cr-key{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
-.cr-key::before{content:"";width:8px;height:9px;border-radius:2px;background:rgba(160,180,255,.42)}
-.cr-key--l::before{width:13px;height:2.5px;border-radius:2px;background:#FFC74A}
-.cr-key--t::before{background:#3ED6A8}
-.cr-chart svg{display:block;width:100%;height:auto;margin-top:10px;overflow:visible}
-.cr-base{stroke:rgba(255,255,255,.12);stroke-width:1}
-.cr-bars rect{fill:rgba(160,180,255,.26)}
-.cr-bars rect.now{fill:#3ED6A8}
-.cr-line{fill:none;stroke:#FFC74A;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
-.cr-dot{fill:#FFC74A;stroke:#151B3A;stroke-width:2}
-.cr-low{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:8px;margin-top:8px}
-.cr-box{min-width:0;padding:12px 14px 13px;border-radius:15px;background:rgba(255,255,255,.03);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
-.cr-k{font:600 12.5px/1 var(--ui);color:#fff}
-.cr-split{display:flex;gap:2px;height:10px;margin-top:13px;border-radius:99px;overflow:hidden}
-.cr-split span{flex:var(--g) 1 0;min-width:0;background:var(--c)}
-.cr-leg{list-style:none;padding:0;margin-top:11px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px;font:500 12px/1.2 var(--ui);color:var(--paper-2)}
-.cr-leg li{display:flex;align-items:center;gap:6px;min-width:0;white-space:nowrap}
-.cr-leg li::before{content:"";flex:none;width:8px;height:8px;border-radius:2px;background:var(--c)}
-.cr-leg b{margin-left:auto;color:#fff;font-weight:600;font-variant-numeric:tabular-nums}
-.cr-feed{list-style:none;padding:0;margin-top:11px;display:grid;gap:7px}
-.cr-feed li{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:8px;font:500 12.5px/1.3 var(--ui);color:#fff}
-.fd-t{font:500 11px/1 var(--ui);color:var(--paper-2);font-variant-numeric:tabular-nums;white-space:nowrap}
-.fd-a{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.fd-k{padding:4px 7px;border-radius:6px;font:600 11px/1 var(--ui);letter-spacing:.02em}
-.k-scale{background:rgba(62,214,168,.16);color:#7FF0CC}.k-test{background:rgba(91,134,255,.2);color:#B5C6FF}.k-kill{background:rgba(242,88,62,.18);color:#FFA592}.k-shift{background:rgba(255,185,46,.16);color:#FFD27A}
-@media (prefers-reduced-motion:no-preference){.cr-feed li.fd-new{animation:fdIn .55s cubic-bezier(.2,.8,.2,1)}}
-@keyframes fdIn{0%{opacity:0;transform:translateY(-6px)}100%{opacity:1;transform:none}}
-
-/* ---------- hero: tablet / short / phone ---------- */
-@media (max-width:1180px){.hero-in{grid-template-columns:minmax(0,1fr) minmax(0,540px)}}
-@media (max-width:1000px) and (min-width:761px){
-  .hero{padding-top:100px}
-  .hero-in{grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:28px}
-  .h1-main{font-size:clamp(38px,5.4vw,56px)}
-  .pitch{font-size:16px}
-  .cr{padding:12px;border-radius:22px}
-  .cr-t{padding:10px 11px 11px;border-radius:13px}
-  .cr-v{font-size:20px}
-  .cr-d{font-size:11px;margin-top:6px}
-  .cr-low{grid-template-columns:1fr}
-  .cr-meta{display:none}
-}
-@media (max-height:640px) and (min-width:761px){
-  .hero{min-height:0;padding-top:88px;padding-bottom:40px}
-  .brand{margin-bottom:14px;font-size:14px}
-  .h1-main{font-size:clamp(34px,min(5vw,9.5vh),68px)}
-  .h1-sub{font-size:16px}
-  .pitch{margin-top:6px;font-size:15px}
-  .hero-cta{margin-top:18px}.hero-cta .btn{min-height:46px;padding:0 18px;font-size:15.5px}
-  .cr-head{padding-bottom:9px}
-  .cr-chart{padding:9px 11px 8px}.cr-chart svg{margin-top:6px}
-  .cr-feed-box{display:none}
-  .cr-low{grid-template-columns:1fr}
-  .cr{padding:11px}
-  .cr-t{padding:8px 10px 9px}
-  .cr-t dd{margin-top:5px}
-  .cr-v{font-size:19px}
-  .cr-d{margin-top:4px}
-  .cr-chart svg{max-height:62px}
-  .cr-leg{display:none}
-  .cr-split{margin-top:9px}
-}
-@media (max-width:760px){
-  .hero{min-height:0;padding:94px 16px 48px}
-  .hero-in{grid-template-columns:1fr;gap:30px}
-  .brand{margin-bottom:14px;font-size:14px;gap:10px}
-
-  .h1-main{font-size:clamp(38px,11.2vw,54px)}
-  .h1-sub{font-size:16px}
-  .pitch{font-size:15.5px}
-  .hero-cta{margin-top:20px;gap:8px}.hero-cta .btn{flex:1 1 0;min-height:48px;padding:0 10px;font-size:15px;border-radius:13px}
-  .cr{padding:12px;border-radius:22px}
-  .cr-head{padding:2px 2px 11px}
-  .cr-tiles{gap:6px}
-  .cr-t{padding:10px 10px 11px;border-radius:12px}
-  .cr-t dt{font-size:11px}
-  .cr-t dd{margin-top:7px}
-  .cr-v{font-size:clamp(17px,5.2vw,21px)}
-  .cr-d{font-size:11px;margin-top:6px}
-  .cr-chart{padding:10px 11px 8px}
-  .cr-low{grid-template-columns:1fr}
-  .cr-feed li{grid-template-columns:40px minmax(0,1fr) auto;font-size:12px}
-  .cr-ch{flex-wrap:wrap;row-gap:8px}.cr-ch b{flex:1 0 100%}
-}
-@media (max-width:380px){.cr-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
-<style>
-/* ---------- section heads ---------- */
-.sec-head{position:relative;z-index:2;width:min(1100px,calc(100% - 32px));margin:0 auto;text-align:center}
-.sec-head h2{font:700 clamp(32px,4.3vw,60px)/1.02 var(--display);letter-spacing:-.045em;text-wrap:balance}
-.sec-head p{margin:12px auto 0;max-width:56ch;font:400 16.5px/1.55 var(--ui);color:var(--ink-2);text-wrap:balance}
-@media (min-width:1100px){.results .sec-head p{max-width:none}}
-.night{position:relative;color:var(--paper);--focus:#F3F5FB;background:linear-gradient(180deg,#8E7CA9 0,#4A3F7C 150px,#262C5E 380px,#1A2149 900px,#131A3B 1800px,#0C1230 100%)}
-.night::before{content:"";position:absolute;z-index:-1;left:0;right:0;bottom:100%;height:150px;background:linear-gradient(180deg,rgba(196,206,230,0),#8E7CA9);pointer-events:none}
-.night .sec-head p{color:var(--paper-2)}
-
-/* ---------- results ---------- */
-.loot{padding:56px 0 8px}
-.deck{list-style:none;display:flex;justify-content:center;gap:24px;max-width:1180px;margin:24px auto 0;padding:10px 24px 24px}
-.tcard{position:relative;flex:0 0 304px;height:424px;perspective:1300px;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
-.tcard:hover,.tcard:focus-within{transform:translateY(-6px)}
-.tc-3d{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(var(--flip,0deg));transition:transform .7s cubic-bezier(.2,.8,.2,1)}
-.tcard.flipped{--flip:180deg}
-.face{position:absolute;inset:0;display:flex;flex-direction:column;gap:10px;padding:16px;border-radius:20px;border:1px solid rgba(255,255,255,.12);background:radial-gradient(120% 70% at 20% 0%,rgba(255,255,255,.07),rgba(255,255,255,0) 50%),linear-gradient(165deg,#1F2649 0%,#131A35 55%,#0D1229 100%);box-shadow:0 30px 56px -26px rgba(0,0,0,.85),inset 0 1px 0 rgba(255,255,255,.08);backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;color:var(--paper)}
-.back{transform:rotateY(180deg)}
-.tc-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.tc-top h3{font:600 20px/1.15 var(--display);letter-spacing:-.035em;color:#fff;white-space:nowrap}
-.tc-meth{display:inline-flex;align-items:center;gap:5px;font:600 11px/1 var(--ui);letter-spacing:.02em;color:var(--paper-2)}
-.tc-meth svg{width:14px;height:14px}
-.tc-genre{display:flex;justify-content:space-between;align-items:center;gap:8px;font:500 12.5px/1.2 var(--ui);color:var(--paper-2)}
-.tc-genre span:last-child{padding:4px 7px;border-radius:6px;background:rgba(255,255,255,.08);color:#fff;font-weight:600;font-variant-numeric:tabular-nums}
-.tc-rows{display:grid;gap:7px;margin-top:2px}
-.tc-rows div{padding:9px 12px 10px;border-radius:12px;background:rgba(255,255,255,.045);box-shadow:inset 0 0 0 1px rgba(255,255,255,.05)}
-.tc-rows dt{font:500 11px/1.2 var(--ui);letter-spacing:.02em;color:var(--paper-2)}
-.tc-rows dd{margin-top:5px;font:700 21px/1 var(--display);letter-spacing:-.045em;color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap}
-.tc-rows dd small{margin-left:3px;font:600 11.5px/1 var(--ui);letter-spacing:0;color:var(--paper-2)}
-.tc-how{position:absolute;z-index:6;left:16px;right:16px;bottom:16px;display:flex;align-items:center;justify-content:center;min-height:42px;border-radius:12px;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);font:600 13.5px/1 var(--ui);color:#fff;text-decoration:none;transition:opacity .3s ease,background .2s ease}
-.tc-how:hover{background:rgba(255,255,255,.15)}
-.tcard.flipped .tc-how{opacity:0;pointer-events:none}
-.tc-back-title{display:flex;align-items:baseline;justify-content:space-between;gap:8px;font:600 18px/1.1 var(--display);letter-spacing:-.03em;color:#fff}
-.tc-back-title span{font:600 11px/1 var(--ui);letter-spacing:.03em;color:#7FF0CC}
-.tc-fields{display:grid;margin-top:4px;font-size:13.5px;line-height:1.4}
-.tc-fields div{display:grid;grid-template-columns:96px 1fr;gap:10px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.07)}
-.tc-fields div:last-child{border-bottom:0}
-.tc-fields dt{font-weight:500;color:var(--paper-2)}
-.tc-fields dd{font-weight:600;color:#fff}
-.tc-foot{display:flex;justify-content:flex-end;margin-top:auto;font:600 11px/1 var(--ui);letter-spacing:.03em;color:var(--paper-2)}
-.tc-flip{position:absolute;inset:0;z-index:5;border:0;border-radius:20px;background:transparent;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.tc-flip:focus-visible{outline:2px solid var(--focus);outline-offset:5px}
-.deck-hint{display:none;margin:-22px auto 0;text-align:center;font:500 13.5px/1.3 var(--ui);color:var(--paper-2)}
-@media (max-width:1000px){
-  .deck{justify-content:flex-start;gap:16px;margin-top:22px;padding:14px max(16px,calc(50vw - 150px)) 34px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
-  .deck::-webkit-scrollbar{display:none}
-  .tcard{flex-basis:300px;scroll-snap-align:center}
-  .tcard:hover,.tcard:focus-within{transform:none}
-  .deck-hint{display:block}
-}
-@media (max-width:760px){.loot{padding:56px 0 8px}}
-
-/* ---------- pillars (genres layout reused) ---------- */
-.pillars{padding:90px 0 60px}
-.pillar-grid{list-style:none;width:min(1120px,calc(100% - 32px));margin:56px auto 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px}
-.pillar{display:grid;grid-template-columns:76px 1fr;column-gap:16px;align-items:start;padding:24px 0 30px;border-top:1px solid rgba(255,255,255,.1)}
-.pillar .ic{width:76px;height:76px;margin:-8px 0 0 -6px}
-.pillar h3{font:600 19px/1.15 var(--display);letter-spacing:-.03em;color:#fff}
-.pillar p{margin-top:6px;font:400 15px/1.55 var(--ui);color:var(--paper-2)}
-.net-row{list-style:none;padding:0;margin-top:12px;display:flex;flex-wrap:wrap;align-items:center;gap:9px 14px;color:#DCE2F5}
-@media (max-width:980px){.pillar-grid{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:620px){.pillar-grid{grid-template-columns:1fr;margin-top:36px}.pillar{grid-template-columns:62px 1fr;column-gap:12px;padding:20px 0 22px}.pillar .ic{width:62px;height:62px}.pillar h3{font-size:17.5px}.pillar p{font-size:14.5px}}
-</style>
-<style>
-/* ---------- icons (baked 3D PNGs) with graceful fallback ---------- */
-.ic{display:block;object-fit:contain}
-.ic.ic-missing{visibility:hidden}
-.ic-stack{position:relative;display:inline-grid;place-items:center}
-.ic-stack>*{grid-area:1/1}
-.ic-stack.ic-ok>.ic-fallback{visibility:hidden}
-.chk{flex:none;width:22px;height:22px;margin-top:1px}
-.chk svg{width:18px;height:18px}.chk img{width:22px;height:22px}
-
-/* ---------- proof ---------- */
-.nets{list-style:none;width:min(1140px,calc(100% - 32px));margin:0 auto;padding:0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px 24px;color:#38405F}
-.nets>li,.net-row>li{display:flex;align-items:center;height:26px}
-.nets .net-break{flex-basis:100%;height:0;display:none}
-@media (max-width:1180px){.nets .net-break{display:block}}
-.net{display:inline-flex;align-items:center;gap:8px;height:24px;font:600 16px/1 var(--ui);letter-spacing:-.01em;white-space:nowrap}
-.net--mark svg{flex:none;width:22px;height:22px}
-.net--word{font:700 16.5px/1 var(--ui);letter-spacing:-.02em}
-.net-row .net--mark svg{width:18px;height:18px}
-.net-row .net--word{font-size:14px}
-
-/* ---------- v5: compact sections ---------- */
-/* proof */
-.proof{position:relative;padding:44px 0 40px;color:var(--ink)}
-.proof .sec-head h2{font-size:clamp(28px,3.6vw,50px)}
-.proof-stats{list-style:none;width:min(1140px,calc(100% - 32px));margin:30px auto 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-.proof-stats li{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;column-gap:12px;row-gap:4px;align-items:center;padding:14px 18px;border-radius:18px;background:rgba(255,255,255,.5);box-shadow:inset 0 0 0 1px rgba(255,255,255,.75),0 18px 40px -26px rgba(14,21,48,.4);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
-.proof-stats .ic{grid-row:1/span 2;width:54px;height:54px;margin:-4px 0 -4px -6px}
-.proof-stats b{align-self:end;font:700 clamp(26px,2.7vw,38px)/1 var(--display);letter-spacing:-.05em;color:var(--ink)}
-.proof-stats span{align-self:start;font:500 14.5px/1.25 var(--ui);color:var(--ink-2)}
-.proof-k{width:min(1140px,calc(100% - 32px));margin:30px auto 12px;font:600 13px/1.2 var(--ui);letter-spacing:.04em;color:var(--ink-2);text-align:center}
-@media (max-width:980px){.proof-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:520px){
-  .proof{padding:40px 0 32px}
-  .proof-stats{margin-top:24px}
-  .proof-stats li{grid-template-columns:1fr;justify-items:start;row-gap:4px;padding:12px 14px 14px}
-  .proof-stats .ic{grid-row:auto;width:40px;height:40px;margin:-2px 0 2px -4px}
-  .proof-stats span{font-size:13.5px}
-  .proof-k{margin-top:24px}
-  .nets{gap:12px 20px}.net{font-size:14.5px}.net--word{font-size:15px}
-}
-
-.proof-nets{width:min(1140px,calc(100% - 32px));margin:24px auto 0;padding:12px 20px 14px;border-radius:18px;background:rgba(255,255,255,.46);box-shadow:inset 0 0 0 1px rgba(255,255,255,.65),0 16px 36px -26px rgba(14,21,48,.45);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
-.proof-nets .proof-k{width:auto;margin:0 0 10px}
-.proof-nets .nets{width:auto;color:#2C3452}
-@media (max-width:520px){.proof-nets{margin-top:20px;padding:12px 12px 14px}}
-
-/* pricing */
-.shop{padding:56px 0 16px}
-.price-wrap{width:min(1180px,calc(100% - 32px));margin:28px auto 0;display:grid;gap:14px}
-.pack{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:18px 24px;padding:22px 24px 24px;border-radius:24px;color:var(--paper);background:radial-gradient(70% 90% at 92% 0%,rgba(255,199,74,.24) 0%,rgba(255,199,74,0) 55%),radial-gradient(60% 80% at 0% 100%,rgba(242,88,62,.14),rgba(242,88,62,0) 60%),linear-gradient(165deg,rgba(38,46,92,.92),rgba(16,22,48,.94));box-shadow:inset 0 0 0 1px rgba(255,214,110,.32),0 34px 70px -36px rgba(0,0,0,.8);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);overflow:hidden}
-.pack::before{content:"";position:absolute;left:10%;right:10%;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,214,110,.85),transparent)}
-.pack-top{display:flex;align-items:center;gap:14px;min-width:0}
-.pack-glyph{flex:none;width:62px;height:62px;filter:drop-shadow(0 12px 14px rgba(0,0,0,.45))}
-.pack-name{display:grid;justify-items:start;gap:8px}
-.pack-tag{padding:6px 10px;border-radius:8px;background:linear-gradient(180deg,var(--gold-1),var(--gold-2));color:#2B1B00;font:700 12px/1 var(--ui);letter-spacing:.03em}
-.pack h3{font:700 32px/1 var(--display);letter-spacing:-.045em;color:#fff}
-.pack-buy{display:flex;align-items:center;gap:18px;justify-self:end}
-.pack-price{display:flex;align-items:baseline;gap:7px;font:500 13.5px/1 var(--ui);color:var(--paper-2);white-space:nowrap}
-.pack-price b{font:700 32px/1 var(--display);letter-spacing:-.05em;color:#fff;font-variant-numeric:tabular-nums}
-.pack-items{grid-column:1/-1;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
-.pack-items li{display:grid;grid-template-columns:32px minmax(0,1fr);grid-template-areas:"ic t" "d d";align-items:center;gap:8px 10px;padding:12px 13px 14px;border-radius:14px;background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
-.pack-items li>div{display:contents}
-.pack-items .ic{grid-area:ic;width:32px;height:32px}
-.pack-items b{grid-area:t;font:600 14.5px/1.2 var(--display);letter-spacing:-.025em;color:#fff}
-.pack-items span{grid-area:d;align-self:start;font:400 13px/1.45 var(--ui);color:var(--paper-2)}
-.form-pack{display:flex;align-items:center;justify-content:center;gap:12px;margin:20px auto -6px;font:500 14.5px/1.3 var(--ui);color:var(--paper-2)}
-.form-pack[hidden]{display:none}
-.form-pack b{color:#FFD27A;font-weight:600}
-.form-pack button{border:0;border-radius:8px;padding:7px 10px;background:rgba(255,255,255,.08);color:var(--paper);font:600 12.5px/1 var(--ui);cursor:pointer}
-.rules{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 36px;align-items:start;padding:18px 24px;border-radius:22px;background:rgba(20,27,58,.55);border:1px solid var(--glass-d-b);box-shadow:0 18px 40px -22px rgba(0,0,0,.65);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4)}
-.tiers{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:14px;row-gap:0}
-.tier{position:relative;display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0;min-width:0;padding:18px 20px 20px;border-radius:22px;color:var(--paper);background:rgba(20,27,58,.55);border:1px solid var(--glass-d-b);box-shadow:0 18px 40px -22px rgba(0,0,0,.65);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);transition:transform .3s cubic-bezier(.2,.8,.2,1),border-color .3s ease,box-shadow .3s ease}
-.tier::before{content:"";position:absolute;left:16%;right:16%;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.3),transparent)}
-@media (hover:hover) and (pointer:fine){.tier:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.17);box-shadow:0 28px 52px -24px rgba(0,0,0,.75)}}
-.tier-top{display:flex;align-items:center;gap:12px;min-width:0}
-.tier-top .ic{flex:none;width:44px;height:44px;margin:-4px -2px -4px -4px}
-.tier-top h3{font:600 18px/1.15 var(--display);letter-spacing:-.03em;color:#fff}
-.tier-for{margin-top:10px;font:400 13.5px/1.45 var(--ui);color:var(--paper-2)}
-.tier-price{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:7px;margin-top:16px}
-.tp-pre{font:500 13px/1 var(--ui);color:var(--paper-2)}
-.tier-price b{font:700 40px/1 var(--display);letter-spacing:-.05em;color:#fff;font-variant-numeric:tabular-nums}
-.tp-unit{flex-basis:100%;margin-top:7px;font:500 13px/1.3 var(--ui);color:var(--paper-2)}
-.tier-list{list-style:none;margin:14px 0 0;padding:14px 0 0;border-top:1px solid rgba(255,255,255,.09);display:grid;align-content:start;gap:9px}
-.tier-list li{display:flex;align-items:flex-start;gap:9px;font:500 14px/1.4 var(--ui);color:var(--paper)}
-.tier-list .chk{width:18px;height:18px;margin-top:1px}
-.tier-list .chk svg{width:15px;height:15px}
-.tier-list .chk img{width:18px;height:18px}
-.tier-btn{align-self:end;width:100%;margin-top:18px;padding:0 12px;font-size:15.5px;white-space:nowrap}
-.btn-ghost{--bt:#fff;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16),0 10px 22px -14px rgba(0,0,0,.6)}
-.btn-ghost::before{display:none}
-.btn-ghost:hover{filter:none;background:rgba(255,255,255,.12)}
-.tiers-hint{display:none;margin-top:-6px;text-align:center;font:500 13.5px/1.3 var(--ui);color:var(--paper-2)}
-@media (max-width:1000px) and (min-width:641px){
-  .tiers{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .tier:nth-child(n+3){margin-top:14px}
-}
-@media (max-width:640px){
-  .tiers{display:flex;gap:12px;margin:0 -16px;padding:4px 16px 14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 16px;scrollbar-width:none;overscroll-behavior-x:contain}
-  .tiers::-webkit-scrollbar{display:none}
-  .tier{flex:0 0 min(78%,300px);grid-template-rows:auto auto auto 1fr auto;padding:18px;scroll-snap-align:start}
-  .tier-price b{font-size:36px}
-  .tiers-hint{display:block}
-}
-.rules h3{font:600 16px/1.4 var(--display);letter-spacing:-.03em;color:#fff;white-space:nowrap}
-.rules ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 28px}
-.rules li{display:flex;gap:9px;align-items:flex-start;font:500 14px/1.45 var(--ui);color:var(--paper)}
-@media (max-width:1000px){.pack-items{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (max-width:900px){
-  .pack{grid-template-columns:1fr}
-  .pack-buy{justify-self:stretch;justify-content:space-between;flex-wrap:wrap}
-  .rules{grid-template-columns:1fr}
-}
-@media (max-width:620px){
-  .shop{padding:56px 0 12px}
-  .pack{padding:18px 16px 18px;gap:14px}
-  .pack h3{font-size:27px}
-  .pack-glyph{width:52px;height:52px}
-  .pack-items{grid-template-columns:1fr;gap:6px}
-  .pack-items li{grid-template-columns:28px minmax(0,1fr);grid-template-areas:"ic t" "ic d";gap:1px 12px;padding:9px 12px 10px}
-  .pack-items .ic{width:28px;height:28px}
-  .pack-items span{font-size:12.5px;line-height:1.4}
-  .pack-buy .btn{width:100%}
-  .rules{padding:16px}
-  .rules ul{grid-template-columns:1fr;gap:7px}
-  .rules li{font-size:13.5px}
-}
-
-/* how we work */
-.how{padding:56px 0 16px}
-.how-in{width:min(1240px,calc(100% - 32px));margin:28px auto 0;display:grid;gap:22px}
-.how-sub{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px}
-.how-h{font:700 clamp(21px,2.1vw,27px)/1.12 var(--display);letter-spacing:-.04em;color:#fff}
-.how-sub p{font:400 15.5px/1.5 var(--ui);color:var(--paper-2)}
-.stages{--gap:14px;list-style:none;margin:-8px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--gap)}
-.stage{position:relative;display:flex;flex-direction:column;min-width:0;padding:16px 18px 18px;border-radius:20px;color:var(--paper);background:var(--glass-d);border:1px solid var(--glass-d-b);box-shadow:0 18px 40px -18px rgba(0,0,0,.6);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4)}
-.stage:nth-child(1){--c1:#F08A24;--c2:#FF6A5E}.stage:nth-child(2){--c1:#FF6A5E;--c2:#B98CFF}.stage:nth-child(3){--c1:#B98CFF;--c2:#7FF0D2}.stage:nth-child(4){--c1:#7FF0D2;--c2:#7FF0D2}
-.st-track{position:relative;display:flex;align-items:center;height:26px;margin-bottom:12px}
-.st-node{position:relative;z-index:1;flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:linear-gradient(160deg,#9CF6DA,#18A97F);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 0 0 4px rgba(62,214,168,.13);font:700 12px/1 var(--display);color:#04261B}
-.st-line{position:absolute;left:26px;top:12px;width:calc(100% + 36px + var(--gap) - 26px);height:2px;border-radius:2px;background:linear-gradient(90deg,var(--c1),var(--c2));opacity:.85}
-.st-track--end .st-line{position:static;flex:1;width:auto;margin:0 10px}
-.st-end{display:inline-flex;align-items:center;gap:7px;font:600 12.5px/1 var(--ui);color:#fff;white-space:nowrap}
-.st-end i{width:12px;height:12px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px rgba(62,214,168,.3),0 0 14px rgba(62,214,168,.55)}
-.st-head{display:flex;align-items:center;gap:10px;margin-bottom:10px}
-.st-head .ic{flex:none;width:44px;height:44px;margin:-4px -2px -4px -4px}
-.st-head h4{margin:0;font:600 18px/1.15 var(--display);letter-spacing:-.03em;color:#fff}
-.stage-items{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:5px}
-.stage-items li{position:relative;padding-left:14px;font:500 14px/1.4 var(--ui);color:var(--paper-2)}
-.stage-items li::before{content:"";position:absolute;left:0;top:.52em;width:6px;height:6px;border-radius:2px;background:linear-gradient(135deg,var(--mint),#56A3FF)}
-.stage-cta{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;min-height:38px;padding:0 13px;border-radius:11px;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);font:600 13.5px/1 var(--ui);color:#fff;text-decoration:none;white-space:nowrap;transition:background .2s ease}
-.stage-cta:hover{background:rgba(255,255,255,.13)}
-.loop{position:relative;padding:22px 26px 24px;border-radius:22px;color:var(--paper);background:radial-gradient(60% 120% at 100% 0%,rgba(91,134,255,.14),rgba(91,134,255,0) 60%),var(--glass-d);border:1px solid var(--glass-d-b);box-shadow:0 18px 40px -18px rgba(0,0,0,.6);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4)}
-.loop-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px;margin-bottom:20px}
-.loop-msg{font:600 clamp(15.5px,1.45vw,18.5px)/1.35 var(--ui);color:#fff}
-.loop-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
-.loop-steps li{position:relative;display:grid;justify-items:center;gap:8px;text-align:center}
-.ls-ic{display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:radial-gradient(circle at 32% 24%,rgba(255,255,255,.2),rgba(255,255,255,0) 50%),radial-gradient(circle at 50% 60%,#2A3256,#151A36 75%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),0 12px 24px -12px rgba(0,0,0,.7);transition:box-shadow .45s ease,transform .45s ease}
-.ls-ic .ic{width:48px;height:48px}
-.loop-steps b{font:600 14px/1 var(--display);letter-spacing:-.02em;color:var(--paper-2);transition:color .3s ease}
-.loop-steps li.on .ls-ic{box-shadow:inset 0 0 0 1.5px rgba(255,214,110,.85),0 0 0 6px rgba(255,185,46,.12),0 0 26px rgba(255,185,46,.32),0 12px 24px -12px rgba(0,0,0,.7);transform:scale(1.05)}
-.loop-steps li.on b{color:#fff}
-.loop-steps li+li::before{content:"";position:absolute;top:29px;left:calc(-50% + 40px);right:calc(50% + 40px);height:2px;border-radius:2px;background:linear-gradient(90deg,rgba(255,255,255,.08),rgba(255,214,110,.6))}
-.loop-steps li+li::after{content:"";position:absolute;top:25px;right:calc(50% + 40px);width:8px;height:8px;border-top:2px solid rgba(255,214,110,.8);border-right:2px solid rgba(255,214,110,.8);transform:rotate(45deg)}
-.loop-core{position:relative;margin:10px calc(100% / 12) 0;padding:14px 16px 12px;border:2px solid rgba(255,255,255,.14);border-top:0;border-radius:0 0 18px 18px;text-align:center;font:500 14.5px/1.5 var(--ui);color:var(--paper-2);text-wrap:balance}
-.loop-core::before{content:"";position:absolute;left:-6px;top:-3px;width:9px;height:9px;border-left:2px solid rgba(255,255,255,.45);border-top:2px solid rgba(255,255,255,.45);transform:rotate(45deg)}
-@media (max-width:1000px) and (min-width:761px){
-  .stages{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .stage:nth-child(even) .st-line{display:none}
-}
-@media (max-width:760px){
-  .how{padding:56px 0 16px}
-  .how-in{gap:18px}
-  .stages{grid-template-columns:1fr;--gap:12px}
-  .stage{padding:14px 16px 16px}
-  .stage:not(:last-child) .st-line{display:none}
-  .stage:not(:last-child)::after{content:"";position:absolute;left:29px;bottom:-13px;width:2px;height:14px;background:linear-gradient(var(--c1),var(--c2));opacity:.7}
-  .st-track{margin-bottom:8px}
-  .stage-items{grid-template-columns:1fr 1fr;gap:5px 12px;margin-bottom:12px}
-  .stage-items li{font-size:13.5px}
-  .loop{padding:18px 16px 18px}
-  .loop-head{margin-bottom:16px}
-}
-@media (max-width:640px){
-  .loop-steps{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:16px}
-  .loop-steps li:nth-child(3n+1)::before,.loop-steps li:nth-child(3n+1)::after{display:none}
-  .ls-ic{width:52px;height:52px}.ls-ic .ic{width:42px;height:42px}
-  .loop-steps li+li::before{top:25px;left:calc(-50% + 34px);right:calc(50% + 34px)}
-  .loop-steps li+li::after{top:21px;right:calc(50% + 34px)}
-  .loop-steps b{font-size:12.5px}
-  .loop-core{margin:14px 0 0;padding:0;border:0;font-size:14px}
-  .loop-core::before{display:none}
-}
-
-/* pillars, tighter */
-.pillars{padding:52px 0 12px}
-.pillar-grid{margin-top:28px}
-.pillar{grid-template-columns:60px 1fr;column-gap:14px;padding:18px 0}
-.pillar .ic{width:60px;height:60px;margin:-6px 0 0 -4px}
-.pillar h3{font-size:18px}
-.pillar p{margin-top:5px;font-size:14.5px;line-height:1.5}
-@media (max-width:620px){.pillar-grid{margin-top:20px}.pillar{grid-template-columns:48px 1fr;column-gap:12px;padding:14px 0}.pillar .ic{width:48px;height:48px;margin:-4px 0 0 -2px}.pillar h3{font-size:16.5px}.pillar p{font-size:14px}}
-
-/* why D7Tec */
-.why{padding:56px 0 16px}
-.why-grid{width:min(1240px,calc(100% - 32px));margin:28px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.why-col{display:flex;flex-direction:column;gap:12px;min-width:0;padding:20px 22px 22px;border-radius:22px;color:var(--paper);background:var(--glass-d);border:1px solid var(--glass-d-b);box-shadow:0 18px 40px -18px rgba(0,0,0,.6);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4)}
-.why-k{display:flex;align-items:center;gap:10px;font:600 13px/1 var(--ui);letter-spacing:.03em;color:var(--paper-2)}
-.why-k .ic{flex:none;width:40px;height:40px;margin:-6px -2px -6px -6px}
-.why-col h3{font:700 clamp(19px,1.7vw,23px)/1.15 var(--display);letter-spacing:-.04em;color:#fff;text-wrap:balance}
-.why-stats{display:flex;flex-wrap:wrap;gap:8px 24px;margin:0}
-.why-stats div{display:flex;flex-direction:column-reverse;gap:6px}
-.why-stats dt{font:500 12.5px/1.25 var(--ui);color:var(--paper-2);max-width:14ch}
-.why-stats dd{margin:0;font:700 34px/.95 var(--display);letter-spacing:-.05em;color:#fff;font-variant-numeric:tabular-nums}
-.why-stats .w dd{background:linear-gradient(180deg,#FFF1C2 0%,#FFC74A 55%,#F4A71B 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.why-tiles{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:3px;margin-top:auto}
-.why-tiles i{display:block;aspect-ratio:9/16;border-radius:2px;background:rgba(255,255,255,.11)}
-.why-tiles i.w{background:linear-gradient(180deg,#FFEDB0,#FFC74A 55%,#E9A215);box-shadow:0 0 6px -1px rgba(255,185,46,.75)}
-.why-cap{font:500 12.5px/1.3 var(--ui);color:var(--paper-2)}
-.ladder{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:end;gap:8px;height:142px}
-.ladder li{display:flex;flex-direction:column-reverse;align-items:center;justify-content:flex-start;gap:5px;height:100%}
-.ladder li span{font:600 11.5px/1 var(--ui);color:var(--paper-2)}
-.ladder li i{display:block;width:100%;height:calc(102px * var(--v) / 74.2);min-height:4px;border-radius:6px 6px 3px 3px;background:linear-gradient(180deg,#7FF0CC,#1EA97F)}
-.ladder li:last-child i{background:linear-gradient(180deg,#C8FFEC,#3ED6A8)}
-.ladder li b{font:700 13px/1 var(--display);letter-spacing:-.03em;color:#fff;font-variant-numeric:tabular-nums}
-.why-foot{margin-top:auto;padding-top:12px;border-top:1px solid rgba(255,255,255,.08);font:600 15px/1.35 var(--ui);color:#fff}
-.why-sub{font:500 14px/1.4 var(--ui);color:var(--paper-2)}
-.roles{list-style:none;margin:0;padding:0;display:grid;gap:4px}
-.roles li{display:flex;align-items:center;gap:10px;font:600 14.5px/1.2 var(--ui);color:#fff}
-.roles .ic{flex:none;width:30px;height:30px}
-.role-off{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:12px;border-top:1px dashed rgba(255,255,255,.16);font:500 14px/1.3 var(--ui);color:var(--paper-2)}
-.role-off .ic{flex:none;width:30px;height:30px;filter:grayscale(1);opacity:.45}
-.role-off s{text-decoration-thickness:2px;text-decoration-color:#FF9A85}
-@media (max-width:900px){.why-grid{grid-template-columns:1fr}.why-col{padding:18px 18px 20px}.ladder{max-width:460px}}
-@media (max-width:900px) and (min-width:561px){.why-tiles{grid-template-columns:repeat(48,minmax(0,1fr))}}
-@media (max-width:640px){.why{padding:56px 0 16px}.why-stats dd{font-size:30px}}
-
-/* top bar with four links */
-@media (max-width:960px){.tb-nav a{padding:10px 8px;font-size:14px}}
-@media (max-width:880px){.topbar .tb-cta .lbl-full{display:none}.topbar .tb-cta .lbl-short{display:inline}}
-@media (max-width:720px){.tb-nav{display:none}}
-
-/* ---------- final CTA ---------- */
-.contact{padding:150px 0 170px}
-.contact-in{width:min(920px,calc(100% - 32px));margin:0 auto;text-align:center}
-.contact h2{font:800 clamp(36px,5.6vw,80px)/1.02 var(--display);letter-spacing:-.05em;color:#fff;text-wrap:balance}
-.ct-actions{margin-top:36px;display:flex;justify-content:center}
-.ct-small{margin-top:16px;font:500 15.5px/1.5 var(--ui);color:var(--paper-2)}
-.ct-form{max-width:720px;margin:32px auto 0;padding:22px;border-radius:22px;text-align:left}
-.ct-form[hidden]{display:none}
-.ct-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.fld{display:grid;gap:7px;font:600 12.5px/1.2 var(--ui);letter-spacing:.02em;color:var(--paper-2)}
-.fld:nth-child(3){grid-column:1/-1}
-.fld input,.fld select{width:100%;height:52px;padding:0 14px;border:0;border-radius:14px;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);font:500 16px/1 var(--ui);letter-spacing:0;color:#fff}
-.fld select{appearance:none;-webkit-appearance:none;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6' fill='none' stroke='%23AEB7D4' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:18px}
-.fld select option{color:#0E1530}
-.fld input::placeholder{color:#8F99BD}
-.fld input:focus-visible,.fld select:focus-visible{outline:none;background-color:rgba(255,255,255,.1);box-shadow:inset 0 0 0 2px #FFC74A}
-.ct-send{width:100%;margin-top:14px}
-.form-msg{min-height:24px;margin-top:12px;font:500 15px/1.45 var(--ui);color:var(--paper-2);text-align:center}
-.form-msg.err{color:#FFAA98}
-.form-msg.ok{color:#8FF2CF}
-@media (max-width:640px){.contact{padding:110px 0 130px}.ct-fields{grid-template-columns:1fr}.ct-form{padding:16px}}
-
-/* ---------- footer ---------- */
-.foot{padding:56px 0 40px;color:var(--paper-2);--focus:#F3F5FB;background:#0C1230;border-top:1px solid rgba(255,255,255,.06)}
-.foot-in{width:min(1180px,calc(100% - 32px));margin:0 auto;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:28px 40px;align-items:start}
-.foot-brand{display:flex;gap:14px;align-items:flex-start}
-.tb-cta .lbl-short{display:none}
-@media (max-width:420px){.tb-cta .lbl-full{display:none}.tb-cta .lbl-short{display:inline}.proof-stats{gap:10px}.proof-stats li{padding:12px 12px 14px}.proof-stats b{font-size:clamp(22px,7.1vw,30px)}}
-.tb-logo{display:block;height:26px;width:auto;aspect-ratio:756/162;color:inherit}
-.brand-ic{flex:none;width:40px;height:40px;border-radius:11px;box-shadow:0 6px 14px -6px rgba(11,17,25,.55)}
-.foot-brand{flex-direction:column;gap:12px}
-.foot-logo{display:block;height:34px;width:auto;aspect-ratio:756/162;color:#F8F9FA}
-@media (max-width:640px){.tb-logo{height:22px}.brand-ic{width:34px;height:34px;border-radius:10px}}
-.foot-brand p{font:400 15px/1.55 var(--ui)}
-.foot-brand b{display:block;font:700 20px/1.1 var(--display);letter-spacing:-.03em;color:#fff}
-.foot h3{margin-bottom:8px;font:600 13px/1.2 var(--ui);letter-spacing:.03em;color:#fff}
-.foot-list{list-style:none;padding:0;display:grid;gap:4px;font:400 15px/1.5 var(--ui)}
-.foot-list a{color:#fff;text-underline-offset:3px}
-
-.foot-note{grid-column:1/-1;padding-top:18px;border-top:1px solid rgba(255,255,255,.08);font:500 14px/1.5 var(--ui);color:#fff}
-@media (max-width:760px){.foot-in{grid-template-columns:1fr 1fr}.foot-brand{grid-column:1/-1}}
-
-/* ---------- phone top bar ---------- */
-@media (max-width:640px){
-  .topbar{top:8px;left:8px;right:8px;height:54px;padding:0 6px;border-radius:15px}
-  .tb-nav{display:none}
-  .tb-brand{gap:9px;font-size:15.5px;padding-right:6px}
-
-  .tb-cta{min-height:40px;padding:0 13px;font-size:13.5px;border-radius:11px}
-  section[id]{scroll-margin-top:72px}
-}
-
-/* ---------- reduced motion ---------- */
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
-}
-</style>
+<meta name="twitter:title" content="D7Tec · We scale mobile games">
+<meta name="twitter:description" content="User acquisition, creative, ASO and analytics for mobile games. From soft launch to profitable scale.">
+<meta name="twitter:image" content="https://www.d7tec.com/assets/og.jpg">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png">
+<link rel="icon" type="image/svg+xml" href="/assets/brand/d7tec-favicon.svg">
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+<!--i18n:head-->
+<link rel="canonical" href="https://www.d7tec.com/">
+<link rel="alternate" hreflang="en" href="https://www.d7tec.com/">
+<link rel="alternate" hreflang="ru" href="https://www.d7tec.com/ru/">
+<link rel="alternate" hreflang="fr" href="https://www.d7tec.com/fr/">
+<link rel="alternate" hreflang="de" href="https://www.d7tec.com/de/">
+<link rel="alternate" hreflang="es" href="https://www.d7tec.com/es/">
+<link rel="alternate" hreflang="x-default" href="https://www.d7tec.com/">
+<meta property="og:url" content="https://www.d7tec.com/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<!--/i18n:head-->
+<script src="/assets/js/boot.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.d7tec.com/#org","name":"D7Tec","url":"https://www.d7tec.com/","logo":"https://www.d7tec.com/assets/brand/apple-touch-icon.png","image":"https://www.d7tec.com/assets/og.jpg","description":"Mobile game growth studio: growth strategy, user acquisition, ad creative, app store optimization and analytics.","areaServed":"Worldwide","location":[{"@type":"Place","address":{"@type":"PostalAddress","addressLocality":"Tel Aviv","addressCountry":"IL"}},{"@type":"Place","address":{"@type":"PostalAddress","addressLocality":"Warsaw","addressCountry":"PL"}}],"knowsAbout":["Mobile game user acquisition","Mobile game marketing","Ad creative production","Playable ads","App store optimization","Custom product pages","Mobile attribution","ROAS optimization","Soft launch"],"makesOffer":[{"@type":"Offer","name":"Startup pack","description":"Account setup, creative production, UA, ASO and SMM for a game launch."},{"@type":"Offer","name":"Creative sprint","description":"30+ concepts and 120+ variants a month for teams that run media in-house."},{"@type":"Offer","name":"ASO & CPP program","description":"Keywords and metadata, screenshots, custom product pages and product page tests, 30+ locales."},{"@type":"Offer","name":"Managed UA","description":"Managed user acquisition for teams ready to scale paid media. The client owns the ad accounts."},{"@type":"Offer","name":"Full funnel","description":"UA, creative, ASO and measurement with one squad on one P&L."}]},{"@type":"WebSite","@id":"https://www.d7tec.com/#site","url":"https://www.d7tec.com/","name":"D7Tec","inLanguage":"en","publisher":{"@id":"https://www.d7tec.com/#org"}},{"@type":"WebPage","@id":"https://www.d7tec.com/#page","url":"https://www.d7tec.com/","name":"Mobile Game User Acquisition & Growth Studio | D7Tec","description":"D7Tec scales mobile games: user acquisition, ad creative, ASO and analytics, from soft launch to profitable ROAS.","isPartOf":{"@id":"https://www.d7tec.com/#site"},"about":{"@id":"https://www.d7tec.com/#org"},"primaryImageOfPage":"https://www.d7tec.com/assets/og.jpg"}]}</script>
+<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/home.css">
+<link rel="modulepreload" href="/assets/js/main.js">
+<link rel="modulepreload" href="/assets/js/site.js">
+<link rel="modulepreload" href="/assets/js/consent.js">
+<link rel="modulepreload" href="/assets/js/analytics.js">
+<link rel="modulepreload" href="/assets/js/a11y.js">
+<link rel="modulepreload" href="/assets/js/i18n.js">
+<link rel="modulepreload" href="/assets/js/config.js">
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="d7-wordmark" viewBox="14 13 756 162"><path fill="currentColor" fill-rule="evenodd" d="M 449.19 15.17 C 385.1 15.25, 383.63 15.26, 383.41 15.57 C 383.22 15.83, 383.18 18.69, 383.17 33.05 C 383.17 42.5, 383.12 50.49, 383.07 50.82 C 383.01 51.21, 383.06 51.53, 383.22 51.75 C 383.47 52.08, 383.69 52.08, 403.63 52.13 C 422.77 52.17, 423.8 52.19, 424.06 52.47 C 424.3 52.74, 424.33 57.7, 424.37 113.05 L 424.42 173.32 424.8 173.7 L 425.18 174.08 446.58 174.08 C 466.91 174.08, 468 174.07, 468.29 173.79 C 468.57 173.5, 468.59 170.79, 468.67 113.15 L 468.75 52.8 469.14 52.49 C 469.52 52.18, 470.22 52.17, 492.54 52.17 C 513.67 52.16, 515.59 52.14, 515.86 51.89 C 516.15 51.63, 516.17 50.81, 516.16 33.68 C 516.16 23.82, 516.11 15.66, 516.04 15.55 C 515.9 15.34, 515.06 14.97, 514.86 15.04 C 514.8 15.06, 485.25 15.12, 449.19 15.17 M 21.05 16.66 C 17.23 16.73, 15.96 16.8, 15.8 16.97 C 15.67 17.1, 15.58 17.64, 15.57 18.38 C 15.56 19.04, 15.54 54.2, 15.53 96.5 L 15.49 173.42 15.92 173.79 L 16.35 174.17 73.69 174.17 C 112.57 174.17, 131.68 174.11, 133.06 173.99 C 134.17 173.89, 135.76 173.75, 136.58 173.67 C 138.82 173.45, 143.48 172.73, 145.75 172.24 C 146.85 172.01, 147.97 171.78, 148.25 171.72 C 148.72 171.63, 151.05 171, 154.17 170.11 C 159.33 168.64, 163.24 167.19, 167.43 165.19 C 170.87 163.55, 173.68 162.12, 174.33 161.67 C 174.56 161.51, 175.13 161.18, 175.58 160.93 C 176.9 160.24, 181.57 157.19, 182.58 156.38 C 183.12 155.94, 185.51 154.1, 187 152.97 C 188.26 152.01, 195.14 145.05, 197.12 142.72 C 199.07 140.43, 200.32 138.64, 203.65 133.42 C 203.94 132.96, 204.83 131.27, 205.63 129.65 C 207.78 125.31, 207.68 125.52, 208.9 122.25 C 209.14 121.61, 209.48 120.75, 209.65 120.33 C 210.17 119.11, 211.8 113.53, 212.08 112 C 212.14 111.68, 212.33 110.97, 212.5 110.42 C 212.68 109.87, 212.89 108.82, 212.99 108.08 C 213.08 107.35, 213.24 106.11, 213.35 105.33 C 213.73 102.46, 213.82 100.64, 213.83 95.83 C 213.83 91.36, 213.79 90.55, 213.33 86.84 C 213.06 84.59, 212.73 82.38, 212.6 81.92 C 212.46 81.46, 212.24 80.45, 212.09 79.67 C 211.94 78.89, 211.68 77.76, 211.5 77.17 C 211.32 76.57, 210.94 75.26, 210.66 74.25 C 210.15 72.46, 209.14 69.53, 208.49 67.97 C 208.31 67.54, 208.17 67.11, 208.17 67.01 C 208.17 66.29, 204.3 58.44, 203.35 57.23 C 203.16 56.99, 203 56.73, 203 56.65 C 203 56.53, 201.48 54.16, 200.59 52.88 C 200.45 52.68, 199.98 52.01, 199.56 51.39 C 197.89 48.96, 193.54 44.02, 190.17 40.74 C 188.04 38.68, 184.53 35.73, 183.25 34.94 C 182.98 34.77, 182.71 34.57, 182.67 34.5 C 182.62 34.44, 182.28 34.18, 181.92 33.94 C 181.55 33.69, 180.95 33.27, 180.58 33 C 179.79 32.4, 178.04 31.23, 177 30.6 C 176.59 30.34, 175.84 29.88, 175.34 29.57 C 174.84 29.26, 174.34 29, 174.24 29 C 174.13 29, 173.76 28.78, 173.42 28.5 C 173.07 28.22, 172.67 28, 172.52 28 C 172.37 28, 171.91 27.77, 171.5 27.5 C 171.09 27.23, 170.67 27, 170.58 27 C 170.49 27, 169.52 26.55, 168.42 26 C 167.32 25.45, 166.3 25, 166.17 25 C 166.03 25, 165.66 24.84, 165.35 24.66 C 164.78 24.3, 163.44 23.76, 161.47 23.08 C 160.86 22.86, 160.15 22.58, 159.88 22.44 C 159.62 22.31, 158.92 22.07, 158.33 21.92 C 157.73 21.76, 157.17 21.57, 157.07 21.49 C 156.97 21.4, 156.33 21.2, 155.65 21.02 C 154.97 20.85, 153.93 20.55, 153.33 20.36 C 151.99 19.93, 149.79 19.36, 148.25 19.05 C 147.61 18.92, 146.33 18.63, 145.42 18.41 C 144.5 18.19, 143.05 17.93, 142.19 17.83 C 141.33 17.74, 140.56 17.62, 140.49 17.58 C 140.26 17.43, 137.86 17.16, 134.42 16.89 C 131.46 16.65, 125.11 16.62, 78.58 16.6 C 49.71 16.59, 23.82 16.62, 21.05 16.66 M 695.5 52.18 C 694.54 52.24, 692.81 52.45, 691.67 52.63 C 690.52 52.82, 689.1 53.02, 688.5 53.08 C 687.9 53.14, 686.97 53.34, 686.42 53.53 C 685.87 53.72, 684.72 53.97, 683.86 54.1 C 683.01 54.23, 682.1 54.45, 681.84 54.58 C 681.58 54.71, 680.78 54.94, 680.07 55.09 C 679.35 55.24, 678.5 55.49, 678.18 55.66 C 677.85 55.82, 677.29 56.01, 676.93 56.07 C 676.56 56.14, 675.91 56.38, 675.47 56.6 C 675.04 56.82, 674.54 57, 674.37 57 C 674.2 57, 673.69 57.19, 673.24 57.42 C 672.79 57.65, 672.15 57.92, 671.83 58.02 C 671.51 58.12, 670.91 58.38, 670.5 58.59 C 670.09 58.8, 669.11 59.28, 668.33 59.66 C 667.55 60.04, 666.5 60.6, 666 60.92 C 665.5 61.23, 664.75 61.68, 664.33 61.92 C 663.92 62.15, 663.34 62.51, 663.05 62.71 C 662.76 62.92, 662.2 63.27, 661.82 63.5 C 661.43 63.73, 660.81 64.16, 660.43 64.45 C 659.6 65.1, 658.81 65.72, 657.16 66.98 C 655.62 68.17, 651.93 71.78, 650.39 73.6 C 647.56 76.96, 645.96 79.03, 645.13 80.42 C 644.86 80.88, 644.35 81.7, 643.99 82.25 C 642.58 84.43, 640.65 88.44, 639.67 91.25 C 637.74 96.77, 637.32 98.21, 636.68 101.58 C 635.91 105.69, 635.76 107.57, 635.76 113.25 C 635.77 117.62, 635.82 118.83, 636.13 121.08 C 636.8 126.02, 638 130.74, 639.71 135.17 C 640.35 136.81, 642.93 142.28, 643.53 143.24 C 645.82 146.93, 646.33 147.71, 647.5 149.3 C 648.42 150.55, 651.09 153.59, 653 155.56 C 654.83 157.46, 657.87 160.04, 659.85 161.36 C 660.48 161.79, 661.22 162.32, 661.49 162.53 C 661.75 162.74, 662.36 163.14, 662.83 163.42 C 663.3 163.69, 664 164.11, 664.39 164.34 C 671.33 168.6, 678.06 171.02, 688.69 173.08 C 694.09 174.13, 692.06 174.08, 731.97 174.08 C 767.97 174.08, 768.53 174.08, 768.76 173.76 C 768.96 173.49, 769 170.9, 769 156.76 C 769 141.93, 768.97 140.03, 768.74 139.7 L 768.48 139.33 735.53 139.33 C 707.27 139.33, 702.21 139.3, 699.94 139.08 C 698.23 138.91, 697.02 138.71, 696.52 138.51 C 696.1 138.33, 695.37 138.11, 694.9 138.02 C 694.43 137.92, 693.68 137.66, 693.25 137.42 C 692.81 137.19, 692.35 137, 692.24 137 C 692.02 137, 689.85 135.9, 688.58 135.15 C 686.36 133.84, 683.28 131.02, 681.79 128.94 C 681.4 128.4, 680.85 127.64, 680.56 127.25 C 680.27 126.86, 679.98 126.37, 679.91 126.15 C 679.84 125.93, 679.62 125.52, 679.41 125.25 C 679.21 124.98, 678.98 124.49, 678.92 124.18 C 678.85 123.87, 678.62 123.28, 678.4 122.86 C 678.18 122.45, 678 121.97, 678 121.8 C 678 121.62, 677.8 120.98, 677.56 120.37 C 677 118.98, 676.84 117.79, 676.72 114.25 C 676.62 111.02, 676.87 107.84, 677.36 106.18 C 677.54 105.58, 677.8 104.63, 677.94 104.08 C 678.08 103.53, 678.33 102.86, 678.49 102.58 C 678.66 102.31, 678.84 101.86, 678.91 101.58 C 678.97 101.31, 679.19 100.82, 679.4 100.5 C 679.61 100.18, 679.84 99.73, 679.91 99.5 C 679.98 99.27, 680.2 98.86, 680.4 98.58 C 680.6 98.31, 680.86 97.86, 680.97 97.59 C 681.2 97.07, 681.4 96.8, 683.13 94.74 C 684.41 93.22, 685.04 92.63, 686.92 91.22 C 689.54 89.26, 693.2 87.49, 696.17 86.74 C 696.77 86.59, 697.66 86.37, 698.17 86.25 C 700.32 85.71, 702.76 85.48, 705.92 85.5 C 707.66 85.52, 722.41 85.52, 738.71 85.51 C 768.1 85.5, 768.34 85.5, 768.67 85.17 C 769 84.84, 769 84.61, 769 68.68 C 769 54.21, 768.97 52.5, 768.74 52.26 C 768.5 52.03, 765.04 52, 732.86 52.03 C 713.28 52.04, 696.46 52.11, 695.5 52.18 M 542.33 52.28 C 542.01 52.31, 540.89 52.48, 539.83 52.66 C 538.78 52.84, 537.35 53.03, 536.67 53.09 C 535.98 53.15, 535 53.34, 534.5 53.52 C 534 53.69, 532.87 53.95, 531.99 54.08 C 531.11 54.21, 529.99 54.47, 529.49 54.65 C 528.99 54.83, 528.1 55.07, 527.51 55.17 C 526.92 55.28, 526.22 55.47, 525.95 55.61 C 525.69 55.74, 524.97 55.99, 524.36 56.16 C 522.5 56.68, 521.12 57.17, 520.31 57.59 C 519.88 57.82, 519.44 58, 519.32 58 C 519.11 58, 516.93 58.99, 516.17 59.44 C 515.94 59.57, 515.49 59.8, 515.17 59.93 C 514.85 60.07, 514.4 60.29, 514.17 60.43 C 513.94 60.57, 513.38 60.86, 512.92 61.09 C 512.46 61.32, 511.69 61.75, 511.21 62.04 C 510.73 62.34, 509.86 62.87, 509.27 63.23 C 508.68 63.58, 507.86 64.14, 507.46 64.48 C 507.05 64.81, 506.42 65.31, 506.07 65.58 C 504.1 67.12, 499.45 71.51, 498.02 73.18 C 495.82 75.77, 493.95 78.43, 491.89 81.92 C 491.08 83.28, 489.38 86.58, 489.01 87.5 C 486.45 93.84, 485.59 96.46, 484.99 99.82 C 484.81 100.87, 484.61 101.78, 484.57 101.86 C 484.43 102.07, 483.85 107.12, 483.65 109.83 C 483.42 112.89, 483.55 119.25, 483.89 121.25 C 484.03 122.08, 484.22 123.27, 484.32 123.92 C 484.98 128.42, 486.86 135.11, 488.68 139.41 C 489.74 141.9, 491.05 144.31, 492.52 146.44 C 492.79 146.83, 493 147.18, 493 147.23 C 493 147.4, 494.23 149.22, 495.49 150.92 C 496.92 152.86, 502.2 158.19, 504.39 159.92 C 507.55 162.41, 507.45 162.34, 509.92 163.93 C 510.83 164.52, 511.65 165, 511.73 165 C 511.82 165, 512.12 165.17, 512.4 165.39 C 512.96 165.8, 516.63 167.64, 518.67 168.51 C 521.86 169.89, 524.98 170.94, 529.75 172.24 C 531.17 172.63, 534.98 173.35, 537.33 173.67 C 540.59 174.12, 544.34 174.17, 581.08 174.17 C 613.8 174.17, 619.32 174.13, 619.59 173.93 C 619.91 173.7, 619.92 173.31, 619.96 157.68 C 620 141.83, 620 141.67, 619.67 141.34 C 619.33 141, 619.2 141, 581.29 141 C 548 141, 543.13 140.97, 542.33 140.75 C 541.83 140.61, 540.78 140.34, 540 140.15 C 539.22 139.96, 538.36 139.67, 538.08 139.5 C 537.81 139.33, 537.3 139.14, 536.96 139.08 C 536.61 139.01, 536.15 138.82, 535.93 138.65 C 535.71 138.48, 535.21 138.18, 534.81 138 C 534.12 137.67, 532.94 136.97, 531.89 136.26 C 530.94 135.61, 528.93 133.74, 528.02 132.64 C 526.96 131.37, 526.18 130.16, 525.26 128.29 C 524.7 127.17, 524.64 126.94, 524.8 126.58 C 524.93 126.31, 525.12 126.17, 525.37 126.17 C 525.58 126.18, 529.5 126.14, 534.08 126.1 C 538.67 126.05, 561.44 126.01, 584.69 126.01 C 624.7 126, 626.98 125.98, 627.31 125.71 C 627.57 125.49, 627.72 125.02, 627.91 123.83 C 628.05 122.96, 628.47 120.52, 628.84 118.42 C 629.77 113.15, 629.94 110.75, 629.69 106.3 C 629.45 101.96, 629.31 100.75, 628.58 96.92 C 626.65 86.71, 622.81 78.56, 616.48 71.25 C 614.42 68.87, 611.61 66.04, 610.25 64.97 C 608.4 63.52, 605.45 61.51, 604.67 61.16 C 604.44 61.06, 604.03 60.81, 603.75 60.6 C 603.22 60.2, 599.26 58, 599.08 58 C 599.02 58, 598.75 57.85, 598.49 57.66 C 598.23 57.47, 597.63 57.21, 597.17 57.07 C 596.71 56.93, 596.09 56.68, 595.79 56.51 C 595.49 56.34, 594.99 56.15, 594.67 56.08 C 594.35 56.01, 593.79 55.81, 593.44 55.63 C 593.09 55.45, 592.27 55.2, 591.63 55.06 C 590.98 54.93, 590.24 54.71, 589.97 54.57 C 589.7 54.43, 588.85 54.2, 588.08 54.07 C 587.31 53.94, 586.37 53.71, 585.99 53.58 C 585.6 53.44, 584.45 53.22, 583.44 53.09 C 582.42 52.96, 580.83 52.72, 579.92 52.56 C 578.41 52.3, 576.54 52.26, 560.58 52.24 C 550.87 52.23, 542.65 52.24, 542.33 52.28 M 61.02 54.96 L 60.66 55.25 60.66 94.66 C 60.66 132.59, 60.67 134.07, 60.96 134.37 C 61.25 134.66, 62.53 134.67, 94.12 134.67 C 115.99 134.67, 127.23 134.62, 127.74 134.5 C 128.16 134.41, 129.33 134.22, 130.35 134.07 C 131.37 133.93, 132.77 133.64, 133.48 133.43 C 134.18 133.22, 135.05 132.96, 135.42 132.86 C 136.02 132.7, 136.91 132.42, 139 131.72 C 140.84 131.1, 141.79 130.72, 142.33 130.37 C 142.65 130.17, 143 130, 143.11 130 C 143.36 130, 145.79 128.76, 146.14 128.45 C 146.29 128.32, 146.69 128.12, 147.02 128.02 C 147.35 127.91, 147.79 127.64, 148 127.41 C 148.22 127.19, 148.46 127, 148.55 127 C 148.71 127, 149.38 126.53, 150.88 125.38 C 153.09 123.69, 154.99 121.98, 156.52 120.31 C 159.83 116.71, 161.61 114.27, 162.93 111.5 C 163.17 111, 163.46 110.47, 163.58 110.33 C 163.69 110.2, 163.88 109.78, 164 109.42 C 164.11 109.05, 164.34 108.52, 164.51 108.25 C 164.67 107.98, 164.9 107.38, 165.01 106.92 C 165.12 106.46, 165.35 105.82, 165.51 105.5 C 165.66 105.18, 165.89 104.47, 166 103.92 C 166.11 103.37, 166.34 102.35, 166.5 101.67 C 167.44 97.86, 167.32 90.9, 166.25 87.01 C 166.11 86.5, 166 85.87, 165.99 85.59 C 165.99 85.31, 165.84 84.67, 165.65 84.17 C 165.46 83.66, 165.21 82.85, 165.08 82.36 C 164.96 81.86, 164.67 81.08, 164.44 80.61 C 162.72 77.06, 162.25 76.16, 161.25 74.51 C 159.96 72.38, 156.39 68.19, 154.42 66.49 C 153.87 66.01, 153.11 65.35, 152.75 65.01 C 152.38 64.66, 151.78 64.18, 151.41 63.94 C 151.05 63.7, 150.41 63.24, 150 62.92 C 149.21 62.31, 148.42 61.83, 145.75 60.39 C 145.57 60.29, 144.85 59.94, 144.17 59.61 C 141.38 58.29, 140.41 57.9, 138.58 57.31 C 138.03 57.13, 137.25 56.87, 136.83 56.73 C 136.07 56.46, 132.71 55.67, 130.58 55.25 C 127.81 54.71, 124.96 54.67, 93.15 54.67 C 63.13 54.67, 61.35 54.68, 61.02 54.96 M 545.25 85.17 C 542.23 85.25, 541.34 85.33, 540.17 85.63 C 536.71 86.52, 532.9 88.27, 531.08 89.8 C 529.36 91.25, 526.57 94.53, 525.88 95.92 C 525.7 96.28, 525.44 96.81, 525.29 97.08 C 524.83 97.97, 524.29 99.4, 524.21 99.94 C 524.15 100.35, 524.21 100.51, 524.48 100.66 C 524.95 100.91, 591.21 100.91, 591.68 100.66 C 592.09 100.44, 592.11 99.3, 591.73 98.58 C 591.58 98.31, 591.33 97.71, 591.17 97.25 C 591.01 96.79, 590.68 96.13, 590.44 95.77 C 590.2 95.41, 590 95.05, 590 94.97 C 590 94.68, 588.8 93.09, 587.55 91.72 C 584.74 88.64, 580.84 86.54, 576.17 85.58 C 574.27 85.19, 574.13 85.19, 561.58 85.14 C 554.62 85.11, 547.27 85.12, 545.25 85.17"/><path fill="#6A90C8" d="M201 16H328.5L303.29 55H227Z"/><path fill="#3C6795" d="M327.5 16H371V32L281 173H226Z"/></symbol><symbol id="d7-icon" viewBox="0 0 200 200"><rect width="200" height="200" rx="46" fill="#0B1119"/><g transform="translate(-106.79 34.24) scale(0.7353)"><path fill="#6A90C8" d="M201 16H328.5L303.29 55H227Z"/><path fill="#3C6795" d="M327.5 16H371V32L281 173H226Z"/></g></symbol></defs></svg>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-  <defs>
-    <symbol id="i-check" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="#3ED6A8"/><path d="M6 10.3l2.6 2.6L14.2 7" fill="none" stroke="#06281D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    
-  </defs>
-</svg>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="d7-wordmark" viewBox="14 13 756 162"><path fill="currentColor" fill-rule="evenodd" d="M 449.19 15.17 C 385.1 15.25, 383.63 15.26, 383.41 15.57 C 383.22 15.83, 383.18 18.69, 383.17 33.05 C 383.17 42.5, 383.12 50.49, 383.07 50.82 C 383.01 51.21, 383.06 51.53, 383.22 51.75 C 383.47 52.08, 383.69 52.08, 403.63 52.13 C 422.77 52.17, 423.8 52.19, 424.06 52.47 C 424.3 52.74, 424.33 57.7, 424.37 113.05 L 424.42 173.32 424.8 173.7 L 425.18 174.08 446.58 174.08 C 466.91 174.08, 468 174.07, 468.29 173.79 C 468.57 173.5, 468.59 170.79, 468.67 113.15 L 468.75 52.8 469.14 52.49 C 469.52 52.18, 470.22 52.17, 492.54 52.17 C 513.67 52.16, 515.59 52.14, 515.86 51.89 C 516.15 51.63, 516.17 50.81, 516.16 33.68 C 516.16 23.82, 516.11 15.66, 516.04 15.55 C 515.9 15.34, 515.06 14.97, 514.86 15.04 C 514.8 15.06, 485.25 15.12, 449.19 15.17 M 21.05 16.66 C 17.23 16.73, 15.96 16.8, 15.8 16.97 C 15.67 17.1, 15.58 17.64, 15.57 18.38 C 15.56 19.04, 15.54 54.2, 15.53 96.5 L 15.49 173.42 15.92 173.79 L 16.35 174.17 73.69 174.17 C 112.57 174.17, 131.68 174.11, 133.06 173.99 C 134.17 173.89, 135.76 173.75, 136.58 173.67 C 138.82 173.45, 143.48 172.73, 145.75 172.24 C 146.85 172.01, 147.97 171.78, 148.25 171.72 C 148.72 171.63, 151.05 171, 154.17 170.11 C 159.33 168.64, 163.24 167.19, 167.43 165.19 C 170.87 163.55, 173.68 162.12, 174.33 161.67 C 174.56 161.51, 175.13 161.18, 175.58 160.93 C 176.9 160.24, 181.57 157.19, 182.58 156.38 C 183.12 155.94, 185.51 154.1, 187 152.97 C 188.26 152.01, 195.14 145.05, 197.12 142.72 C 199.07 140.43, 200.32 138.64, 203.65 133.42 C 203.94 132.96, 204.83 131.27, 205.63 129.65 C 207.78 125.31, 207.68 125.52, 208.9 122.25 C 209.14 121.61, 209.48 120.75, 209.65 120.33 C 210.17 119.11, 211.8 113.53, 212.08 112 C 212.14 111.68, 212.33 110.97, 212.5 110.42 C 212.68 109.87, 212.89 108.82, 212.99 108.08 C 213.08 107.35, 213.24 106.11, 213.35 105.33 C 213.73 102.46, 213.82 100.64, 213.83 95.83 C 213.83 91.36, 213.79 90.55, 213.33 86.84 C 213.06 84.59, 212.73 82.38, 212.6 81.92 C 212.46 81.46, 212.24 80.45, 212.09 79.67 C 211.94 78.89, 211.68 77.76, 211.5 77.17 C 211.32 76.57, 210.94 75.26, 210.66 74.25 C 210.15 72.46, 209.14 69.53, 208.49 67.97 C 208.31 67.54, 208.17 67.11, 208.17 67.01 C 208.17 66.29, 204.3 58.44, 203.35 57.23 C 203.16 56.99, 203 56.73, 203 56.65 C 203 56.53, 201.48 54.16, 200.59 52.88 C 200.45 52.68, 199.98 52.01, 199.56 51.39 C 197.89 48.96, 193.54 44.02, 190.17 40.74 C 188.04 38.68, 184.53 35.73, 183.25 34.94 C 182.98 34.77, 182.71 34.57, 182.67 34.5 C 182.62 34.44, 182.28 34.18, 181.92 33.94 C 181.55 33.69, 180.95 33.27, 180.58 33 C 179.79 32.4, 178.04 31.23, 177 30.6 C 176.59 30.34, 175.84 29.88, 175.34 29.57 C 174.84 29.26, 174.34 29, 174.24 29 C 174.13 29, 173.76 28.78, 173.42 28.5 C 173.07 28.22, 172.67 28, 172.52 28 C 172.37 28, 171.91 27.77, 171.5 27.5 C 171.09 27.23, 170.67 27, 170.58 27 C 170.49 27, 169.52 26.55, 168.42 26 C 167.32 25.45, 166.3 25, 166.17 25 C 166.03 25, 165.66 24.84, 165.35 24.66 C 164.78 24.3, 163.44 23.76, 161.47 23.08 C 160.86 22.86, 160.15 22.58, 159.88 22.44 C 159.62 22.31, 158.92 22.07, 158.33 21.92 C 157.73 21.76, 157.17 21.57, 157.07 21.49 C 156.97 21.4, 156.33 21.2, 155.65 21.02 C 154.97 20.85, 153.93 20.55, 153.33 20.36 C 151.99 19.93, 149.79 19.36, 148.25 19.05 C 147.61 18.92, 146.33 18.63, 145.42 18.41 C 144.5 18.19, 143.05 17.93, 142.19 17.83 C 141.33 17.74, 140.56 17.62, 140.49 17.58 C 140.26 17.43, 137.86 17.16, 134.42 16.89 C 131.46 16.65, 125.11 16.62, 78.58 16.6 C 49.71 16.59, 23.82 16.62, 21.05 16.66 M 695.5 52.18 C 694.54 52.24, 692.81 52.45, 691.67 52.63 C 690.52 52.82, 689.1 53.02, 688.5 53.08 C 687.9 53.14, 686.97 53.34, 686.42 53.53 C 685.87 53.72, 684.72 53.97, 683.86 54.1 C 683.01 54.23, 682.1 54.45, 681.84 54.58 C 681.58 54.71, 680.78 54.94, 680.07 55.09 C 679.35 55.24, 678.5 55.49, 678.18 55.66 C 677.85 55.82, 677.29 56.01, 676.93 56.07 C 676.56 56.14, 675.91 56.38, 675.47 56.6 C 675.04 56.82, 674.54 57, 674.37 57 C 674.2 57, 673.69 57.19, 673.24 57.42 C 672.79 57.65, 672.15 57.92, 671.83 58.02 C 671.51 58.12, 670.91 58.38, 670.5 58.59 C 670.09 58.8, 669.11 59.28, 668.33 59.66 C 667.55 60.04, 666.5 60.6, 666 60.92 C 665.5 61.23, 664.75 61.68, 664.33 61.92 C 663.92 62.15, 663.34 62.51, 663.05 62.71 C 662.76 62.92, 662.2 63.27, 661.82 63.5 C 661.43 63.73, 660.81 64.16, 660.43 64.45 C 659.6 65.1, 658.81 65.72, 657.16 66.98 C 655.62 68.17, 651.93 71.78, 650.39 73.6 C 647.56 76.96, 645.96 79.03, 645.13 80.42 C 644.86 80.88, 644.35 81.7, 643.99 82.25 C 642.58 84.43, 640.65 88.44, 639.67 91.25 C 637.74 96.77, 637.32 98.21, 636.68 101.58 C 635.91 105.69, 635.76 107.57, 635.76 113.25 C 635.77 117.62, 635.82 118.83, 636.13 121.08 C 636.8 126.02, 638 130.74, 639.71 135.17 C 640.35 136.81, 642.93 142.28, 643.53 143.24 C 645.82 146.93, 646.33 147.71, 647.5 149.3 C 648.42 150.55, 651.09 153.59, 653 155.56 C 654.83 157.46, 657.87 160.04, 659.85 161.36 C 660.48 161.79, 661.22 162.32, 661.49 162.53 C 661.75 162.74, 662.36 163.14, 662.83 163.42 C 663.3 163.69, 664 164.11, 664.39 164.34 C 671.33 168.6, 678.06 171.02, 688.69 173.08 C 694.09 174.13, 692.06 174.08, 731.97 174.08 C 767.97 174.08, 768.53 174.08, 768.76 173.76 C 768.96 173.49, 769 170.9, 769 156.76 C 769 141.93, 768.97 140.03, 768.74 139.7 L 768.48 139.33 735.53 139.33 C 707.27 139.33, 702.21 139.3, 699.94 139.08 C 698.23 138.91, 697.02 138.71, 696.52 138.51 C 696.1 138.33, 695.37 138.11, 694.9 138.02 C 694.43 137.92, 693.68 137.66, 693.25 137.42 C 692.81 137.19, 692.35 137, 692.24 137 C 692.02 137, 689.85 135.9, 688.58 135.15 C 686.36 133.84, 683.28 131.02, 681.79 128.94 C 681.4 128.4, 680.85 127.64, 680.56 127.25 C 680.27 126.86, 679.98 126.37, 679.91 126.15 C 679.84 125.93, 679.62 125.52, 679.41 125.25 C 679.21 124.98, 678.98 124.49, 678.92 124.18 C 678.85 123.87, 678.62 123.28, 678.4 122.86 C 678.18 122.45, 678 121.97, 678 121.8 C 678 121.62, 677.8 120.98, 677.56 120.37 C 677 118.98, 676.84 117.79, 676.72 114.25 C 676.62 111.02, 676.87 107.84, 677.36 106.18 C 677.54 105.58, 677.8 104.63, 677.94 104.08 C 678.08 103.53, 678.33 102.86, 678.49 102.58 C 678.66 102.31, 678.84 101.86, 678.91 101.58 C 678.97 101.31, 679.19 100.82, 679.4 100.5 C 679.61 100.18, 679.84 99.73, 679.91 99.5 C 679.98 99.27, 680.2 98.86, 680.4 98.58 C 680.6 98.31, 680.86 97.86, 680.97 97.59 C 681.2 97.07, 681.4 96.8, 683.13 94.74 C 684.41 93.22, 685.04 92.63, 686.92 91.22 C 689.54 89.26, 693.2 87.49, 696.17 86.74 C 696.77 86.59, 697.66 86.37, 698.17 86.25 C 700.32 85.71, 702.76 85.48, 705.92 85.5 C 707.66 85.52, 722.41 85.52, 738.71 85.51 C 768.1 85.5, 768.34 85.5, 768.67 85.17 C 769 84.84, 769 84.61, 769 68.68 C 769 54.21, 768.97 52.5, 768.74 52.26 C 768.5 52.03, 765.04 52, 732.86 52.03 C 713.28 52.04, 696.46 52.11, 695.5 52.18 M 542.33 52.28 C 542.01 52.31, 540.89 52.48, 539.83 52.66 C 538.78 52.84, 537.35 53.03, 536.67 53.09 C 535.98 53.15, 535 53.34, 534.5 53.52 C 534 53.69, 532.87 53.95, 531.99 54.08 C 531.11 54.21, 529.99 54.47, 529.49 54.65 C 528.99 54.83, 528.1 55.07, 527.51 55.17 C 526.92 55.28, 526.22 55.47, 525.95 55.61 C 525.69 55.74, 524.97 55.99, 524.36 56.16 C 522.5 56.68, 521.12 57.17, 520.31 57.59 C 519.88 57.82, 519.44 58, 519.32 58 C 519.11 58, 516.93 58.99, 516.17 59.44 C 515.94 59.57, 515.49 59.8, 515.17 59.93 C 514.85 60.07, 514.4 60.29, 514.17 60.43 C 513.94 60.57, 513.38 60.86, 512.92 61.09 C 512.46 61.32, 511.69 61.75, 511.21 62.04 C 510.73 62.34, 509.86 62.87, 509.27 63.23 C 508.68 63.58, 507.86 64.14, 507.46 64.48 C 507.05 64.81, 506.42 65.31, 506.07 65.58 C 504.1 67.12, 499.45 71.51, 498.02 73.18 C 495.82 75.77, 493.95 78.43, 491.89 81.92 C 491.08 83.28, 489.38 86.58, 489.01 87.5 C 486.45 93.84, 485.59 96.46, 484.99 99.82 C 484.81 100.87, 484.61 101.78, 484.57 101.86 C 484.43 102.07, 483.85 107.12, 483.65 109.83 C 483.42 112.89, 483.55 119.25, 483.89 121.25 C 484.03 122.08, 484.22 123.27, 484.32 123.92 C 484.98 128.42, 486.86 135.11, 488.68 139.41 C 489.74 141.9, 491.05 144.31, 492.52 146.44 C 492.79 146.83, 493 147.18, 493 147.23 C 493 147.4, 494.23 149.22, 495.49 150.92 C 496.92 152.86, 502.2 158.19, 504.39 159.92 C 507.55 162.41, 507.45 162.34, 509.92 163.93 C 510.83 164.52, 511.65 165, 511.73 165 C 511.82 165, 512.12 165.17, 512.4 165.39 C 512.96 165.8, 516.63 167.64, 518.67 168.51 C 521.86 169.89, 524.98 170.94, 529.75 172.24 C 531.17 172.63, 534.98 173.35, 537.33 173.67 C 540.59 174.12, 544.34 174.17, 581.08 174.17 C 613.8 174.17, 619.32 174.13, 619.59 173.93 C 619.91 173.7, 619.92 173.31, 619.96 157.68 C 620 141.83, 620 141.67, 619.67 141.34 C 619.33 141, 619.2 141, 581.29 141 C 548 141, 543.13 140.97, 542.33 140.75 C 541.83 140.61, 540.78 140.34, 540 140.15 C 539.22 139.96, 538.36 139.67, 538.08 139.5 C 537.81 139.33, 537.3 139.14, 536.96 139.08 C 536.61 139.01, 536.15 138.82, 535.93 138.65 C 535.71 138.48, 535.21 138.18, 534.81 138 C 534.12 137.67, 532.94 136.97, 531.89 136.26 C 530.94 135.61, 528.93 133.74, 528.02 132.64 C 526.96 131.37, 526.18 130.16, 525.26 128.29 C 524.7 127.17, 524.64 126.94, 524.8 126.58 C 524.93 126.31, 525.12 126.17, 525.37 126.17 C 525.58 126.18, 529.5 126.14, 534.08 126.1 C 538.67 126.05, 561.44 126.01, 584.69 126.01 C 624.7 126, 626.98 125.98, 627.31 125.71 C 627.57 125.49, 627.72 125.02, 627.91 123.83 C 628.05 122.96, 628.47 120.52, 628.84 118.42 C 629.77 113.15, 629.94 110.75, 629.69 106.3 C 629.45 101.96, 629.31 100.75, 628.58 96.92 C 626.65 86.71, 622.81 78.56, 616.48 71.25 C 614.42 68.87, 611.61 66.04, 610.25 64.97 C 608.4 63.52, 605.45 61.51, 604.67 61.16 C 604.44 61.06, 604.03 60.81, 603.75 60.6 C 603.22 60.2, 599.26 58, 599.08 58 C 599.02 58, 598.75 57.85, 598.49 57.66 C 598.23 57.47, 597.63 57.21, 597.17 57.07 C 596.71 56.93, 596.09 56.68, 595.79 56.51 C 595.49 56.34, 594.99 56.15, 594.67 56.08 C 594.35 56.01, 593.79 55.81, 593.44 55.63 C 593.09 55.45, 592.27 55.2, 591.63 55.06 C 590.98 54.93, 590.24 54.71, 589.97 54.57 C 589.7 54.43, 588.85 54.2, 588.08 54.07 C 587.31 53.94, 586.37 53.71, 585.99 53.58 C 585.6 53.44, 584.45 53.22, 583.44 53.09 C 582.42 52.96, 580.83 52.72, 579.92 52.56 C 578.41 52.3, 576.54 52.26, 560.58 52.24 C 550.87 52.23, 542.65 52.24, 542.33 52.28 M 61.02 54.96 L 60.66 55.25 60.66 94.66 C 60.66 132.59, 60.67 134.07, 60.96 134.37 C 61.25 134.66, 62.53 134.67, 94.12 134.67 C 115.99 134.67, 127.23 134.62, 127.74 134.5 C 128.16 134.41, 129.33 134.22, 130.35 134.07 C 131.37 133.93, 132.77 133.64, 133.48 133.43 C 134.18 133.22, 135.05 132.96, 135.42 132.86 C 136.02 132.7, 136.91 132.42, 139 131.72 C 140.84 131.1, 141.79 130.72, 142.33 130.37 C 142.65 130.17, 143 130, 143.11 130 C 143.36 130, 145.79 128.76, 146.14 128.45 C 146.29 128.32, 146.69 128.12, 147.02 128.02 C 147.35 127.91, 147.79 127.64, 148 127.41 C 148.22 127.19, 148.46 127, 148.55 127 C 148.71 127, 149.38 126.53, 150.88 125.38 C 153.09 123.69, 154.99 121.98, 156.52 120.31 C 159.83 116.71, 161.61 114.27, 162.93 111.5 C 163.17 111, 163.46 110.47, 163.58 110.33 C 163.69 110.2, 163.88 109.78, 164 109.42 C 164.11 109.05, 164.34 108.52, 164.51 108.25 C 164.67 107.98, 164.9 107.38, 165.01 106.92 C 165.12 106.46, 165.35 105.82, 165.51 105.5 C 165.66 105.18, 165.89 104.47, 166 103.92 C 166.11 103.37, 166.34 102.35, 166.5 101.67 C 167.44 97.86, 167.32 90.9, 166.25 87.01 C 166.11 86.5, 166 85.87, 165.99 85.59 C 165.99 85.31, 165.84 84.67, 165.65 84.17 C 165.46 83.66, 165.21 82.85, 165.08 82.36 C 164.96 81.86, 164.67 81.08, 164.44 80.61 C 162.72 77.06, 162.25 76.16, 161.25 74.51 C 159.96 72.38, 156.39 68.19, 154.42 66.49 C 153.87 66.01, 153.11 65.35, 152.75 65.01 C 152.38 64.66, 151.78 64.18, 151.41 63.94 C 151.05 63.7, 150.41 63.24, 150 62.92 C 149.21 62.31, 148.42 61.83, 145.75 60.39 C 145.57 60.29, 144.85 59.94, 144.17 59.61 C 141.38 58.29, 140.41 57.9, 138.58 57.31 C 138.03 57.13, 137.25 56.87, 136.83 56.73 C 136.07 56.46, 132.71 55.67, 130.58 55.25 C 127.81 54.71, 124.96 54.67, 93.15 54.67 C 63.13 54.67, 61.35 54.68, 61.02 54.96 M 545.25 85.17 C 542.23 85.25, 541.34 85.33, 540.17 85.63 C 536.71 86.52, 532.9 88.27, 531.08 89.8 C 529.36 91.25, 526.57 94.53, 525.88 95.92 C 525.7 96.28, 525.44 96.81, 525.29 97.08 C 524.83 97.97, 524.29 99.4, 524.21 99.94 C 524.15 100.35, 524.21 100.51, 524.48 100.66 C 524.95 100.91, 591.21 100.91, 591.68 100.66 C 592.09 100.44, 592.11 99.3, 591.73 98.58 C 591.58 98.31, 591.33 97.71, 591.17 97.25 C 591.01 96.79, 590.68 96.13, 590.44 95.77 C 590.2 95.41, 590 95.05, 590 94.97 C 590 94.68, 588.8 93.09, 587.55 91.72 C 584.74 88.64, 580.84 86.54, 576.17 85.58 C 574.27 85.19, 574.13 85.19, 561.58 85.14 C 554.62 85.11, 547.27 85.12, 545.25 85.17"/><path fill="#6A90C8" d="M201 16H328.5L303.29 55H227Z"/><path fill="#3C6795" d="M327.5 16H371V32L281 173H226Z"/></symbol></defs></svg>
 
-<a class="skip-link" href="#proof">Skip to content</a>
-<div class="env" aria-hidden="true"></div>
-
-<header class="topbar glass" id="topbar">
-  <a class="tb-brand" href="#top" aria-label="D7Tec, back to top"><svg class="tb-logo" aria-hidden="true" focusable="false"><use href="#d7-wordmark"/></svg></a>
-  <nav class="tb-nav" aria-label="Sections"><a href="#why">Why D7Tec</a><a href="#how">How we work</a><a href="#results">Results</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></nav>
-  <a class="btn btn-sm tb-cta" href="#contact" data-open-form aria-label="Talk to a Growth Lead"><span class="lbl-full">Talk to a Growth Lead</span><span class="lbl-short">Talk to us</span></a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="#top" aria-label="D7Tec, back to top"><svg viewBox="14 13 756 162" aria-hidden="true" focusable="false"><use href="#d7-wordmark"/></svg></a>
+    <nav class="topnav" aria-label="Primary">
+      <ul>
+        <li><a href="#why">Why D7Tec</a></li>
+        <li><a href="#how">How we work</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <!--i18n:switch--><details class="lang"><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>EN</span></summary><ul><li><a href="/" lang="en" hreflang="en" aria-current="true">English</a></li><li><a href="/ru/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/" lang="es" hreflang="es">Español</a></li></ul></details><!--/i18n:switch-->
+    <details class="menu">
+      <summary>Menu</summary>
+      <ul>
+        <li><a href="#why">Why D7Tec</a></li>
+        <li><a href="#how">How we work</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </details>
+  </div>
 </header>
-<main>
-<section class="hero" id="top" aria-labelledby="heroTitle">
-  <div class="hero-in">
-    <div class="hero-copy">
-      <p class="brand"><svg class="brand-ic" aria-hidden="true" focusable="false"><use href="#d7-icon"/></svg><span><b>D7Tec</b>, mobile growth studio</span></p>
-      <h1 id="heroTitle"><span class="h1-main">We scale mobile games.</span><span class="h1-sub">Strategy. Creative. User Acquisition. Analytics.</span></h1>
-      <p class="pitch">From soft launch to profitable scale.</p>
-      <div class="hero-cta"><a class="btn btn-lg" href="#contact" data-open-form><span>Start scaling →</span></a><a class="btn btn-lg btn-light" href="#results"><span>See our results →</span></a></div>
+
+<nav class="localbar" aria-label="On this page" data-tone="light">
+  <div class="localbar-in">
+    <p class="lb-name" data-chapter>D7Tec</p>
+    <ul class="lb-links">
+      <li><a href="#how">Stages</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#packages">Compare packages</a></li>
+    </ul>
+    <a class="pill pill--sm" href="#contact" data-open-form><span class="lbl-full">Talk to a Growth Lead</span><span class="lbl-short">Talk to us</span></a>
+  </div>
+</nav>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="top" aria-label="Overview" data-tone="light">
+    <h1 class="h1-main" id="heroTitle">We scale mobile games.</h1>
+    <p class="sub h1-sub">Strategy. Creative. User Acquisition. Analytics.</p>
+    <p class="sub sub--grey pitch">From soft launch to profitable scale.</p>
+    <div class="cta">
+      <a class="pill" href="#contact" data-open-form>Start scaling</a>
+      <a class="link" href="#results">See our results</a>
     </div>
 
-    <aside class="cr" id="ctrl" aria-label="UA control room, sample account">
-      <div class="cr-head"><span class="cr-live" aria-hidden="true"></span><span class="cr-name">UA control room</span><span class="cr-meta">Sample account, last 30 days</span></div>
-      <dl class="cr-tiles">
-        <div class="cr-t" id="cSpend"><dt>Spend</dt><dd><b class="cr-v" id="mSpend">$1.24M</b><span class="cr-d"><span class="up">▲ 26%</span><span class="lv">Today <b id="mToday">$31.4K</b></span></span></dd></div>
-        <div class="cr-t" id="cD7"><dt>D7 ROAS</dt><dd><b class="cr-v" id="mD7">31.8%</b><span class="cr-d"><span class="up">▲ 4.4 pts</span></span></dd></div>
-        <div class="cr-t" id="cD30"><dt>D30 ROAS</dt><dd><b class="cr-v" id="mD30">74.2%</b><span class="cr-d"><span class="up">▲ 10.3 pts</span></span></dd></div>
-        <div class="cr-t" id="cCpi"><dt>CPI</dt><dd><b class="cr-v" id="mCpi">$1.81</b><span class="cr-d"><span class="up">↓ 22%</span></span></dd></div>
-        <div class="cr-t" id="cWin"><dt>Creative winner</dt><dd><b class="cr-v" id="mWin">#142</b><span class="cr-d"><span class="lv">IPM <b>9.4</b></span></span></dd></div>
-        <div class="cr-t" id="cScale"><dt>Scaling</dt><dd><b class="cr-v good" id="mScale">+35%</b><span class="cr-d"><span class="lv">budget on #142</span></span></dd></div>
-      </dl>
-      <div class="cr-chart">
-        <p class="cr-ch"><b>Spend and D7 ROAS</b><span class="cr-key">Daily spend</span><span class="cr-key cr-key--t">Today</span><span class="cr-key cr-key--l">D7 ROAS</span></p>
-        <svg viewBox="0 0 560 112" aria-hidden="true" focusable="false"><line class="cr-base" x1="4" x2="556" y1="104.5" y2="104.5"/><g class="cr-bars"><rect x="8.0" y="49.8" width="10.3" height="54.2" rx="2"/><rect x="26.4" y="49.0" width="10.3" height="55.0" rx="2"/><rect x="44.8" y="45.3" width="10.3" height="58.7" rx="2"/><rect x="63.2" y="43.6" width="10.3" height="60.4" rx="2"/><rect x="81.6" y="48.0" width="10.3" height="56.0" rx="2"/><rect x="100.0" y="47.2" width="10.3" height="56.8" rx="2"/><rect x="118.4" y="44.0" width="10.3" height="60.0" rx="2"/><rect x="136.8" y="46.5" width="10.3" height="57.5" rx="2"/><rect x="155.2" y="44.1" width="10.3" height="59.9" rx="2"/><rect x="173.6" y="39.1" width="10.3" height="64.9" rx="2"/><rect x="192.0" y="40.3" width="10.3" height="63.7" rx="2"/><rect x="210.4" y="44.3" width="10.3" height="59.7" rx="2"/><rect x="228.8" y="45.1" width="10.3" height="58.9" rx="2"/><rect x="247.2" y="45.1" width="10.3" height="58.9" rx="2"/><rect x="265.6" y="42.2" width="10.3" height="61.8" rx="2"/><rect x="284.0" y="40.0" width="10.3" height="64.0" rx="2"/><rect x="302.4" y="37.8" width="10.3" height="66.2" rx="2"/><rect x="320.8" y="35.1" width="10.3" height="68.9" rx="2"/><rect x="339.2" y="42.1" width="10.3" height="61.9" rx="2"/><rect x="357.6" y="37.3" width="10.3" height="66.7" rx="2"/><rect x="376.0" y="39.9" width="10.3" height="64.1" rx="2"/><rect x="394.4" y="37.4" width="10.3" height="66.6" rx="2"/><rect x="412.8" y="31.4" width="10.3" height="72.6" rx="2"/><rect x="431.2" y="24.5" width="10.3" height="79.5" rx="2"/><rect x="449.6" y="22.0" width="10.3" height="82.0" rx="2"/><rect x="468.0" y="29.7" width="10.3" height="74.3" rx="2"/><rect x="486.4" y="26.7" width="10.3" height="77.3" rx="2"/><rect x="504.8" y="23.4" width="10.3" height="80.6" rx="2"/><rect x="523.2" y="21.0" width="10.3" height="83.0" rx="2"/><rect id="crToday" class="now" x="541.6" y="54.8" width="10.3" height="49.2" rx="2" data-max="56144"/></g><polyline class="cr-line" id="crRoas" points="13.2,71.2 31.6,67.4 50.0,69.1 68.4,73.9 86.8,64.9 105.2,63.7 123.6,70.4 142.0,66.9 160.4,62.4 178.8,61.3 197.2,67.7 215.6,63.4 234.0,56.1 252.4,57.5 270.8,63.6 289.2,56.7 307.6,51.6 326.0,54.8 344.4,56.3 362.8,50.2 381.2,47.2 399.6,56.7 418.0,49.1 436.4,45.8 454.8,49.3 473.2,52.6 491.6,45.7 510.0,39.1 528.4,46.9 546.8,46.8"/><circle class="cr-dot" id="crRoasDot" cx="546.8" cy="46.8" r="3.6"/></svg>
+    <div class="hero-stage">
+      <div class="notes notes--l" aria-hidden="true" data-in>
+        <div class="note"><p class="note-k"><span>Spend</span><sup>1</sup></p><p class="note-v" data-count data-delay="750">$1.24M</p><p class="note-d">▲ 26%</p></div>
+        <div class="note"><p class="note-k"><span>D7 ROAS</span><sup>1</sup></p><p class="note-v" data-count data-delay="750">31.8%</p><p class="note-d">▲ 4.4 pts</p></div>
       </div>
-      <div class="cr-low">
-        <div class="cr-box">
-          <p class="cr-k">Spend by channel</p>
-          <div class="cr-split" aria-hidden="true"><span style="--g:412;--c:#3A5BEA"></span><span style="--g:325;--c:#4E86F5"></span><span style="--g:228;--c:#2FB7C9"></span><span style="--g:150;--c:#3ED6A8"></span><span style="--g:125;--c:#FFB92E"></span></div>
-          <ul class="cr-leg">
-            <li style="--c:#3A5BEA">AppLovin <b>33%</b></li><li style="--c:#4E86F5">Meta <b>26%</b></li><li style="--c:#2FB7C9">Google <b>18%</b></li><li style="--c:#3ED6A8">TikTok <b>12%</b></li><li style="--c:#FFB92E">Unity <b>10%</b></li>
-          </ul>
+
+      <figure class="device device--hero">
+        <div class="screen">
+          <div class="scr">
+            <div class="s-status"><span>D7Tec</span><span>Sample account</span></div>
+            <p class="s-title"><span>UA control room</span><small>Sample account, last 30 days</small></p>
+            <div>
+              <p class="s-k">Spend</p>
+              <p class="s-row"><span class="s-v s-v--xl">$1.24M</span><span class="s-d">▲ 26%</span></p>
+              <p class="s-k">Today <b id="mToday">$31.4K</b></p>
+            </div>
+            <svg class="s-chart" viewBox="0 0 240 72" aria-hidden="true" focusable="false"><rect x="2" y="53.0" width="6" height="19.0" rx="3"/><rect x="12" y="56.2" width="6" height="15.8" rx="3"/><rect x="22" y="48.5" width="6" height="23.5" rx="3"/><rect x="32" y="50.8" width="6" height="21.2" rx="3"/><rect x="42" y="52.0" width="6" height="20.0" rx="3"/><rect x="52" y="42.2" width="6" height="29.8" rx="3"/><rect x="62" y="44.5" width="6" height="27.5" rx="3"/><rect x="72" y="44.8" width="6" height="27.2" rx="3"/><rect x="82" y="38.0" width="6" height="34.0" rx="3"/><rect x="92" y="44.2" width="6" height="27.8" rx="3"/><rect x="102" y="36.5" width="6" height="35.5" rx="3"/><rect x="112" y="30.8" width="6" height="41.2" rx="3"/><rect x="122" y="37.0" width="6" height="35.0" rx="3"/><rect x="132" y="30.2" width="6" height="41.8" rx="3"/><rect x="142" y="31.5" width="6" height="40.5" rx="3"/><rect x="152" y="24.8" width="6" height="47.2" rx="3"/><rect x="162" y="31.0" width="6" height="41.0" rx="3"/><rect x="172" y="24.2" width="6" height="47.8" rx="3"/><rect x="182" y="18.5" width="6" height="53.5" rx="3"/><rect x="192" y="23.8" width="6" height="48.2" rx="3"/><rect x="202" y="17.0" width="6" height="55.0" rx="3"/><rect x="212" y="18.2" width="6" height="53.8" rx="3"/><rect x="222" y="10.5" width="6" height="61.5" rx="3"/><rect class="today" x="232" y="12.8" width="6" height="59.2" rx="3"/><polyline points="5,47.0 15,47.9 25,47.7 35,43.2 45,46.6 55,41.5 65,37.7 75,41.1 85,36.6 95,37.0 105,32.5 115,35.8 125,31.4 135,27.6 145,30.3 155,25.9 165,26.2 175,21.2 185,22.1 195,20.6 205,22.2 215,17.2 225,18.1 235,18.4"/></svg>
+            <div class="s-grid">
+              <div class="s-card"><p class="s-k">D7 ROAS</p><p class="s-v">31.8%</p><p class="s-d">▲ 4.4 pts</p></div>
+              <div class="s-card"><p class="s-k">D30 ROAS</p><p class="s-v">74.2%</p><p class="s-d">▲ 10.3 pts</p></div>
+              <div class="s-card"><p class="s-k">CPI</p><p class="s-v">$1.81</p><p class="s-d">↓ 22%</p></div>
+              <div class="s-card"><p class="s-k">Creative winner</p><p class="s-v">#142</p><p class="s-d">IPM 9.4</p></div>
+            </div>
+            <div class="s-card">
+              <ul class="s-list">
+                <li><span><span class="s-k">Scaling</span><span class="s-line">+35% budget on #142</span></span><span class="s-tag s-tag--on">Scale</span></li>
+                <li><span>AppLovin geo split, +12% D7</span><span class="s-tag">Shift</span></li>
+                <li><span>Meta CPP #4, store CVR +8%</span><span class="s-tag">Test</span></li>
+              </ul>
+            </div>
+          </div>
         </div>
-        <div class="cr-box cr-feed-box">
-          <p class="cr-k">Decisions</p>
-          <ol class="cr-feed" id="crFeed" aria-label="Recent decisions">
-            <li data-ago="2"><span class="fd-t">2 min</span><span class="fd-a">#142 → Scale +35%</span><span class="fd-k k-scale">Scale</span></li>
-            <li data-ago="9"><span class="fd-t">9 min</span><span class="fd-a">AppLovin geo split → +12% D7</span><span class="fd-k k-shift">Shift</span></li>
-            <li data-ago="17"><span class="fd-t">17 min</span><span class="fd-a">Meta CPP #4 → store CVR +8%</span><span class="fd-k k-test">Test</span></li>
-            <li data-ago="34"><span class="fd-t">34 min</span><span class="fd-a">#121 → paused, D1 below target</span><span class="fd-k k-kill">Kill</span></li>
+        <figcaption class="vh">The UA control room on a phone screen.</figcaption>
+      </figure>
+
+      <div class="notes notes--r" aria-hidden="true" data-in>
+        <div class="note"><p class="note-k"><span>D30 ROAS</span><sup>1</sup></p><p class="note-v" data-count data-delay="750">74.2%</p><p class="note-d">▲ 10.3 pts</p></div>
+        <div class="note"><p class="note-k"><span>CPI</span><sup>1</sup></p><p class="note-v" data-count data-delay="750">$1.81</p><p class="note-d">↓ 22%</p></div>
+      </div>
+    </div>
+    <p class="hero-cap"><span>UA control room. Sample account, last 30 days.</span><sup><a href="#fn1" aria-label="Footnote 1">1</a></sup></p>
+  </section>
+
+  <!-- Proof -->
+  <section class="chapter chapter--fog" id="proof" aria-label="Proof" data-tone="light">
+    <div class="wrap">
+      <div class="head">
+        <h2 class="statement">Built for teams that own the number.</h2>
+      </div>
+      <div class="ledger">
+        <ul class="stats" data-in="li">
+          <li><b data-count>$420M+</b><span>Ad spend managed</span></li>
+          <li><b data-count>500M+</b><span>Installs acquired</span></li>
+          <li><b data-count>90+</b><span>Games scaled</span></li>
+          <li><b data-count>60+</b><span>Markets</span></li>
+        </ul>
+        <ul class="buy" data-in="li">
+          <li><h3>Where we buy</h3></li>
+          <li>Meta</li>
+          <li>Google Ads</li>
+          <li>TikTok</li>
+          <li>Apple Ads</li>
+          <li>Unity</li>
+          <li>Snapchat</li>
+          <li>AppLovin</li>
+          <li>Moloco</li>
+          <li>Mintegral</li>
+          <li>ironSource</li>
+          <li>Liftoff</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why D7Tec -->
+  <section class="chapter chapter--black" id="why" aria-label="Why D7Tec" data-tone="black">
+    <div class="wrap">
+      <div class="head">
+        <h2 class="statement">We don't work like an agency.</h2>
+        <p class="sub sub--grey">Creative. Data. Squad.</p>
+      </div>
+      <div class="why">
+        <article class="tile t-7">
+          <h3>Creatives are the new targeting.</h3>
+          <div class="rack-box" role="img" aria-label="142 creatives tested this month, 11 of them winners"><svg class="rack" data-in=".w rect" viewBox="0 0 604 172" aria-hidden="true" focusable="false">
+            <defs><pattern id="rack-p" width="17" height="46" patternUnits="userSpaceOnUse"><rect class="t" width="9" height="34" rx="4.5"/></pattern></defs>
+            <rect width="604" height="138" fill="url(#rack-p)"/>
+            <rect y="138" width="570" height="34" fill="url(#rack-p)"/>
+            <g class="w"><rect x="68" y="0" width="9" height="34" rx="4.5"/><rect x="323" y="0" width="9" height="34" rx="4.5"/><rect x="510" y="0" width="9" height="34" rx="4.5"/><rect x="153" y="46" width="9" height="34" rx="4.5"/><rect x="391" y="46" width="9" height="34" rx="4.5"/><rect x="561" y="46" width="9" height="34" rx="4.5"/><rect x="34" y="92" width="9" height="34" rx="4.5"/><rect x="238" y="92" width="9" height="34" rx="4.5"/><rect x="459" y="92" width="9" height="34" rx="4.5"/><rect x="119" y="138" width="9" height="34" rx="4.5"/><rect x="357" y="138" width="9" height="34" rx="4.5"/></g>
+          </svg></div>
+          <ul class="figs" data-in>
+            <li><b data-count data-delay="250">142</b><span><span>Creatives tested this month</span><sup><a href="#fn1" aria-label="Footnote 1">1</a></sup></span></li>
+            <li><b data-count data-delay="250">11</b><span>Winners</span></li>
+            <li><b data-count data-delay="250">7.7%</b><span>Win rate</span></li>
+          </ul>
+        </article>
+
+        <article class="tile t-5">
+          <h3>Every dollar. Every cohort. Every decision.</h3>
+          <div class="cohort" data-in="div" role="img" aria-label="Cohort ROAS by day since install: D0 6.1%, D1 11.4%, D3 19.6%, D7 31.8%, D30 74.2%">
+            <div class="h-d0"><b>6.1%</b><i></i><span>D0</span></div>
+            <div class="h-d1"><b>11.4%</b><i></i><span>D1</span></div>
+            <div class="h-d3"><b>19.6%</b><i></i><span>D3</span></div>
+            <div class="h-d7 is-d7"><b>31.8%</b><i></i><span>D7</span></div>
+            <div class="h-d30"><b>74.2%</b><i></i><span>D30</span></div>
+          </div>
+          <p class="cap"><span>Cohort ROAS by day since install, sample account</span><sup><a href="#fn2" aria-label="Footnote 2">2</a></sup></p>
+        </article>
+
+        <article class="tile t-5">
+          <h3>No black-box reporting.</h3>
+          <div class="own" data-in="li">
+            <p class="own-h" aria-hidden="true"><span>Asset</span><span>Owner</span></p>
+            <ul>
+              <li><span>Ad accounts</span><b>You</b></li>
+              <li><span>MMP</span><b>You</b></li>
+              <li><span>Raw data</span><b>You</b></li>
+            </ul>
+          </div>
+          <p class="cap">You own the ad accounts, the MMP and the raw data. Always.</p>
+        </article>
+
+        <article class="tile t-7">
+          <h3>You get a squad.</h3>
+          <ul class="squad" data-in="li">
+            <li>Growth Lead</li>
+            <li>UA Manager</li>
+            <li>Creative Strategist</li>
+            <li>Creative Team</li>
+            <li>Data Analyst</li>
+            <li class="instead">Instead of <s>an account manager</s></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How we work -->
+  <section id="how" aria-label="How we work">
+    <div class="chapter" data-tone="light">
+      <div class="wrap">
+        <div class="head">
+          <h2 class="statement">Where is your game?</h2>
+          <p class="sub">Four stages, one path to profitable scale. Pick yours and we start there.</p>
+        </div>
+
+        <div class="story" data-story>
+          <div class="story-frame">
+            <nav class="seg" aria-label="Stages">
+              <ol>
+                <li><a href="#stage-1">Pre-launch</a></li>
+                <li><a href="#stage-2">Soft launch</a></li>
+                <li><a href="#stage-3">Scale</a></li>
+                <li><a href="#stage-4">Live ops</a></li>
+              </ol>
+            </nav>
+
+            <div class="stages">
+              <article class="stage" id="stage-1">
+                <div class="stage-device">
+                  <div class="device" aria-hidden="true"><div class="screen">
+                    <div class="scr">
+                      <div class="s-status"><span>D7Tec</span><span>Stage 1</span></div>
+                      <p class="s-title"><span>Launch plan</span><small>Pre-launch</small></p>
+                      <div class="s-card"><ul class="s-list">
+                        <li><span>Market research</span><span class="s-check"></span></li>
+                        <li><span>Competitor analysis</span><span class="s-check"></span></li>
+                        <li><span>GTM strategy</span><span class="s-check"></span></li>
+                        <li><span>Tracking setup</span><span class="s-check s-check--off"></span></li>
+                      </ul></div>
+                      <div class="s-card"><p class="s-k">Growth Strategy</p><p>GTM, market analysis, economics, forecasting.</p></div>
+                      <div class="s-card"><p class="s-k">User Acquisition</p><p>Meta, Google, TikTok, AppLovin, Unity, Apple Ads, DSPs.</p></div>
+                      <div class="s-card"><p class="s-k">Analytics &amp; Attribution</p><p>AppsFlyer / Adjust, SKAN, dashboards, cohort economics.</p></div>
+                    </div>
+                  </div></div>
+                </div>
+                <div class="stage-copy">
+                  <p class="stage-n">Stage 1</p>
+                  <h3 class="stage-t">Pre-launch</h3>
+                  <p class="stage-s">Know the market before you spend.</p>
+                  <ul class="stage-l"><li>Market research</li><li>Competitor analysis</li><li>GTM strategy</li><li>Tracking setup</li></ul>
+                  <a class="link" href="#contact" data-stage="Pre-launch">I'm launching a game</a>
+                </div>
+              </article>
+
+              <article class="stage" id="stage-2">
+                <div class="stage-device">
+                  <div class="device" aria-hidden="true"><div class="screen">
+                    <div class="scr">
+                      <div class="s-status"><span>D7Tec</span><span>Sample account</span></div>
+                      <p class="s-title"><span>Creative testing</span><small>Soft launch</small></p>
+                      <div class="s-grid">
+                        <div class="s-card"><p class="s-k">Tested</p><p class="s-v">142</p></div>
+                        <div class="s-card"><p class="s-k">Winners</p><p class="s-v">11</p><p class="s-d">7.7% win rate</p></div>
+                      </div>
+                      <div class="s-card">
+                        <p class="s-row"><span class="s-k">Creative winner</span><span class="s-d">#142, IPM 9.4</span></p>
+                        <div class="s-tiles"><i></i><i></i><i class="win"></i><i></i></div>
+                      </div>
+                      <div class="s-card">
+                        <p class="s-k">Cohort ROAS, KPI validation</p>
+                        <div class="s-cols">
+                          <div class="h-d0"><span>6.1%</span><i></i><span>D0</span></div>
+                          <div class="h-d1"><span>11.4%</span><i></i><span>D1</span></div>
+                          <div class="h-d3"><span>19.6%</span><i></i><span>D3</span></div>
+                          <div class="h-d7 is-d7"><span>31.8%</span><i></i><span>D7</span></div>
+                          <div class="h-d30"><span>74.2%</span><i></i><span>D30</span></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div></div>
+                </div>
+                <div class="stage-copy">
+                  <p class="stage-n">Stage 2</p>
+                  <h3 class="stage-t">Soft launch</h3>
+                  <p class="stage-s">Validate the KPIs. Find the winners.</p>
+                  <ul class="stage-l"><li>KPI validation</li><li>Creative testing</li><li>CPI/LTV testing</li><li>Monetization review</li></ul>
+                  <a class="link" href="#contact" data-stage="Soft launch">I'm in soft launch</a>
+                </div>
+              </article>
+
+              <article class="stage" id="stage-3">
+                <div class="stage-device">
+                  <div class="device" aria-hidden="true"><div class="screen">
+                    <div class="scr">
+                      <div class="s-status"><span>D7Tec</span><span>Sample account</span></div>
+                      <p class="s-title"><span>UA scaling</span><small>Scale</small></p>
+                      <div>
+                        <p class="s-k">Spend, last 30 days</p>
+                        <p class="s-row"><span class="s-v s-v--xl">$1.24M</span><span class="s-d">▲ 26%</span></p>
+                      </div>
+                      <div class="s-card"><ul class="s-list">
+                        <li><span><span class="s-k">Scaling</span><span class="s-line">+35% budget on #142</span></span><span class="s-tag s-tag--on">Scale</span></li>
+                      </ul></div>
+                      <div class="s-card">
+                        <p class="s-k">Spend by channel</p>
+                        <div class="s-hbar"><span>AppLovin</span><i class="w-33"></i><span>33%</span></div>
+                        <div class="s-hbar"><span>Meta</span><i class="w-26"></i><span>26%</span></div>
+                        <div class="s-hbar"><span>Google</span><i class="w-18"></i><span>18%</span></div>
+                        <div class="s-hbar"><span>TikTok</span><i class="w-12"></i><span>12%</span></div>
+                        <div class="s-hbar"><span>Unity</span><i class="w-10"></i><span>10%</span></div>
+                      </div>
+                      <div class="s-grid">
+                        <div class="s-card"><p class="s-k">D7 ROAS</p><p class="s-v">31.8%</p><p class="s-d">▲ 4.4 pts</p></div>
+                        <div class="s-card"><p class="s-k">CPI</p><p class="s-v">$1.81</p><p class="s-d">↓ 22%</p></div>
+                      </div>
+                    </div>
+                  </div></div>
+                </div>
+                <div class="stage-copy">
+                  <p class="stage-n">Stage 3</p>
+                  <h3 class="stage-t">Scale</h3>
+                  <p class="stage-s">Scale what the cohorts prove.</p>
+                  <ul class="stage-l"><li>UA scaling</li><li>Channel expansion</li><li>ROAS optimization</li><li>Creative scaling</li></ul>
+                  <a class="link" href="#contact" data-stage="Scale">I'm ready to scale</a>
+                </div>
+              </article>
+
+              <article class="stage" id="stage-4">
+                <div class="stage-device">
+                  <div class="device" aria-hidden="true"><div class="screen">
+                    <div class="scr">
+                      <div class="s-status"><span>D7Tec</span><span>Sample account</span></div>
+                      <p class="s-title"><span>Live ops</span><small>Profitable scale</small></p>
+                      <div>
+                        <p class="s-k">D30 ROAS</p>
+                        <p class="s-row"><span class="s-v s-v--xl">74.2%</span><span class="s-d">▲ 10.3 pts</span></p>
+                      </div>
+                      <div class="s-card"><p class="s-k">Decisions</p><ul class="s-list">
+                        <li><span>Meta CPP #4, store CVR +8%</span><span class="s-tag">Test</span></li>
+                        <li><span>AppLovin geo split, +12% D7</span><span class="s-tag">Shift</span></li>
+                        <li><span>#121 paused, D1 below target</span><span class="s-tag">Kill</span></li>
+                      </ul></div>
+                      <div class="s-card"><ul class="s-list">
+                        <li><span>Re-engagement</span><span class="s-check"></span></li>
+                        <li><span>Creative refresh</span><span class="s-check"></span></li>
+                        <li><span>New geos</span><span class="s-check"></span></li>
+                        <li><span>Events</span><span class="s-check s-check--off"></span></li>
+                      </ul></div>
+                      <div class="s-grid">
+                        <div class="s-card"><p class="s-k">D7 ROAS</p><p class="s-v">31.8%</p></div>
+                        <div class="s-card"><p class="s-k">CPI</p><p class="s-v">$1.81</p></div>
+                      </div>
+                    </div>
+                  </div></div>
+                </div>
+                <div class="stage-copy">
+                  <p class="stage-n">Stage 4, profitable scale</p>
+                  <h3 class="stage-t">Live ops</h3>
+                  <p class="stage-s">Keep the scale profitable.</p>
+                  <ul class="stage-l"><li>Re-engagement</li><li>Creative refresh</li><li>New geos</li><li>Events</li></ul>
+                  <a class="link" href="#contact" data-stage="Live ops">I'm running live ops</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="chapter chapter--black" data-tone="black">
+      <div class="wrap">
+        <div class="head">
+          <h3 class="statement">The Scale Loop™</h3>
+          <p class="sub sub--grey">Stop buying agency hours. Buy a system.</p>
+        </div>
+        <div class="loop-wrap" data-in="li">
+          <ol class="loop">
+            <li><b>Measure</b><span>Data</span></li>
+            <li><b>Learn</b><span>Hypothesis</span></li>
+            <li><b>Create</b><span>Creative</span></li>
+            <li><b>Acquire</b><span>Traffic</span></li>
+            <li><b>Optimize</b><span>Cohort</span></li>
+            <li><b>Scale</b><span>Decision</span></li>
           </ol>
         </div>
       </div>
-    </aside>
-  </div>
-</section>
-
-<section class="proof" id="proof" aria-labelledby="proofTitle">
-  <header class="sec-head">
-    <h2 class="display" id="proofTitle">Built for teams that own the number.</h2>
-  </header>
-  <ul class="proof-stats">
-    <li><img class="ic" src="assets/icons/coins.png" width="64" height="64" alt="" loading="lazy"><b class="num">$420M+</b><span>Ad spend managed</span></li>
-    <li><img class="ic" src="assets/icons/phone-download.png" width="64" height="64" alt="" loading="lazy"><b class="num">500M+</b><span>Installs acquired</span></li>
-    <li><img class="ic" src="assets/icons/gamepad.png" width="64" height="64" alt="" loading="lazy"><b class="num">90+</b><span>Games scaled</span></li>
-    <li><img class="ic" src="assets/icons/globe.png" width="64" height="64" alt="" loading="lazy"><b class="num">60+</b><span>Markets</span></li>
-  </ul>
-  <div class="proof-nets">
-    <h3 class="proof-k">Where we buy</h3>
-    <ul class="nets">
-          <li><span class="net net--mark" title="Meta"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.915 4.03c-1.968 0-3.683 1.28-4.871 3.113C.704 9.208 0 11.883 0 14.449c0 .706.07 1.369.21 1.973a6.624 6.624 0 0 0 .265.86 5.297 5.297 0 0 0 .371.761c.696 1.159 1.818 1.927 3.593 1.927 1.497 0 2.633-.671 3.965-2.444.76-1.012 1.144-1.626 2.663-4.32l.756-1.339.186-.325c.061.1.121.196.183.3l2.152 3.595c.724 1.21 1.665 2.556 2.47 3.314 1.046.987 1.992 1.22 3.06 1.22 1.075 0 1.876-.355 2.455-.843a3.743 3.743 0 0 0 .81-.973c.542-.939.861-2.127.861-3.745 0-2.72-.681-5.357-2.084-7.45-1.282-1.912-2.957-2.93-4.716-2.93-1.047 0-2.088.467-3.053 1.308-.652.57-1.257 1.29-1.82 2.05-.69-.875-1.335-1.547-1.958-2.056-1.182-.966-2.315-1.303-3.454-1.303zm10.16 2.053c1.147 0 2.188.758 2.992 1.999 1.132 1.748 1.647 4.195 1.647 6.4 0 1.548-.368 2.9-1.839 2.9-.58 0-1.027-.23-1.664-1.004-.496-.601-1.343-1.878-2.832-4.358l-.617-1.028a44.908 44.908 0 0 0-1.255-1.98c.07-.109.141-.224.211-.327 1.12-1.667 2.118-2.602 3.358-2.602zm-10.201.553c1.265 0 2.058.791 2.675 1.446.307.327.737.871 1.234 1.579l-1.02 1.566c-.757 1.163-1.882 3.017-2.837 4.338-1.191 1.649-1.81 1.817-2.486 1.817-.524 0-1.038-.237-1.383-.794-.263-.426-.464-1.13-.464-2.046 0-2.221.63-4.535 1.66-6.088.454-.687.964-1.226 1.533-1.533a2.264 2.264 0 0 1 1.088-.285z"/></svg><span class="net-name">Meta</span></span></li>
-          <li><span class="net net--mark" title="Google Ads"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3.9998 22.9291C1.7908 22.9291 0 21.1383 0 18.9293s1.7908-3.9998 3.9998-3.9998 3.9998 1.7908 3.9998 3.9998-1.7908 3.9998-3.9998 3.9998zm19.4643-6.0004L15.4632 3.072C14.3586 1.1587 11.9121.5028 9.9988 1.6074S7.4295 5.1585 8.5341 7.0718l8.0009 13.8567c1.1046 1.9133 3.5511 2.5679 5.4644 1.4646 1.9134-1.1046 2.568-3.5511 1.4647-5.4644zM7.5137 4.8438L1.5645 15.1484A4.5 4.5 0 0 1 4 14.4297c2.5597-.0075 4.6248 2.1585 4.4941 4.7148l3.2168-5.5723-3.6094-6.25c-.4499-.7793-.6322-1.6394-.5878-2.4784z"/></svg><span class="net-name">Google Ads</span></span></li>
-          <li><span class="net net--mark" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg><span class="net-name">TikTok</span></span></li>
-          <li><span class="net net--mark" title="Apple Ads"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span class="net-name">Apple Ads</span></span></li>
-          <li><span class="net net--mark" title="Unity"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="m12.9288 4.2939 3.7997 2.1929c.1366.077.1415.2905 0 .3675l-4.515 2.6076a.4192.4192 0 0 1-.4246 0L7.274 6.8543c-.139-.0745-.1415-.293 0-.3675l3.7972-2.193V0L1.3758 5.5977V16.793l3.7177-2.1456v-4.3858c-.0025-.1565.1813-.2682.318-.1838l4.5148 2.6076a.4252.4252 0 0 1 .2136.3676v5.2127c.0025.1565-.1813.2682-.3179.1838l-3.7996-2.1929-3.7178 2.1457L12 24l9.6954-5.5977-3.7178-2.1457-3.7996 2.1929c-.1341.082-.3229-.0248-.3179-.1838V13.053c0-.1565.087-.2956.2136-.3676l4.5149-2.6076c.134-.082.3228.0224.3179.1838v4.3858l3.7177 2.1456V5.5977L12.9288 0Z"/></svg><span class="net-name">Unity</span></span></li>
-          <li><span class="net net--mark" title="Snapchat"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.206.793c.99 0 4.347.276 5.93 3.821.529 1.193.403 3.219.299 4.847l-.003.06c-.012.18-.022.345-.03.51.075.045.203.09.401.09.3-.016.659-.12 1.033-.301.165-.088.344-.104.464-.104.182 0 .359.029.509.09.45.149.734.479.734.838.015.449-.39.839-1.213 1.168-.089.029-.209.075-.344.119-.45.135-1.139.36-1.333.81-.09.224-.061.524.12.868l.015.015c.06.136 1.526 3.475 4.791 4.014.255.044.435.27.42.509 0 .075-.015.149-.045.225-.24.569-1.273.988-3.146 1.271-.059.091-.12.375-.164.57-.029.179-.074.36-.134.553-.076.271-.27.405-.555.405h-.03c-.135 0-.313-.031-.538-.074-.36-.075-.765-.135-1.273-.135-.3 0-.599.015-.913.074-.6.104-1.123.464-1.723.884-.853.599-1.826 1.288-3.294 1.288-.06 0-.119-.015-.18-.015h-.149c-1.468 0-2.427-.675-3.279-1.288-.599-.42-1.107-.779-1.707-.884-.314-.045-.629-.074-.928-.074-.54 0-.958.089-1.272.149-.211.043-.391.074-.54.074-.374 0-.523-.224-.583-.42-.061-.192-.09-.389-.135-.567-.046-.181-.105-.494-.166-.57-1.918-.222-2.95-.642-3.189-1.226-.031-.063-.052-.15-.055-.225-.015-.243.165-.465.42-.509 3.264-.54 4.73-3.879 4.791-4.02l.016-.029c.18-.345.224-.645.119-.869-.195-.434-.884-.658-1.332-.809-.121-.029-.24-.074-.346-.119-1.107-.435-1.257-.93-1.197-1.273.09-.479.674-.793 1.168-.793.146 0 .27.029.383.074.42.194.789.3 1.104.3.234 0 .384-.06.465-.105l-.046-.569c-.098-1.626-.225-3.651.307-4.837C7.392 1.077 10.739.807 11.727.807l.419-.015h.06z"/></svg><span class="net-name">Snapchat</span></span></li>
-          <li class="net-break" aria-hidden="true"></li>
-          <li><span class="net net--word" title="AppLovin">AppLovin</span></li>
-          <li><span class="net net--word" title="Moloco">Moloco</span></li>
-          <li><span class="net net--word" title="Mintegral">Mintegral</span></li>
-          <li><span class="net net--word" title="ironSource">ironSource</span></li>
-          <li><span class="net net--word" title="Liftoff">Liftoff</span></li>
-    </ul>
-  </div>
-</section>
-
-<div class="night">
-<section class="why" id="why" aria-labelledby="whyTitle">
-  <header class="sec-head">
-    <h2 class="display" id="whyTitle">Why D7Tec</h2>
-  </header>
-  <div class="why-grid">
-    <article class="why-col" aria-labelledby="whyCreative">
-      <p class="why-k"><img class="ic" src="assets/icons/clapper.png" width="40" height="40" alt="" loading="lazy">Creative</p>
-      <h3 id="whyCreative">Creatives are the new targeting.</h3>
-      <dl class="why-stats">
-        <div><dt>Creatives tested this month</dt><dd>142</dd></div>
-        <div class="w"><dt>Winners</dt><dd>11</dd></div>
-        <div><dt>Win rate</dt><dd>7.7%</dd></div>
-      </dl>
-      <div class="why-tiles" role="img" aria-label="One tile per creative tested this month: 142 tiles, 11 gold winners that beat the control."><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="w"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="w"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="w"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="w"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="w"></i><i class="w"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="w"></i><i></i><i class="w"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="w"></i><i class="w"></i><i></i><i></i><i class="w"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-    </article>
-    <article class="why-col" aria-labelledby="whyData">
-      <p class="why-k"><img class="ic" src="assets/icons/chart.png" width="40" height="40" alt="" loading="lazy">Data</p>
-      <h3 id="whyData">Every dollar. Every cohort. Every decision.</h3>
-      <p class="why-cap" id="ladderCap">Cohort ROAS by day since install, sample account</p>
-      <ol class="ladder" aria-labelledby="ladderCap"><li style="--v:6.1"><span>D0</span><i></i><b>6.1%</b></li><li style="--v:11.4"><span>D1</span><i></i><b>11.4%</b></li><li style="--v:19.6"><span>D3</span><i></i><b>19.6%</b></li><li style="--v:31.8"><span>D7</span><i></i><b>31.8%</b></li><li style="--v:74.2"><span>D30</span><i></i><b>74.2%</b></li></ol>
-      <p class="why-foot">No black-box reporting.</p>
-    </article>
-    <article class="why-col" aria-labelledby="whySquad">
-      <p class="why-k"><img class="ic" src="assets/icons/joystick.png" width="40" height="40" alt="" loading="lazy">Squad</p>
-      <h3 id="whySquad">We don't work like an agency.</h3>
-      <p class="why-sub">You get a squad:</p>
-      <ul class="roles"><li><img class="ic" src="assets/icons/compass.png" width="30" height="30" alt="" loading="lazy">Growth Lead</li><li><img class="ic" src="assets/icons/target.png" width="30" height="30" alt="" loading="lazy">UA Manager</li><li><img class="ic" src="assets/icons/bulb.png" width="30" height="30" alt="" loading="lazy">Creative Strategist</li><li><img class="ic" src="assets/icons/palette.png" width="30" height="30" alt="" loading="lazy">Creative Team</li><li><img class="ic" src="assets/icons/chart.png" width="30" height="30" alt="" loading="lazy">Data Analyst</li></ul>
-      <p class="role-off"><img class="ic" src="assets/icons/briefcase.png" width="30" height="30" alt="" loading="lazy"><span>Instead of <s>an account manager</s></span></p>
-    </article>
-  </div>
-</section>
-
-<section class="how" id="how" aria-labelledby="howTitle">
-  <header class="sec-head">
-    <h2 class="display" id="howTitle">How we work</h2>
-  </header>
-  <div class="how-in">
-    <div class="how-sub">
-      <h3 class="how-h">Where is your game?</h3>
-      <p>Four stages, one path to profitable scale. Pick yours and we start there.</p>
     </div>
-    <ol class="stages">
-      <li class="stage">
-        <p class="st-track" aria-hidden="true"><span class="st-node">1</span><span class="st-line"></span></p>
-        <div class="st-head"><img class="ic" src="assets/icons/compass.png" width="44" height="44" alt="" loading="lazy"><h4><span class="sr-only">Stage 1: </span>Pre-launch</h4></div>
-        <ul class="stage-items"><li>Market research</li><li>Competitor analysis</li><li>GTM strategy</li><li>Tracking setup</li></ul>
-        <a class="stage-cta" href="#contact" data-stage="Pre-launch">I'm launching a game →</a>
-      </li>
-      <li class="stage">
-        <p class="st-track" aria-hidden="true"><span class="st-node">2</span><span class="st-line"></span></p>
-        <div class="st-head"><img class="ic" src="assets/icons/flask.png" width="44" height="44" alt="" loading="lazy"><h4><span class="sr-only">Stage 2: </span>Soft launch</h4></div>
-        <ul class="stage-items"><li>KPI validation</li><li>Creative testing</li><li>CPI/LTV testing</li><li>Monetization review</li></ul>
-        <a class="stage-cta" href="#contact" data-stage="Soft launch">I'm in soft launch →</a>
-      </li>
-      <li class="stage">
-        <p class="st-track" aria-hidden="true"><span class="st-node">3</span><span class="st-line"></span></p>
-        <div class="st-head"><img class="ic" src="assets/icons/bars-up.png" width="44" height="44" alt="" loading="lazy"><h4><span class="sr-only">Stage 3: </span>Scale</h4></div>
-        <ul class="stage-items"><li>UA scaling</li><li>Channel expansion</li><li>ROAS optimization</li><li>Creative scaling</li></ul>
-        <a class="stage-cta" href="#contact" data-stage="Scale">I'm ready to scale →</a>
-      </li>
-      <li class="stage">
-        <p class="st-track st-track--end" aria-hidden="true"><span class="st-node">4</span><span class="st-line"></span><span class="st-end"><i></i>Profitable scale</span></p>
-        <div class="st-head"><img class="ic" src="assets/icons/calendar.png" width="44" height="44" alt="" loading="lazy"><h4><span class="sr-only">Stage 4: </span>Live ops</h4></div>
-        <ul class="stage-items"><li>Re-engagement</li><li>Creative refresh</li><li>New geos</li><li>Events</li></ul>
-        <a class="stage-cta" href="#contact" data-stage="Live ops">I'm running live ops →</a>
-      </li>
-    </ol>
-    <div class="loop" id="loop">
-      <div class="loop-head">
-        <h3 class="how-h" id="loopTitle">The Scale Loop™</h3>
-        <p class="loop-msg">Stop buying agency hours. Buy a system.</p>
-      </div>
-      <ol class="loop-steps" id="loopSteps" aria-label="The Scale Loop: Measure, Learn, Create, Acquire, Optimize, Scale, and again">
-        <li><span class="ls-ic"><img class="ic" src="assets/icons/gauge.png" width="48" height="48" alt="" loading="lazy"></span><b>Measure</b></li>
-        <li><span class="ls-ic"><img class="ic" src="assets/icons/bulb.png" width="48" height="48" alt="" loading="lazy"></span><b>Learn</b></li>
-        <li><span class="ls-ic"><img class="ic" src="assets/icons/brush.png" width="48" height="48" alt="" loading="lazy"></span><b>Create</b></li>
-        <li><span class="ls-ic"><img class="ic" src="assets/icons/magnet.png" width="48" height="48" alt="" loading="lazy"></span><b>Acquire</b></li>
-        <li><span class="ls-ic"><img class="ic" src="assets/icons/sliders.png" width="48" height="48" alt="" loading="lazy"></span><b>Optimize</b></li>
-        <li><span class="ls-ic"><img class="ic" src="assets/icons/tower.png" width="48" height="48" alt="" loading="lazy"></span><b>Scale</b></li>
-      </ol>
-      <p class="loop-core">Data → hypothesis → creative → traffic → cohort → decision.</p>
-    </div>
-  </div>
-</section>
+  </section>
 
-<section class="pillars" id="pillars" aria-labelledby="pilTitle">
-  <header class="sec-head">
-    <h2 class="display" id="pilTitle">What we actually do</h2>
-    <p>Six pillars, run by one squad.</p>
-  </header>
-  <ul class="pillar-grid">
-    <li class="pillar"><img class="ic" src="assets/icons/knight.png" width="76" height="76" alt="" loading="lazy"><div><h3>Growth Strategy</h3><p>GTM, market analysis, economics, forecasting.</p></div></li>
-    <li class="pillar"><img class="ic" src="assets/icons/target.png" width="76" height="76" alt="" loading="lazy"><div><h3>User Acquisition</h3><p>Meta, Google, TikTok, AppLovin, Unity, Apple Ads, DSPs.</p><ul class="net-row" aria-label="Channels"><li><span class="net net--mark" title="Meta"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.915 4.03c-1.968 0-3.683 1.28-4.871 3.113C.704 9.208 0 11.883 0 14.449c0 .706.07 1.369.21 1.973a6.624 6.624 0 0 0 .265.86 5.297 5.297 0 0 0 .371.761c.696 1.159 1.818 1.927 3.593 1.927 1.497 0 2.633-.671 3.965-2.444.76-1.012 1.144-1.626 2.663-4.32l.756-1.339.186-.325c.061.1.121.196.183.3l2.152 3.595c.724 1.21 1.665 2.556 2.47 3.314 1.046.987 1.992 1.22 3.06 1.22 1.075 0 1.876-.355 2.455-.843a3.743 3.743 0 0 0 .81-.973c.542-.939.861-2.127.861-3.745 0-2.72-.681-5.357-2.084-7.45-1.282-1.912-2.957-2.93-4.716-2.93-1.047 0-2.088.467-3.053 1.308-.652.57-1.257 1.29-1.82 2.05-.69-.875-1.335-1.547-1.958-2.056-1.182-.966-2.315-1.303-3.454-1.303zm10.16 2.053c1.147 0 2.188.758 2.992 1.999 1.132 1.748 1.647 4.195 1.647 6.4 0 1.548-.368 2.9-1.839 2.9-.58 0-1.027-.23-1.664-1.004-.496-.601-1.343-1.878-2.832-4.358l-.617-1.028a44.908 44.908 0 0 0-1.255-1.98c.07-.109.141-.224.211-.327 1.12-1.667 2.118-2.602 3.358-2.602zm-10.201.553c1.265 0 2.058.791 2.675 1.446.307.327.737.871 1.234 1.579l-1.02 1.566c-.757 1.163-1.882 3.017-2.837 4.338-1.191 1.649-1.81 1.817-2.486 1.817-.524 0-1.038-.237-1.383-.794-.263-.426-.464-1.13-.464-2.046 0-2.221.63-4.535 1.66-6.088.454-.687.964-1.226 1.533-1.533a2.264 2.264 0 0 1 1.088-.285z"/></svg><span class="sr-only">Meta</span></span></li><li><span class="net net--mark" title="Google Ads"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3.9998 22.9291C1.7908 22.9291 0 21.1383 0 18.9293s1.7908-3.9998 3.9998-3.9998 3.9998 1.7908 3.9998 3.9998-1.7908 3.9998-3.9998 3.9998zm19.4643-6.0004L15.4632 3.072C14.3586 1.1587 11.9121.5028 9.9988 1.6074S7.4295 5.1585 8.5341 7.0718l8.0009 13.8567c1.1046 1.9133 3.5511 2.5679 5.4644 1.4646 1.9134-1.1046 2.568-3.5511 1.4647-5.4644zM7.5137 4.8438L1.5645 15.1484A4.5 4.5 0 0 1 4 14.4297c2.5597-.0075 4.6248 2.1585 4.4941 4.7148l3.2168-5.5723-3.6094-6.25c-.4499-.7793-.6322-1.6394-.5878-2.4784z"/></svg><span class="sr-only">Google Ads</span></span></li><li><span class="net net--mark" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg><span class="sr-only">TikTok</span></span></li><li><span class="net net--word" title="AppLovin">AppLovin</span></li><li><span class="net net--mark" title="Unity"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="m12.9288 4.2939 3.7997 2.1929c.1366.077.1415.2905 0 .3675l-4.515 2.6076a.4192.4192 0 0 1-.4246 0L7.274 6.8543c-.139-.0745-.1415-.293 0-.3675l3.7972-2.193V0L1.3758 5.5977V16.793l3.7177-2.1456v-4.3858c-.0025-.1565.1813-.2682.318-.1838l4.5148 2.6076a.4252.4252 0 0 1 .2136.3676v5.2127c.0025.1565-.1813.2682-.3179.1838l-3.7996-2.1929-3.7178 2.1457L12 24l9.6954-5.5977-3.7178-2.1457-3.7996 2.1929c-.1341.082-.3229-.0248-.3179-.1838V13.053c0-.1565.087-.2956.2136-.3676l4.5149-2.6076c.134-.082.3228.0224.3179.1838v4.3858l3.7177 2.1456V5.5977L12.9288 0Z"/></svg><span class="sr-only">Unity</span></span></li><li><span class="net net--mark" title="Apple Ads"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span class="sr-only">Apple Ads</span></span></li></ul></div></li>
-    <li class="pillar"><img class="ic" src="assets/icons/clapper.png" width="76" height="76" alt="" loading="lazy"><div><h3>Creative Lab</h3><p>Video, UGC, playables, AI, concepts, testing.</p></div></li>
-    <li class="pillar"><img class="ic" src="assets/icons/storefront.png" width="76" height="76" alt="" loading="lazy"><div><h3>App Store Growth</h3><p>ASO, CPP, store testing, localization.</p></div></li>
-    <li class="pillar"><img class="ic" src="assets/icons/chart.png" width="76" height="76" alt="" loading="lazy"><div><h3>Analytics &amp; Attribution</h3><p>AppsFlyer / Adjust, SKAN, dashboards, cohort economics.</p></div></li>
-    <li class="pillar"><img class="ic" src="assets/icons/gem.png" width="76" height="76" alt="" loading="lazy"><div><h3>Monetization &amp; Retention</h3><p>IAP, ads, LTV, retention, re-engagement.</p></div></li>
-  </ul>
-</section>
-
-<section class="loot results" id="results" aria-labelledby="resTitle">
-  <header class="sec-head">
-    <h2 class="display" id="resTitle">Results</h2>
-    <p>Three games. Baseline, result and window on every card. Flip one to see how it was measured.</p>
-  </header>
-  <ul class="deck" id="deck">
-    <li class="tcard">
-      <article class="tc-3d" aria-labelledby="tc1">
-        <div class="face front">
-          <div class="tc-top"><h3 id="tc1">Wave Master</h3><span class="tc-meth" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 6.2A5.3 5.3 0 0 0 3.4 4.6M3 9.8a5.3 5.3 0 0 0 9.6 1.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M3.2 2.4v2.6h2.6M12.8 13.6V11h-2.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Method</span></div>
-          <p class="tc-genre"><span>Casual</span><span>14 weeks</span></p>
-          <dl class="tc-rows"><div><dt>Monthly spend</dt><dd>$40K → $280K<small>/month</small></dd></div><div><dt>D30 ROAS</dt><dd>38% → 67%</dd></div><div><dt>CPI</dt><dd>−$0.74</dd></div><div><dt>Revenue</dt><dd>+214%</dd></div></dl>
-        </div>
-        <div class="face back">
-          <p class="tc-back-title">Wave Master <span>How it was measured</span></p>
-          <dl class="tc-fields"><div><dt>Genre</dt><dd>Casual</dd></div><div><dt>Window</dt><dd>14 weeks, D30 cohorts</dd></div><div><dt>Baseline</dt><dd>Monthly average before we started</dd></div><div><dt>Measured with</dt><dd>MMP + SKAN + holdouts</dd></div></dl>
-          <p class="tc-foot"><span>Tap to flip back</span></p>
-        </div>
-      </article>
-      <button class="tc-flip" type="button" aria-pressed="false"><span class="sr-only">Flip the Wave Master card to see how it was measured</span></button>
-      <a class="tc-how" href="#">See exactly how we did it →</a>
-    </li>
-    <li class="tcard">
-      <article class="tc-3d" aria-labelledby="tc2">
-        <div class="face front">
-          <div class="tc-top"><h3 id="tc2">Vikings</h3><span class="tc-meth" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 6.2A5.3 5.3 0 0 0 3.4 4.6M3 9.8a5.3 5.3 0 0 0 9.6 1.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M3.2 2.4v2.6h2.6M12.8 13.6V11h-2.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Method</span></div>
-          <p class="tc-genre"><span>Strategy</span><span>16 weeks</span></p>
-          <dl class="tc-rows"><div><dt>Monthly spend</dt><dd>$90K → $520K<small>/month</small></dd></div><div><dt>D30 ROAS</dt><dd>14% → 26%</dd></div><div><dt>CPI</dt><dd>−$1.90</dd></div><div><dt>Revenue</dt><dd>+171%</dd></div></dl>
-        </div>
-        <div class="face back">
-          <p class="tc-back-title">Vikings <span>How it was measured</span></p>
-          <dl class="tc-fields"><div><dt>Genre</dt><dd>Strategy</dd></div><div><dt>Window</dt><dd>16 weeks, D30 cohorts</dd></div><div><dt>Baseline</dt><dd>Monthly average before we started</dd></div><div><dt>Measured with</dt><dd>MMP + SKAN + holdouts</dd></div></dl>
-          <p class="tc-foot"><span>Tap to flip back</span></p>
-        </div>
-      </article>
-      <button class="tc-flip" type="button" aria-pressed="false"><span class="sr-only">Flip the Vikings card to see how it was measured</span></button>
-      <a class="tc-how" href="#">See exactly how we did it →</a>
-    </li>
-    <li class="tcard">
-      <article class="tc-3d" aria-labelledby="tc3">
-        <div class="face front">
-          <div class="tc-top"><h3 id="tc3">Throne</h3><span class="tc-meth" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 6.2A5.3 5.3 0 0 0 3.4 4.6M3 9.8a5.3 5.3 0 0 0 9.6 1.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M3.2 2.4v2.6h2.6M12.8 13.6V11h-2.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Method</span></div>
-          <p class="tc-genre"><span>Strategy</span><span>10 weeks</span></p>
-          <dl class="tc-rows"><div><dt>Monthly spend</dt><dd>$60K → $410K<small>/month</small></dd></div><div><dt>D30 ROAS</dt><dd>19% → 31%</dd></div><div><dt>CPI</dt><dd>−$0.87</dd></div><div><dt>Revenue</dt><dd>+163%</dd></div></dl>
-        </div>
-        <div class="face back">
-          <p class="tc-back-title">Throne <span>How it was measured</span></p>
-          <dl class="tc-fields"><div><dt>Genre</dt><dd>Strategy</dd></div><div><dt>Window</dt><dd>10 weeks, D30 cohorts</dd></div><div><dt>Baseline</dt><dd>Monthly average before we started</dd></div><div><dt>Measured with</dt><dd>MMP + SKAN + holdouts</dd></div></dl>
-          <p class="tc-foot"><span>Tap to flip back</span></p>
-        </div>
-      </article>
-      <button class="tc-flip" type="button" aria-pressed="false"><span class="sr-only">Flip the Throne card to see how it was measured</span></button>
-      <a class="tc-how" href="#">See exactly how we did it →</a>
-    </li>
-  </ul>
-  <p class="deck-hint">Swipe for more results</p>
-</section>
-
-<section class="shop" id="pricing" aria-labelledby="pricingTitle">
-  <header class="sec-head">
-    <h2 class="display" id="pricingTitle">Pricing</h2>
-    <p>Prices in public. Rare in this niche, which is the point.</p>
-  </header>
-  <div class="price-wrap">
-    <article class="pack" aria-labelledby="packTitle">
-      <div class="pack-top">
-        <img class="ic pack-glyph" src="assets/icons/layers.png" width="62" height="62" alt="" loading="lazy">
-        <div class="pack-name"><span class="pack-tag">Best for launches</span><h3 id="packTitle">Startup pack</h3></div>
+  <!-- What we do -->
+  <section class="chapter" id="pillars" aria-label="What we actually do" data-tone="light">
+    <div class="wrap">
+      <div class="head">
+        <h2 class="statement">What we actually do</h2>
+        <p class="sub">Six pillars, run by one squad.</p>
       </div>
-      <div class="pack-buy">
-        <p class="pack-price"><span>From</span> <b>$12K</b> <span>per month</span></p>
-        <a class="btn btn-gold btn-lg" href="#contact" data-pack="Startup pack"><span>Get the startup pack</span></a>
-      </div>
-      <ul class="pack-items" aria-label="Bundle contents">
-        <li><img class="ic" src="assets/icons/key.png" width="32" height="32" alt="" loading="lazy"><div><b>Account setup</b><span>Ad accounts and tracking set up from day one. You own them.</span></div></li>
-        <li><img class="ic" src="assets/icons/clapper.png" width="32" height="32" alt="" loading="lazy"><div><b>Creative production</b><span>The launch set of ad creatives.</span></div></li>
-        <li><img class="ic" src="assets/icons/target.png" width="32" height="32" alt="" loading="lazy"><div><b>UA</b><span>Setup, infrastructure and ongoing management.</span></div></li>
-        <li><img class="ic" src="assets/icons/storefront.png" width="32" height="32" alt="" loading="lazy"><div><b>ASO</b><span>Setup and infrastructure for the store listing.</span></div></li>
-        <li><img class="ic" src="assets/icons/chat-heart.png" width="32" height="32" alt="" loading="lazy"><div><b>SMM</b><span>Social media set up for launch.</span></div></li>
+      <ul class="spec" data-in="li">
+        <li><h3>Growth Strategy</h3><p>GTM, market analysis, economics, forecasting.</p></li>
+        <li><h3>User Acquisition</h3><p>Meta, Google, TikTok, AppLovin, Unity, Apple Ads, DSPs.</p></li>
+        <li><h3>Creative Lab</h3><p>Video, UGC, playables, AI, concepts, testing.</p></li>
+        <li><h3>App Store Growth</h3><p>ASO, CPP, store testing, localization.</p></li>
+        <li><h3>Analytics &amp; Attribution</h3><p>AppsFlyer / Adjust, SKAN, dashboards, cohort economics.</p></li>
+        <li><h3>Monetization &amp; Retention</h3><p>IAP, ads, LTV, retention, re-engagement.</p></li>
       </ul>
-    </article>
-    <ul class="tiers" aria-label="More packages">
-      <li class="tier">
-        <div class="tier-top"><img class="ic" src="assets/icons/bolt.png" width="44" height="44" alt="" loading="lazy"><h3>Creative sprint</h3></div>
-        <p class="tier-for">For teams that run media in-house and need winners.</p>
-        <p class="tier-price"><span class="tp-pre">from</span> <b>$14K</b><span class="tp-unit">per month</span></p>
-        <ul class="tier-list"><li><span class="ic-stack chk"><svg class="ic-fallback" viewBox="0 0 20 20" aria-hidden="true"><use href="#i-check"/></svg><img class="ic" src="assets/icons/check.png" width="18" height="18" alt="" loading="lazy"></span><span>30+ concepts a month</span></li><li><span class="ic-stack chk"><svg class="ic-fallback" viewBox="0 0 20 20" aria-hidden="true"><use href="#i-check"/></svg><img class="ic" src="assets/icons/check.png" width="18" height="18" alt="" loading="lazy"></span><span>120+ variants</span></li><li><span class="ic-stack chk"><svg class="ic-fallback" viewBox="0 0 20 20" aria-hidden="true"><use href="#i-check"/></svg><img class="ic" src="assets/icons/check.png" width="18" height="18" alt="" loading="lazy"></span><span>Playables quoted per build</span></li></ul>
-        <a class="btn btn-ghost tier-btn" href="#contact" data-pack="Creative sprint"><span>Start a sprint</span></a>
-      </li>
-      <li class="tier">
-        <div class="tier-top"><img class="ic" src="assets/icons/storefront.png" width="44" height="44" alt="" loading="lazy"><h3>ASO &amp; CPP program</h3></div>
-        <p class="tier-for">For store conversion.</p>
-        <p class="tier-price"><span class="tp-pre">from</span> <b>$6K</b><span class="tp-unit">per month</span></p>
-        <ul class="tier-list"><li><span class="ic-stack chk"><svg class="ic-fallback" viewBox="0 0 20 20" aria-hidden="true"><use href="#i-check"/></svg><img class="ic" src="assets/icons/check.png" width="18" height="18" alt="" loading="lazy"></span><span>Keywords &amp; metadata</span></li><li><span class="ic-stack chk"><svg class="ic-fallback" viewBox="0 0 20 20" aria-hidden="true"><use href="#i-check"/></svg><img class="ic" src="assets/icons/check.png" width="18" height="18" alt="" loading="lazy"></span><span>Screenshots, CPPs and product page tests</span></li><li><span class="ic-stack chk"><svg class="ic-fallback" viewBox="0 0 20 20" aria-hidden="true"><use href="#i-check"/></svg><img class="ic" src="assets/icons/check.png" width="18" height="18" alt="" loading="lazy"></span><span>30+ locales</span></li></ul>
-        <a class="btn btn-ghost tier-btn" href="#contact" data-pack="ASO &amp; CPP program"><span>Grow the store page</span></a>
-      </li>
-      <li class="tier">
-        <div class="tier-top"><img class="ic" src="assets/icons/target.png" width="44" height="44" alt="" loading="lazy"><h3>Managed UA</h3></div>
-        <p class="tier-for">For teams ready to scale paid.</p>
-        <p class="tier-price"><b>10%</b><span class="tp-unit">of media spend</span></p>
-        <ul class="tier-list"><li><span class="ic-stack chk"><svg class="ic-fallback" viewBox="0 0 20 20" aria-hidden="true"><use href="#i-check"/></svg><img class="ic" src="assets/icons/check.png" width="18" height="18" alt="" loading="lazy"></span><span>$100K a month media minimum</span></li><li><span class="ic-stack chk"><svg class="ic-fallback" viewBox="0 0 20 20" aria-hidden="true"><use href="#i-check"/></svg><img class="ic" src="assets/icons/check.png" width="18" height="18" alt="" loading="lazy"></span><span>You own the ad accounts</span></li><li><span class="ic-stack chk"><svg class="ic-fallback" viewBox="0 0 20 20" aria-hidden="true"><use href="#i-check"/></svg><img class="ic" src="assets/icons/check.png" width="18" height="18" alt="" loading="lazy"></span><span>Fee invoiced separately</span></li></ul>
-        <a class="btn btn-ghost tier-btn" href="#contact" data-pack="Managed UA"><span>Scale with us</span></a>
-      </li>
-      <li class="tier">
-        <div class="tier-top"><img class="ic" src="assets/icons/funnel.png" width="44" height="44" alt="" loading="lazy"><h3>Full funnel</h3></div>
-        <p class="tier-for">For one partner on one P&amp;L.</p>
-        <p class="tier-price"><b>Custom</b><span class="tp-unit">scoped together</span></p>
-        <ul class="tier-list"><li><span class="ic-stack chk"><svg class="ic-fallback" viewBox="0 0 20 20" aria-hidden="true"><use href="#i-check"/></svg><img class="ic" src="assets/icons/check.png" width="18" height="18" alt="" loading="lazy"></span><span>UA, creative, ASO and measurement</span></li><li><span class="ic-stack chk"><svg class="ic-fallback" viewBox="0 0 20 20" aria-hidden="true"><use href="#i-check"/></svg><img class="ic" src="assets/icons/check.png" width="18" height="18" alt="" loading="lazy"></span><span>One P&amp;L, one squad</span></li><li><span class="ic-stack chk"><svg class="ic-fallback" viewBox="0 0 20 20" aria-hidden="true"><use href="#i-check"/></svg><img class="ic" src="assets/icons/check.png" width="18" height="18" alt="" loading="lazy"></span><span>Senior team on the account</span></li></ul>
-        <a class="btn btn-ghost tier-btn" href="#contact" data-pack="Full funnel"><span>Scope it together</span></a>
-      </li>
-    </ul>
-    <p class="tiers-hint">Swipe for all four packages</p>
-    <aside class="rules" aria-labelledby="rulesTitle">
-      <h3 id="rulesTitle">House rules</h3>
-      <ul>
-        <li><span class="ic-stack chk"><svg class="ic-fallback" viewBox="0 0 20 20" aria-hidden="true"><use href="#i-check"/></svg><img class="ic" src="assets/icons/check.png" width="22" height="22" alt="" loading="lazy"></span><span>You own the ad accounts, the MMP and the raw data. Always.</span></li>
-        <li><span class="ic-stack chk"><svg class="ic-fallback" viewBox="0 0 20 20" aria-hidden="true"><use href="#i-check"/></svg><img class="ic" src="assets/icons/check.png" width="22" height="22" alt="" loading="lazy"></span><span>Our fee is invoiced separately. We never mark up media.</span></li>
-        <li><span class="ic-stack chk"><svg class="ic-fallback" viewBox="0 0 20 20" aria-hidden="true"><use href="#i-check"/></svg><img class="ic" src="assets/icons/check.png" width="22" height="22" alt="" loading="lazy"></span><span>No ROAS promises before we've audited your data.</span></li>
-        <li><span class="ic-stack chk"><svg class="ic-fallback" viewBox="0 0 20 20" aria-hidden="true"><use href="#i-check"/></svg><img class="ic" src="assets/icons/check.png" width="22" height="22" alt="" loading="lazy"></span><span>The seniors who pitch you are the people who run your account.</span></li>
-        <li><span class="ic-stack chk"><svg class="ic-fallback" viewBox="0 0 20 20" aria-hidden="true"><use href="#i-check"/></svg><img class="ic" src="assets/icons/check.png" width="22" height="22" alt="" loading="lazy"></span><span>Every case study shows the baseline, the time window and how it was measured.</span></li>
-      </ul>
-    </aside>
-  </div>
-</section>
-
-<section class="contact" id="contact" aria-labelledby="ctTitle">
-  <div class="contact-in">
-    <h2 class="display" id="ctTitle">Your game has data. Let's turn it into scale.</h2>
-    <div class="ct-actions">
-      <button class="btn btn-lg" id="ctOpen" type="button" aria-expanded="false" aria-controls="ctForm"><span>Talk to a Growth Lead →</span></button>
     </div>
-    <p class="ct-small">No sales pitch. Bring us your KPIs.</p>
-    <form class="ct-form glass" id="ctForm" hidden novalidate>
-      <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
-      <p class="form-pack" id="formPack" hidden><span>Package: <b>Startup pack</b></span><button type="button" id="packClear">Remove</button></p>
-      <input type="hidden" name="package" id="packInput" value="">
-      <div class="ct-fields">
-        <label class="fld"><span>Work email</span><input id="ctEmail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@studio.com"></label>
-        <label class="fld"><span>Game link</span><input id="ctLink" name="game" type="url" inputmode="url" autocomplete="url" placeholder="App Store, Google Play or test build"></label>
-        <label class="fld"><span>Stage</span><select id="ctStage" name="stage"><option value="">Select your stage</option><option>Pre-launch</option><option>Soft launch</option><option>Scale</option><option>Live ops</option></select></label>
+  </section>
+
+  <!-- Results -->
+  <section class="chapter chapter--fog" id="results" aria-label="Results" data-tone="light">
+    <div class="wrap">
+      <div class="head">
+        <h2 class="statement">Three games. Baseline, result, window.</h2>
+        <p class="sub"><span>Every case shows how it was measured.</span><sup><a href="#fn3" aria-label="Footnote 3">3</a></sup></p>
       </div>
-      <button class="btn btn-gold btn-lg ct-send" type="submit"><span>Send to a Growth Lead</span></button>
-      <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
-    </form>
-  </div>
-</section>
-</div>
+      <div class="cases">
+
+        <article class="case case--ll">
+          <header><h3>Loop Lagoon</h3><p class="case-meta">Casual, 14 weeks</p></header>
+          <div>
+            <p class="k">Monthly spend</p>
+            <div class="bars" data-in role="img" aria-label="Monthly spend, $40K to $280K a month">
+              <div class="bar bar--from"><b>$40K</b><i></i><span>Baseline</span></div>
+              <div class="bar bar--to"><b><data value="280000" data-count data-from="40" data-delay="350">$280K</data> <small>/month</small></b><i></i><span>Result</span></div>
+            </div>
+          </div>
+          <dl class="case-figs" data-in>
+            <div class="wide"><dt class="k">D30 ROAS</dt><dd>38% → 67%<span class="track" aria-hidden="true" data-in><i class="to"></i><i class="from"></i></span></dd></div>
+            <div><dt class="k">CPI</dt><dd data-count>−$0.74</dd></div>
+            <div><dt class="k">Revenue</dt><dd data-count>+214%</dd></div>
+          </dl>
+          <div class="case-how">
+            <h4>How it was measured</h4>
+            <dl>
+              <div><dt>Genre</dt><dd>Casual</dd></div>
+              <div><dt>Window</dt><dd>14 weeks, D30 cohorts</dd></div>
+              <div><dt>Baseline</dt><dd>Monthly average before we started</dd></div>
+              <div><dt>Measured with</dt><dd>MMP + SKAN + holdouts</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="case case--if">
+          <header><h3>Iron Fjord</h3><p class="case-meta">Strategy, 16 weeks</p></header>
+          <div>
+            <p class="k">Monthly spend</p>
+            <div class="bars" data-in role="img" aria-label="Monthly spend, $90K to $520K a month">
+              <div class="bar bar--from"><b>$90K</b><i></i><span>Baseline</span></div>
+              <div class="bar bar--to"><b><data value="520000" data-count data-from="90" data-delay="350">$520K</data> <small>/month</small></b><i></i><span>Result</span></div>
+            </div>
+          </div>
+          <dl class="case-figs" data-in>
+            <div class="wide"><dt class="k">D30 ROAS</dt><dd>14% → 26%<span class="track" aria-hidden="true" data-in><i class="to"></i><i class="from"></i></span></dd></div>
+            <div><dt class="k">CPI</dt><dd data-count>−$1.90</dd></div>
+            <div><dt class="k">Revenue</dt><dd data-count>+171%</dd></div>
+          </dl>
+          <div class="case-how">
+            <h4>How it was measured</h4>
+            <dl>
+              <div><dt>Genre</dt><dd>Strategy</dd></div>
+              <div><dt>Window</dt><dd>16 weeks, D30 cohorts</dd></div>
+              <div><dt>Baseline</dt><dd>Monthly average before we started</dd></div>
+              <div><dt>Measured with</dt><dd>MMP + SKAN + holdouts</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="case case--sc">
+          <header><h3>Saltcrown</h3><p class="case-meta">Strategy, 10 weeks</p></header>
+          <div>
+            <p class="k">Monthly spend</p>
+            <div class="bars" data-in role="img" aria-label="Monthly spend, $60K to $410K a month">
+              <div class="bar bar--from"><b>$60K</b><i></i><span>Baseline</span></div>
+              <div class="bar bar--to"><b><data value="410000" data-count data-from="60" data-delay="350">$410K</data> <small>/month</small></b><i></i><span>Result</span></div>
+            </div>
+          </div>
+          <dl class="case-figs" data-in>
+            <div class="wide"><dt class="k">D30 ROAS</dt><dd>19% → 31%<span class="track" aria-hidden="true" data-in><i class="to"></i><i class="from"></i></span></dd></div>
+            <div><dt class="k">CPI</dt><dd data-count>−$0.87</dd></div>
+            <div><dt class="k">Revenue</dt><dd data-count>+163%</dd></div>
+          </dl>
+          <div class="case-how">
+            <h4>How it was measured</h4>
+            <dl>
+              <div><dt>Genre</dt><dd>Strategy</dd></div>
+              <div><dt>Window</dt><dd>10 weeks, D30 cohorts</dd></div>
+              <div><dt>Baseline</dt><dd>Monthly average before we started</dd></div>
+              <div><dt>Measured with</dt><dd>MMP + SKAN + holdouts</dd></div>
+            </dl>
+          </div>
+        </article>
+
+      </div>
+      <p class="after-cases"><a class="link tc-how" href="#contact" data-open-form>See exactly how we did it</a></p>
+    </div>
+  </section>
+
+  <!-- Packages -->
+  <section id="packages" aria-label="Packages">
+    <div class="chapter" data-tone="light">
+      <div class="wrap">
+        <div class="head">
+          <h2 class="statement">Which package fits your game?</h2>
+          <p class="sub">Five ways to work with us. Pick one and a Growth Lead scopes it with you.</p>
+        </div>
+        <div class="compare">
+          <article class="pkg">
+            <h3>Startup pack</h3>
+            <p class="pkg-for">Best for launches.</p>
+            <ul>
+              <li>Ad accounts and tracking from day one. You own them.</li>
+              <li>Launch creatives, UA setup and ongoing management</li>
+              <li>ASO and SMM set up for launch</li>
+            </ul>
+            <a class="link" href="#contact" data-pack="Startup pack">Get the startup pack</a>
+          </article>
+          <article class="pkg">
+            <h3>Creative sprint</h3>
+            <p class="pkg-for">For teams that run media in-house and need winners.</p>
+            <ul>
+              <li>30+ concepts a month</li>
+              <li>120+ variants</li>
+              <li>Playables quoted per build</li>
+            </ul>
+            <a class="link" href="#contact" data-pack="Creative sprint">Start a sprint</a>
+          </article>
+          <article class="pkg">
+            <h3>ASO &amp; CPP program</h3>
+            <p class="pkg-for">For store conversion.</p>
+            <ul>
+              <li>Keywords &amp; metadata</li>
+              <li>Screenshots, CPPs and product page tests</li>
+              <li>30+ locales</li>
+            </ul>
+            <a class="link" href="#contact" data-pack="ASO &amp; CPP program">Grow the store page</a>
+          </article>
+          <article class="pkg">
+            <h3>Managed UA</h3>
+            <p class="pkg-for">For teams ready to scale paid.</p>
+            <ul>
+              <li>$100K a month media minimum</li>
+              <li>You own the ad accounts</li>
+              <li>Fee invoiced separately</li>
+            </ul>
+            <a class="link" href="#contact" data-pack="Managed UA">Scale with us</a>
+          </article>
+          <article class="pkg">
+            <h3>Full funnel</h3>
+            <p class="pkg-for">For one partner on one P&amp;L.</p>
+            <ul>
+              <li>UA, creative, ASO and measurement</li>
+              <li>One P&amp;L, one squad</li>
+              <li>Senior team on the account</li>
+            </ul>
+            <a class="link" href="#contact" data-pack="Full funnel">Scope it together</a>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="chapter chapter--fog" data-tone="light">
+      <div class="rules">
+        <div class="head"><h3 class="statement">House rules</h3></div>
+        <ul>
+          <li data-in>You own the ad accounts, the MMP and the raw data. Always.</li>
+          <li data-in>Our fee is invoiced separately. We never mark up media.</li>
+          <li data-in>No ROAS promises before we've audited your data.</li>
+          <li data-in>The seniors who pitch you are the people who run your account.</li>
+          <li data-in>Every case study shows the baseline, the time window and how it was measured.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="chapter chapter--black" id="contact" aria-label="Contact" data-tone="black">
+    <div class="wrap">
+      <div class="head">
+        <h2 class="statement statement--wide">Your game has data. Let's turn it into scale.</h2>
+        <p class="sub sub--grey">No sales pitch. Bring us your KPIs.</p>
+      </div>
+      <div class="form-tile">
+        <noscript><p class="form-nojs">This form needs JavaScript to send. Turn it on in your browser and reload the page.</p></noscript>
+        <form class="form" id="ctForm" method="post" novalidate aria-label="Talk to a Growth Lead">
+          <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+          <label class="hp-field" aria-hidden="true">Leave this field empty<input type="text" name="d7_ref_code" tabindex="-1" autocomplete="off"></label>
+          <p class="draft-note" id="draftNote" hidden><span>We kept your draft on this device.</span><button type="button" id="draftClear">Start over</button></p>
+          <p class="form-pack" id="formPack" hidden><span>Package: <b>Startup pack</b></span><button type="button" id="packClear">Remove</button></p>
+          <input type="hidden" name="package" id="packInput" value="">
+          <div class="field"><label for="ctEmail">Work email</label><input id="ctEmail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@studio.com" required aria-describedby="formMsg"></div>
+          <div class="field"><label for="ctLink">Game link</label><input id="ctLink" name="game" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="App Store, Google Play or test build" required aria-describedby="formMsg"></div>
+          <div class="field"><label for="ctStage">Stage</label>
+            <select id="ctStage" name="stage" required aria-describedby="formMsg">
+              <option value="">Select your stage</option>
+              <option value="Pre-launch">Pre-launch</option>
+              <option value="Soft launch">Soft launch</option>
+              <option value="Scale">Scale</option>
+              <option value="Live ops">Live ops</option>
+            </select>
+          </div>
+          <button class="pill ct-send" type="submit">Send to a Growth Lead</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+          <p class="form-note">Your draft saves on this device as you type. By sending you agree to our <a href="/privacy.html">Privacy policy</a>.</p>
+        </form>
+      </div>
+    </div>
+  </section>
 </main>
 
-<footer class="foot">
-  <div class="foot-in">
-    <div class="foot-brand"><svg class="foot-logo" role="img" aria-label="D7Tec"><use href="#d7-wordmark"/></svg><p>We scale mobile games. Strategy, creative, user acquisition and analytics.</p></div>
-    <div class="foot-studio"><h3>Studio</h3><ul class="foot-list"><li>Tel Aviv</li><li>Warsaw</li></ul></div>
-    <p class="foot-note">Sample data — placeholder metrics.</p>
+<footer class="foot" data-tone="light">
+  <div class="wrap">
+    <ol class="fine" aria-label="Footnotes">
+      <li id="fn1"><span>1.</span><span>Sample account, last 30 days. The figures on the device screens and in the creative tile are sample data, not a client's results.</span></li>
+      <li id="fn2"><span>2.</span><span>Cohort ROAS by day since install, sample account.</span></li>
+      <li id="fn3"><span>3.</span><span>Baseline is the monthly average before we started. Each window uses D30 cohorts. Measured with MMP + SKAN + holdouts.</span></li>
+    </ol>
+    <div class="foot-main">
+      <div>
+        <a class="logo" href="#top" aria-label="D7Tec, back to top"><svg viewBox="14 13 756 162" aria-hidden="true" focusable="false"><use href="#d7-wordmark"/></svg></a>
+        <p>We scale mobile games. Strategy, creative, user acquisition and analytics.</p>
+      </div>
+      <div>
+        <h2>Studio</h2>
+        <ul><li>Tel Aviv</li><li>Warsaw</li></ul>
+      </div>
+      <ul class="foot-links" aria-label="Legal and settings">
+        <li><a href="/privacy.html">Privacy policy</a></li>
+        <li><a href="/cookies.html">Cookie policy</a></li>
+        <li><a href="/accessibility.html">Accessibility</a></li>
+        <li><button type="button" data-cc-open>Cookie settings</button></li>
+      </ul>
+    </div>
+    <p class="foot-base">© 2026 D7Tec</p>
   </div>
 </footer>
-<script type="module">
-/* ============ D7Tec · page behaviour (control room, results, Scale Loop, contact) ============ */
-const $ = (s, r = document) => r.querySelector(s);
-const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
-const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-/* ---------- baked 3D icons: reserve the box, never show a broken image ---------- */
-function wireIcon(img) {
-  if (!img) return;
-  const ok = () => { img.classList.remove('ic-missing'); const p = img.parentElement; if (p && p.classList.contains('ic-stack')) p.classList.add('ic-ok'); };
-  const bad = () => { img.classList.add('ic-missing'); const p = img.parentElement; if (p) p.classList.remove('ic-ok'); };
-  if (img.complete && img.getAttribute('src')) (img.naturalWidth > 0 ? ok : bad)();
-  img.addEventListener('load', ok);
-  img.addEventListener('error', bad);
-}
-$$('img.ic').forEach(wireIcon);
-/* placeholder links (href="#") stay put instead of jumping to the top */
-document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('a[href="#"]'); if (a) e.preventDefault(); });
-
-/* ---------- concept badge steps aside while the footer is on screen ---------- */
-const badge = $('.concept-badge'), foot = $('.foot');
-if (badge && foot) new IntersectionObserver(([e]) => badge.classList.toggle('off', e.isIntersecting)).observe(foot);
-
-/* ---------- environment: softly lit gradient, daylight haze → dusk navy (scroll-driven) ---------- */
-const ENV = [ // e, top, mid, bottom, glow
-  [0.00, '#F4E7D8', '#E6E2E4', '#CCD9E8', '#FFE8C6'],
-  [0.30, '#F1DCC8', '#DCCFD0', '#A9BEDB', '#FFD9A8'],
-  [0.50, '#E7B69C', '#A98BA6', '#5D6199', '#FFB98A'],
-  [0.68, '#5E4C78', '#353B70', '#1B2350', '#C2789A'],
-  [0.84, '#1E2652', '#151C3F', '#0D1330', '#3C3F86'],
-  [1.00, '#161D42', '#10173A', '#0A1028', '#2A2F6E']
-];
-const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
-const mix = (a, b, t) => { const A = hex(a), B = hex(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * t).toString(16).padStart(2, '0')).join(''); };
-let envRaf = 0, lastDark = null;
-const nightEl = $('.night');   // the night zone (Why D7Tec → end) carries its own dusk-to-night background
-function updateEnv() {
-  envRaf = 0;
-  const r = nightEl.getBoundingClientRect();
-  // the daylight sky warms a little on the way down to the night zone
-  const e = Math.min(1, Math.max(0, (innerHeight * 1.6 - r.top) / (innerHeight * 1.6))) * .3;
-  let k = 0; while (k < ENV.length - 2 && e > ENV[k + 1][0]) k++;
-  const a = ENV[k], b = ENV[k + 1], t = Math.min(1, Math.max(0, (e - a[0]) / (b[0] - a[0])));
-  const vals = [1, 2, 3, 4].map(i => mix(a[i], b[i], t));
-  const st = document.documentElement.style;
-  st.setProperty('--env-top', vals[0]); st.setProperty('--env-mid', vals[1]); st.setProperty('--env-bot', vals[2]); st.setProperty('--env-glow', vals[3]);
-  const dark = r.top < 72;   // the night zone is under the top bar
-  if (dark !== lastDark) { document.body.classList.toggle('dark', dark); lastDark = dark; const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = dark ? '#10173A' : '#F1E4D6'; }
-}
-const askEnv = () => { if (!envRaf) envRaf = requestAnimationFrame(updateEnv); };
-addEventListener('scroll', askEnv, { passive: true });
-addEventListener('resize', askEnv);
-updateEnv();
-
-/* ---------- hero: UA control room (sample account, live feel) ---------- */
-const cr = $('#ctrl');
-if (cr) {
-  const el = { spend: $('#mSpend'), today: $('#mToday'), d7: $('#mD7'), cpi: $('#mCpi'), bar: $('#crToday'), line: $('#crRoas'), dot: $('#crRoasDot'), feed: $('#crFeed') };
-  const cell = { spend: $('#cSpend'), d7: $('#cD7'), cpi: $('#cCpi') };
-  const S = { total: 1239870, today0: 31420, today: 31420, d7: 31.8, cpi: 1.81, ticks: 0 };
-  const barMax = +el.bar.dataset.max || 56000, base = 104, barH = 88;
-  const ry = r => base - ((r - 24) / 12) * barH;
-  const kfmt = v => '$' + (v / 1000).toFixed(1) + 'K';
-  function hit(c) { if (!c) return; c.classList.remove('hit'); void c.offsetWidth; c.classList.add('hit'); }
-  function render() {
-    el.today.textContent = kfmt(S.today);
-    const m = '$' + ((S.total + S.today - S.today0) / 1e6).toFixed(2) + 'M';
-    if (el.spend.textContent !== m) { el.spend.textContent = m; hit(cell.spend); }
-    const hh = Math.max(2, S.today / barMax * barH);
-    el.bar.setAttribute('height', hh.toFixed(1)); el.bar.setAttribute('y', (base - hh).toFixed(1));
-  }
-  function walk() {
-    const nd7 = Math.min(32.1, Math.max(31.5, S.d7 + (Math.random() < .5 ? -.1 : .1)));
-    const ncpi = Math.min(1.83, Math.max(1.79, S.cpi + (Math.random() < .5 ? -.01 : .01)));
-    if (nd7 !== S.d7) {
-      S.d7 = nd7; el.d7.textContent = S.d7.toFixed(1) + '%'; hit(cell.d7);
-      const pts = el.line.getAttribute('points').trim().split(' ');
-      const [x] = pts[pts.length - 1].split(',');
-      const y = ry(S.d7).toFixed(1);
-      pts[pts.length - 1] = `${x},${y}`;
-      el.line.setAttribute('points', pts.join(' ')); el.dot.setAttribute('cy', y);
-    }
-    if (ncpi !== S.cpi) { S.cpi = ncpi; el.cpi.textContent = '$' + S.cpi.toFixed(2); hit(cell.cpi); }
-  }
-  /* decisions feed */
-  const POOL = [
-    ['TikTok hook test → IPM 9.4 on #155', 'Test', 'k-test'],
-    ['Unity tROAS → budget +10%', 'Scale', 'k-scale'],
-    ['#133 static → paused, IPM 4.4', 'Kill', 'k-kill'],
-    ['Google tROAS bid → +6% D7', 'Shift', 'k-shift'],
-    ['#151 playable → budget +20%', 'Scale', 'k-scale'],
-    ['Meta Advantage+ → CPI −9%', 'Shift', 'k-shift'],
-    ['#155 iteration of #142 → in test', 'Test', 'k-test'],
-    ['AppLovin JP → paused, D7 low', 'Kill', 'k-kill']
-  ];
-  let pi = 0;
-  const t0 = Date.now();
-  $$('li', el.feed).forEach(li => { li.dataset.t = String(t0 - (+li.dataset.ago || 0) * 60000); });
-  const age = ms => { const m = Math.floor(ms / 60000); return m < 1 ? 'now' : m + ' min'; };
-  const renderAges = () => $$('li', el.feed).forEach(li => { const t = $('.fd-t', li); if (t) t.textContent = age(Date.now() - +li.dataset.t); });
-  function pushDecision() {
-    const [text, tag, cls] = POOL[pi++ % POOL.length];
-    const li = document.createElement('li');
-    li.className = 'fd-new'; li.dataset.t = String(Date.now());
-    li.innerHTML = `<span class="fd-t">now</span><span class="fd-a"></span><span class="fd-k ${cls}"></span>`;
-    $('.fd-a', li).textContent = text; $('.fd-k', li).textContent = tag;
-    el.feed.prepend(li);
-    while (el.feed.children.length > 4) el.feed.lastElementChild.remove();
-    renderAges();
-  }
-  if (!reduced) {
-    let visible = false;
-    new IntersectionObserver(([e]) => { visible = e.isIntersecting; }, { threshold: .1 }).observe(cr);
-    const live = () => visible && !document.hidden;
-    setInterval(() => {
-      if (!live()) return;
-      S.today += 60 + Math.random() * 140; S.ticks++;
-      render();
-      if (S.ticks % 5 === 0) walk();
-    }, 1600);
-    setInterval(() => { if (live()) pushDecision(); }, 8000);
-    setInterval(renderAges, 20000);
-  }
-}
-
-/* ---------- results: flip a card for how it was measured ---------- */
-$$('.tcard').forEach(card => {
-  const btn = $('.tc-flip', card);
-  btn.addEventListener('click', () => {
-    const on = !card.classList.contains('flipped');
-    card.classList.toggle('flipped', on);
-    btn.setAttribute('aria-pressed', String(on));
-  });
-});
-
-/* ---------- the Scale Loop: one step lights up at a time ---------- */
-const loopSteps = $$('#loopSteps li');
-if (loopSteps.length) {
-  let at = 0, loopVisible = false;
-  const show = k => loopSteps.forEach((li, n) => li.classList.toggle('on', n === k));
-  show(0);
-  if (!reduced) {
-    new IntersectionObserver(([e]) => { loopVisible = e.isIntersecting; }, { threshold: .4 }).observe($('#loop'));
-    setInterval(() => { if (!loopVisible || document.hidden) return; at = (at + 1) % loopSteps.length; show(at); }, 1500);
-  }
-}
-
-/* ---------- final CTA: Talk to a Growth Lead (front-end only) ---------- */
-const ctOpen = $('#ctOpen'), form = $('#ctForm'), msg = $('#formMsg');
-const ctEmail = $('#ctEmail'), ctLink = $('#ctLink'), ctStage = $('#ctStage');
-const packInput = $('#packInput'), formPack = $('#formPack');
-function openForm(focus) {
-  if (form.hidden) { form.hidden = false; ctOpen.setAttribute('aria-expanded', 'true'); }
-  if (focus) ctEmail.focus({ preventScroll: true });
-}
-ctOpen.addEventListener('click', () => openForm(true));
-$$('[data-open-form]').forEach(a => a.addEventListener('click', () => openForm(false)));
-$$('[data-stage]').forEach(a => a.addEventListener('click', () => { ctStage.value = a.dataset.stage; openForm(false); }));
-const packName = formPack.querySelector('b');
-$$('[data-pack]').forEach(a => a.addEventListener('click', () => { packInput.value = a.dataset.pack; if (packName) packName.textContent = a.dataset.pack; formPack.hidden = false; openForm(false); }));
-$('#packClear').addEventListener('click', () => { packInput.value = ''; formPack.hidden = true; ctEmail.focus(); });
-function say(text, kind) { msg.textContent = text; msg.className = 'form-msg ' + (kind || ''); }
-const W3F_KEY = '__WEB3FORMS_KEY__'; // Web3Forms access key: public by design, it only lets this form email D7Tec
-let sending = false;
-form.addEventListener('submit', async e => {
-  e.preventDefault();
-  const em = ctEmail.value.trim(), ln = ctLink.value.trim();
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)) { say('Add your work email so a Growth Lead can reply.', 'err'); ctEmail.focus(); return; }
-  if (!/^(https?:\/\/)?[\w-]+(\.[\w-]+)+(\/\S*)?$/i.test(ln)) { say('Add a link to your game: App Store, Google Play or a test build.', 'err'); ctLink.focus(); return; }
-  if (!ctStage.value) { say('Pick the stage your game is in.', 'err'); ctStage.focus(); return; }
-  if (form.botcheck && form.botcheck.checked) return;   // honeypot: only bots tick it
-  if (sending) return;
-  const btn = form.querySelector('.ct-send');
-  if (!/^[0-9a-f-]{36}$/i.test(W3F_KEY)) { say('Sending is being connected right now. Please try again shortly.', 'err'); return; }
-  sending = true; btn.disabled = true; say('Sending…');
-  try {
-    const pack = packInput.value;
-    const res = await fetch('https://api.web3forms.com/submit', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({
-        access_key: W3F_KEY,
-        subject: `New D7Tec lead · ${ctStage.value}${pack ? ' · ' + pack : ''}`,
-        from_name: 'D7Tec website',
-        email: em,
-        game_link: ln,
-        stage: ctStage.value,
-        package: pack || '—',
-        page: location.href
-      })
-    });
-    const data = await res.json().catch(() => ({}));
-    if (!res.ok || data.success === false) throw new Error('send failed');
-    say(`Sent. A Growth Lead replies within 24 hours${pack ? ' about the ' + pack : ''}, ready to talk ${ctStage.value.toLowerCase()} KPIs.`, 'ok');
-  } catch (err) {
-    say('That didn’t go through. Check your connection and try again.', 'err');
-  } finally {
-    sending = false; btn.disabled = false;
-  }
-});
-</script>
+<script type="module" src="/assets/js/main.js"></script>
 </body>
 </html>

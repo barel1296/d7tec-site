@@ -1,0 +1,9 @@
+.DS_Store
+.env
+.env.*
+node_modules/
+.claude/
+*.log
+
+# design exploration drafts, local preview only
+_concepts/
