@@ -424,5 +424,8 @@
  "Close accessibility options": "Cerrar opciones de accesibilidad",
  "Text size": "Tamaño del texto",
  "Reset": "Restablecer",
- "This form needs JavaScript to send. Turn it on in your browser and reload the page.": "Este formulario necesita JavaScript para enviarse. Actívalo en tu navegador y recarga la página."
+ "This form needs JavaScript to send. Turn it on in your browser and reload the page.": "Este formulario necesita JavaScript para enviarse. Actívalo en tu navegador y recarga la página.",
+ "Game link (optional)": "Enlace al juego (opcional)",
+ "Not in a store yet? Skip this.": "¿Aún sin tienda? Déjalo vacío.",
+ "Add a link to your game. Not in a store yet? Pick Pre-launch as the stage.": "Indica un enlace a tu juego. ¿Aún no está en una tienda? Elige la etapa «Prelanzamiento»."
 }

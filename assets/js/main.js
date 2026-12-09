@@ -246,6 +246,16 @@ function setPack(name) {
   }
   formPack.hidden = !name;
 }
+/* A pre-launch game has no store page yet, so the link is optional for that stage only. */
+const linkLabel = $('label[for="ctLink"]'), linkText = linkLabel.textContent, linkHint = ctLink.placeholder;
+const linkOptional = () => ctStage.value === 'Pre-launch';
+function syncLink() {
+  const opt = linkOptional();
+  linkLabel.textContent = opt ? t('Game link (optional)') : linkText;
+  ctLink.placeholder = opt ? t('Not in a store yet? Skip this.') : linkHint;
+  ctLink.required = !opt;
+  if (opt && !ctLink.value.trim()) { if (ctLink.hasAttribute('aria-invalid')) say(''); mark(ctLink, false); }
+}
 function mark(input, bad) {
   const f = input.closest('.field');
   if (f) {
@@ -280,14 +290,16 @@ function clearDraft() { clearTimeout(draftT); store.del(DRAFT_KEY); if (draftNot
   }
 })();
 if (variant && variant.stage && !ctStage.value) ctStage.value = variant.stage;
+syncLink();
+ctStage.addEventListener('change', syncLink);
 
 /* every way into the form: a call to action, a stage link or a package link */
 $$('[data-open-form]').forEach(a => a.addEventListener('click', () => { if (!seen) trigger = 'cta'; }));
-$$('[data-stage]').forEach(a => a.addEventListener('click', () => { if (!seen) trigger = 'stage'; ctStage.value = a.dataset.stage; mark(ctStage, false); queueDraft(); }));
+$$('[data-stage]').forEach(a => a.addEventListener('click', () => { if (!seen) trigger = 'stage'; ctStage.value = a.dataset.stage; mark(ctStage, false); syncLink(); queueDraft(); }));
 $$('[data-pack]').forEach(a => a.addEventListener('click', () => { if (!seen) trigger = 'package'; setPack(a.dataset.pack); queueDraft(); }));
 $('#packClear').addEventListener('click', () => { setPack(''); queueDraft(); ctEmail.focus(); });
 const draftClear = $('#draftClear');
-if (draftClear) draftClear.addEventListener('click', () => { form.reset(); setPack(''); clearDraft(); say(''); $$('.field', form).forEach(f => f.classList.remove('good', 'bad')); ctEmail.focus(); });
+if (draftClear) draftClear.addEventListener('click', () => { form.reset(); syncLink(); setPack(''); clearDraft(); say(''); $$('.field', form).forEach(f => f.classList.remove('good', 'bad')); ctEmail.focus(); });
 
 form.addEventListener('input', e => { if (e.target.matches('input,select')) mark(e.target, false); queueDraft(); });
 form.addEventListener('change', queueDraft);
@@ -306,7 +318,8 @@ form.addEventListener('submit', async e => {
   const em = ctEmail.value.trim(), ln = ctLink.value.trim(), stage = ctStage.value, pack = packInput.value;
   const fail = (input, field, text) => { mark(input, true); say(text, 'err'); input.focus(); track('lead_form_error', { field }); };
   if (!emailOK(em)) return fail(ctEmail, 'email', t('Add your work email so a Growth Lead can reply.'));
-  if (!linkOK(ln)) return fail(ctLink, 'game_link', t('Add a link to your game: App Store, Google Play or a test build.'));
+  if (!ln && !linkOptional()) return fail(ctLink, 'game_link', t('Add a link to your game. Not in a store yet? Pick Pre-launch as the stage.'));
+  if (ln && !linkOK(ln)) return fail(ctLink, 'game_link', t('Add a link to your game: App Store, Google Play or a test build.'));
   if (!stage) return fail(ctStage, 'stage', t('Pick the stage your game is in.'));
 
   const okText = t('Sent. A Growth Lead replies within 24 hours.');
@@ -332,7 +345,7 @@ form.addEventListener('submit', async e => {
         subject: `New D7Tec lead · ${stage}${pack ? ' · ' + pack : ''}`,
         from_name: 'D7Tec website',
         email: em,
-        game_link: ln,
+        game_link: ln || 'Not in a store yet',
         stage,
         package: pack || '—',
         lead_id: leadId,
@@ -346,7 +359,7 @@ form.addEventListener('submit', async e => {
     say(okText, 'ok');
     trackLead({ leadId, stage, pack, email: em });
     store.set(SENT_KEY, recent.concat(Date.now()));
-    clearDraft(); form.reset(); setPack('');
+    clearDraft(); form.reset(); syncLink(); setPack('');
     $$('.field', form).forEach(f => f.classList.remove('good', 'bad'));
   } catch (err) {
     say(t('That didn’t go through. Check your connection and try again.'), 'err');

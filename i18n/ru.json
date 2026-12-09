@@ -424,5 +424,8 @@
  "Close accessibility options": "Закрыть параметры доступности",
  "Text size": "Размер текста",
  "Reset": "Сбросить",
- "This form needs JavaScript to send. Turn it on in your browser and reload the page.": "Для отправки формы нужен JavaScript. Включите его в браузере и обновите страницу."
+ "This form needs JavaScript to send. Turn it on in your browser and reload the page.": "Для отправки формы нужен JavaScript. Включите его в браузере и обновите страницу.",
+ "Game link (optional)": "Ссылка на игру (необязательно)",
+ "Not in a store yet? Skip this.": "Ещё не в сторе? Пропустите.",
+ "Add a link to your game. Not in a store yet? Pick Pre-launch as the stage.": "Добавьте ссылку на игру. Игры ещё нет в сторе? Выберите этап «Пре-лонч»."
 }
