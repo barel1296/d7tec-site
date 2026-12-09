@@ -142,8 +142,13 @@ figures first: Google Ads can disapprove ads for unverifiable claims, and prospe
 ## 8. Sharing previews (WhatsApp, Slack, LinkedIn)
 
 `assets/og.jpg` (1200×630, under 100 KB; WhatsApp ignores images above roughly 300 KB) is the preview
-image. WhatsApp caches previews per URL: after deploying, test with a fresh URL such as
-`https://www.d7tec.com/?v=2`. Always share the `https://www.` address, never a shortened link.
+image. It is rendered from the hero markup: run `python3 tools/og.py` (needs Google Chrome and
+ImageMagick) after the hero changes, bump the `?v=` on the `og:image` URLs in `index.html`, then
+rebuild.
+
+Apps cache previews per page URL, so an old image can keep showing after a deploy. Test with a fresh
+URL such as `https://www.d7tec.com/?v=2`. In Telegram, send the page URL to `@WebpageBot` to refresh
+its preview. Always share the `https://www.` address, never a shortened link.
 
 ## 9. Languages
 
