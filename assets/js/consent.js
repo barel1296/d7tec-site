@@ -1,7 +1,9 @@
-/* D7Tec · cookie consent (Google Consent Mode v2, "basic" implementation)
-   - Everything non-essential is denied by default and no analytics or ads script is loaded
-     until the visitor opts in. Reject is as easy as accept, choices are granular, nothing is
-     pre-ticked, and the choice can be changed at any time from the footer.
+/* D7Tec · cookie consent (Google Consent Mode v2, "advanced" implementation)
+   - Everything non-essential is denied by default. The Google tag loads on every visit (see
+     analytics.js) and, until the visitor opts in, runs denied: no cookies, no identifiers,
+     cookieless pings only, which Google uses for modelled reporting. Clarity loads only after
+     an opt-in. Reject is as easy as accept, choices are granular, nothing is pre-ticked, and
+     the choice can be changed at any time from the footer.
    - The decision is kept in localStorage (strictly necessary) and re-asked after
      CONFIG.consent.maxAgeDays or when CONFIG.consent.version changes. */
 import { CONFIG } from './config.js';
@@ -9,7 +11,7 @@ import { t, th, page } from './i18n.js';
 
 const KEY = 'd7_consent';
 const listeners = new Set();
-const GPC = navigator.globalPrivacyControl === true;
+export const GPC = navigator.globalPrivacyControl === true;
 
 window.dataLayer = window.dataLayer || [];
 export function gtag() { window.dataLayer.push(arguments); }
@@ -30,6 +32,8 @@ function read() {
   } catch (e) { return null; }
 }
 let state = read();
+/* A stored choice is applied before any tag is configured, so the first hit already carries it */
+if (state) pushUpdate();
 
 export function getConsent() {
   return { decided: !!state, analytics: !!(state && state.analytics), marketing: !!(state && state.marketing) };
@@ -83,7 +87,7 @@ function build() {
   el.setAttribute('role', 'region'); el.setAttribute('aria-label', t('Cookie consent'));
   el.innerHTML = `
     <h2 class="cc-title" id="ccTitle">${th('Cookies: your call')}</h2>
-    <p class="cc-text">${th('We only need a little storage to run this site. With your OK we also use analytics (Google Analytics, Microsoft Clarity heatmaps) and marketing cookies (Google Ads) to measure and improve it. Nothing optional loads until you choose.')} <a href="${page('cookies.html')}">${th('Cookie policy')}</a> · <a href="${page('privacy.html')}">${th('Privacy policy')}</a></p>
+    <p class="cc-text">${th('We only need a little storage to run this site. With your OK we also use analytics (Google Analytics, Microsoft Clarity heatmaps) and marketing cookies (Google Ads) to measure and improve it. Without it no optional cookies are set, and Google only receives cookieless signals with no identifiers.')} <a href="${page('cookies.html')}">${th('Cookie policy')}</a> · <a href="${page('privacy.html')}">${th('Privacy policy')}</a></p>
     <p class="cc-gpc" id="ccGpc" hidden>${th('Your browser sends a Global Privacy Control signal, so marketing cookies stay off unless you switch them on under Customize.')}</p>
     <div class="cc-opts" id="ccOpts" hidden>
       <label class="cc-opt"><b>${th('Strictly necessary')}</b><small>${th('Remembers this choice, your form draft and accessibility settings. Always on.')}</small><input type="checkbox" role="switch" checked disabled aria-label="${th('Strictly necessary, always on')}"></label>
@@ -135,7 +139,7 @@ function hide() {
 export function openConsent(from) { lastFocus = from || document.activeElement; show(true); }
 
 export function initConsent() {
-  if (state) pushUpdate(); else show(false);
+  if (!state) show(false);
   document.addEventListener('click', e => {
     const b = e.target.closest('[data-cc-open]');
     if (b) { e.preventDefault(); openConsent(b); }

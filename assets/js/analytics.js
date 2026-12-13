@@ -1,16 +1,20 @@
 /* D7Tec · measurement
-   One track() call feeds every tool. Tools load only after consent (see consent.js):
-     analytics consent → Google Analytics 4 (through Firebase Analytics when configured) + Microsoft Clarity
-     marketing consent → Google Ads conversion tag
+   One track() call feeds every tool. Google Consent Mode v2, advanced (see consent.js):
+     always            → the Google tag (GA4 + Google Ads). Until the visitor opts in it runs denied:
+                         no cookies, no identifiers, cookieless pings that Google models from
+     analytics consent → GA4 with cookies + Microsoft Clarity (Clarity never loads before that)
+     marketing consent → Google Ads cookies, the lead reference and enhanced conversions
+   Firebase Analytics, when configured, has no denied mode here and still waits for analytics consent.
    The full event map lives in SETUP.md. Add ?debug_tracking=1 to any URL to log events to the console. */
 import { CONFIG } from './config.js';
-import { gtag, getConsent, onConsent } from './consent.js';
+import { gtag, getConsent, onConsent, GPC } from './consent.js';
 
 const DEBUG = /[?&]debug_tracking=1\b/.test(location.search);
 const GA_COOKIE_SECONDS = 60 * 60 * 24 * 395; // 13 months
 const queue = [];
 let analyticsReady = false, analyticsStarting = false, adsStarted = false, clarityStarted = false, gtagLib = false;
 let lpVariant = '';
+const FIREBASE = CONFIG.firebase && CONFIG.firebase.measurementId ? CONFIG.firebase : null;
 
 /* ---------- campaign attribution: read from the landing URL, attached to every lead ----------
    Held in memory only. It is written to browser storage (so it survives navigation and return
@@ -77,7 +81,7 @@ async function startFirebase(cfg) {
 async function startAnalytics() {
   if (analyticsReady || analyticsStarting) return;
   analyticsStarting = true;
-  const fb = CONFIG.firebase && CONFIG.firebase.measurementId ? CONFIG.firebase : null;
+  const fb = FIREBASE;
   let any = false;
   if (fb) {
     const ok = await startFirebase(fb).catch(() => false);
@@ -113,21 +117,26 @@ export function track(name, params) {
   if (lpVariant) p.lp_variant = lpVariant;
   document.dispatchEvent(new CustomEvent('d7:track', { detail: { name, params: p } }));
   if (DEBUG) console.info('[track]', name, p);
-  if (analyticsReady && getConsent().analytics) send(name, p);
-  else if (queue.length < 60) queue.push([name, p]);   // sent only if the visitor opts in on this page
+  // The Google tag applies the consent state itself: denied hits go out as cookieless pings.
+  if (analyticsReady && (!FIREBASE || getConsent().analytics)) send(name, p);
+  else if (queue.length < 60) queue.push([name, p]);   // held until the tag is ready (Firebase: until opt-in)
 }
 
 /* a lead: the conversion. GA4 key event + Google Ads conversion (with enhanced conversions when allowed) */
 export function trackLead({ leadId, stage, pack, email }) {
-  const ads = CONFIG.googleAds;
-  const base = { lead_id: leadId, form_id: 'contact', stage: stage || '(none)', package: pack || '(none)' };
+  const ads = CONFIG.googleAds, c = getConsent();
+  const base = { form_id: 'contact', stage: stage || '(none)', package: pack || '(none)' };
+  if (c.analytics) base.lead_id = leadId;   // the reference that ties the hit to the lead email: opt-in only
   if (ads.leadValue) { base.value = ads.leadValue; base.currency = ads.currency; }
   track('generate_lead', base);
-  if (getConsent().marketing && ads.id && ads.leadLabel) {
-    if (email) gtag('set', 'user_data', { email });   // hashed by the Google tag; marketing consent only
-    const conv = { send_to: `${ads.id}/${ads.leadLabel}`, transaction_id: leadId };
+  if (adsStarted && ads.leadLabel) {
+    const conv = { send_to: `${ads.id}/${ads.leadLabel}` };
+    if (c.marketing) {
+      conv.transaction_id = leadId;
+      if (email) gtag('set', 'user_data', { email });   // hashed by the Google tag; marketing consent only
+    }
     if (ads.leadValue) { conv.value = ads.leadValue; conv.currency = ads.currency; }
-    gtag('event', 'conversion', conv);
+    gtag('event', 'conversion', conv);   // without marketing consent: a cookieless ping, modelled by Google
     if (DEBUG) console.info('[track] google ads conversion', conv);
   }
 }
@@ -173,6 +182,9 @@ function initAutoTracking() {
 }
 
 export function initAnalytics() {
+  // Advanced consent mode: the Google tag starts now and stays denied until a choice says otherwise.
+  if (!FIREBASE) startAnalytics();
+  if (!GPC) startAds();   // a Global Privacy Control signal keeps the Ads tag out unless marketing is switched on
   onConsent(c => {
     if (c.analytics) { startAnalytics(); startClarity(); }
     if (c.marketing) startAds();

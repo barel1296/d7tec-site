@@ -21,13 +21,25 @@ never be committed to this repository: a static site has nowhere to hide them.
 
 ## 2. Cookie consent
 
-- Google Consent Mode v2, basic implementation: everything optional is `denied` by default and
-  no Google, Firebase or Clarity script is requested until the visitor opts in.
+- Google Consent Mode v2, advanced implementation: everything optional is `denied` by default and
+  the Google tag (GA4 and Google Ads) loads on every visit. While denied it sets and reads no
+  cookies and sends cookieless pings (`gcs=G100`), which Google uses for conversion and behavioural
+  modelling. `ads_data_redaction` stays on, so ad click ids are stripped from those pings.
+- Still opt-in only: Microsoft Clarity and Firebase (analytics consent), and the identifiers on a
+  lead: `lead_id` on `generate_lead` (analytics consent), `transaction_id` and the hashed email for
+  enhanced conversions (marketing consent). Attribution is kept in memory for the lead email and
+  written to storage only with analytics consent.
+- A stored choice is pushed as a `consent update` before any tag is configured, so a returning
+  visitor's first hit already carries it.
 - Banner: Reject all / Accept all / Customize (Analytics, Marketing), equal weight, nothing pre-ticked.
 - Choice stored in `localStorage` as `d7_consent`, re-asked after 180 days or when
   `CONFIG.consent.version` is bumped. Bump it whenever a tool or purpose is added.
 - "Cookie settings" in the footer reopens it. Withdrawing consent deletes the first-party cookies and reloads.
-- Global Privacy Control: marketing stays off unless switched on by hand.
+- Global Privacy Control: marketing stays off and the Google Ads tag is not loaded at all unless
+  marketing is switched on by hand.
+- The pre-consent behaviour is described to visitors in `privacy.html` ("Before you choose, or if
+  you say no") and `cookies.html`. Have that wording, and the legitimate-interest basis it states,
+  confirmed by whoever handles privacy before relying on it.
 - `cookies.html` lists every cookie. Keep that table in step with `config.js`.
 
 ## 3. Event map (the Google tag)
@@ -97,7 +109,8 @@ Each event table filters on the event name, so a new event needs its own table o
 
 Conversion after a form is sent: `generate_lead` (GA4) plus a Google Ads `conversion` event with
 `transaction_id = lead_id` (deduplication) and the hashed email for enhanced conversions. The Ads
-event fires only with marketing consent. The same `lead_id` is in the lead email, so offline
+event fires on every sent lead; without marketing consent it goes out as a cookieless ping with no
+`transaction_id` and no email, which Google can only use for modelling. The same `lead_id` is in the lead email, so offline
 conversions (qualified lead, signed client) can be imported later against it.
 
 ## 4. Lead form
@@ -161,6 +174,8 @@ figures first: Google Ads can disapprove ads for unverifiable claims, and prospe
   `www.google.de`, …). A CSP cannot wildcard a TLD, so `connect-src` lists the main markets by hand.
   A visitor from an unlisted country is still counted through `www.google.com`; add a market's
   domain to that list (in the four English pages and `404.html`, then run the build) when it matters.
+- GA4 sends consented hits to the bare host `analytics.google.com` as well as to its subdomains.
+  `*.analytics.google.com` does not cover the bare host, so `connect-src` lists both.
 - No inline scripts, no secrets in the repository, fonts and icons are self-hosted.
 - Add these response headers on the host (Render dashboard → the static site → Headers, path `/*`):
   `Strict-Transport-Security: max-age=31536000; includeSubDomains`,

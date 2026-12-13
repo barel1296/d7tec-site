@@ -29,5 +29,5 @@ export const CONFIG = {
   bookingUrl: 'https://cal.com/d7tec/intro',
 
   /* Cookie consent: bump `version` whenever the list of tools or purposes changes (re-asks everyone) */
-  consent: { version: 1, maxAgeDays: 180 }
+  consent: { version: 2, maxAgeDays: 180 }
 };
