@@ -1,0 +1,84 @@
+/* ============ D7Tec · campaign landing pages, second set (/lp/<name>/ built with "kit": "x") ============
+   Each of these pages has its own look, in assets/css/lpx/<name>.css. This file is what they share:
+   the bar, the lead form, the footer and the phone-size sticky button, all drawn from the tokens
+   below. A page sets the tokens and adds its own layout; it never restyles the form from scratch.
+   Loaded after site.css (tokens, base, pill, consent banner, accessibility menu), without home.css. */
+
+.lpx{
+  --x-bg:#fff; --x-fg:var(--ink); --x-muted:var(--grey); --x-hair:rgba(22,23,26,.16);
+  --x-bar-bg:var(--x-bg); --x-bar-fg:var(--x-fg);
+  --x-serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --x-mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Roboto Mono","Liberation Mono",monospace;
+  --x-sans:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  /* the form */
+  --f-bg:#fff; --f-fg:var(--x-fg); --f-bd:rgba(22,23,26,.4); --f-bw:1.5px; --f-r:12px;
+  --f-focus:var(--blue); --f-ph:#7B7F88; --f-err:#B3261E; --f-ok:var(--blue); --f-chip:rgba(22,23,26,.07);
+  background:var(--x-bg); color:var(--x-fg); font-family:var(--x-sans);
+}
+.lpx .wrap{width:min(100% - 2*var(--gutter),var(--wrap));margin-inline:auto}
+.lpx h1,.lpx h2,.lpx h3{text-wrap:balance}
+.lpx p{text-wrap:pretty}
+.lbl-short{display:none}
+@media (max-width:520px){.lbl-full{display:none}.lbl-short{display:inline}}
+
+/* ---------- bar: the wordmark and one call to action ---------- */
+.xbar{position:sticky;top:0;z-index:50;height:var(--bar-h);background:var(--x-bar-bg);color:var(--x-bar-fg);border-bottom:1px solid var(--x-hair)}
+.xbar-in{width:min(100% - 2*var(--gutter),var(--wrap));height:100%;margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:inline-flex;align-items:center;min-height:44px}
+.logo svg{height:18px;width:auto;aspect-ratio:756/162}
+
+/* ---------- lead form (markup copied from index.html by tools/build_lp.py) ---------- */
+.form{display:grid;gap:16px}
+.form-nojs{font-weight:600}
+.hp-field{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden;opacity:0}
+.field{display:grid;gap:8px}
+.field label{font-size:.9375rem;font-weight:600}
+.field input,.field select{width:100%;min-height:54px;padding:12px 16px;border:var(--f-bw) solid var(--f-bd);border-radius:var(--f-r);background-color:var(--f-bg);color:var(--f-fg);font-size:1.0625rem;transition:border-color var(--t0) var(--ease),background-color var(--t0) var(--ease)}
+.field select{appearance:none;-webkit-appearance:none;padding-right:44px;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 22px) 50%,calc(100% - 16px) 50%;background-size:6px 6px;background-repeat:no-repeat}
+.field input::placeholder{color:var(--f-ph);opacity:1}
+.field input:focus,.field select:focus{border-color:var(--f-focus)}
+.field input:focus-visible,.field select:focus-visible{outline:2px solid var(--f-focus);outline-offset:1px}
+.field.good input{border-color:var(--f-ok)}
+.field.bad input,.field.bad select{border-color:var(--f-err)}
+.ct-send{width:100%;min-height:56px;font-size:1.0625rem;font-weight:700}
+.ct-send.busy{pointer-events:none;opacity:.75}
+.ct-send.busy::after{content:"";flex:none;width:1em;height:1em;margin-left:.6em;border-radius:50%;border:2px solid currentColor;border-top-color:transparent;animation:x-spin .7s linear infinite}
+.form-msg{font-size:.9375rem;font-weight:700}
+.form-msg:empty{display:none}
+.form-msg.err{color:var(--f-err)}
+.form-msg.ok{color:var(--f-ok)}
+.form-book{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;font-size:.9375rem}
+.form-book[hidden]{display:none}
+.form-note{font-size:.8125rem;line-height:1.45;color:var(--x-muted)}
+.form-note a{text-decoration:underline;text-underline-offset:.2em}
+.form-pack,.draft-note{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 10px 10px 16px;border-radius:var(--f-r);background:var(--f-chip);font-size:.9375rem;line-height:1.3}
+.form-pack[hidden],.draft-note[hidden]{display:none}
+.form-pack button,.draft-note button{flex:none;min-height:32px;padding:4px 14px;border:1px solid currentColor;border-radius:var(--r-pill);background:none;font-size:.8125rem;font-weight:600;cursor:pointer}
+@keyframes x-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:no-preference){
+  .field.is-nudge,.is-nudge{animation:x-nudge .3s var(--ease-out)}
+  .form-msg.is-new,.form-book.is-new{animation:x-new var(--t1) var(--ease-out)}
+  @keyframes x-nudge{20%{transform:translateX(-6px)}50%{transform:translateX(5px)}80%{transform:translateX(-2px)}}
+  @keyframes x-new{from{opacity:0;transform:translateY(6px)}}
+}
+
+/* ---------- stage buttons: a page may offer the stage as buttons instead of the select ---------- */
+.lpx [data-stage]{cursor:pointer}
+
+/* ---------- footer ---------- */
+.foot{padding:clamp(36px,5vw,56px) 0 96px;border-top:1px solid var(--x-hair);font-size:.8125rem;line-height:1.5;color:var(--x-muted)}
+.fine{padding-bottom:24px;border-bottom:1px solid var(--x-hair)}
+.fine li{display:grid;grid-template-columns:1.4em 1fr;max-width:80ch;padding:3px 0}
+.foot-main{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:28px;padding-block:28px;border-bottom:1px solid var(--x-hair)}
+.foot-main .logo{min-height:0;margin-bottom:12px;color:var(--x-fg)}
+.foot h2{font-size:.8125rem;font-weight:700;color:var(--x-fg);margin-bottom:8px}
+.foot-links a:hover,.foot-links button:hover{color:var(--x-fg)}
+.foot-base{padding-top:18px}
+@media (max-width:640px){.foot-main{grid-template-columns:1fr 1fr}.foot-main>div:first-child{grid-column:1/-1}}
+
+/* ---------- phone-size sticky call to action: leaves room for the accessibility button, steps aside at the form ---------- */
+.xsticky{display:none}
+@media (max-width:760px){
+  .xsticky{display:inline-flex;position:fixed;z-index:60;left:66px;right:12px;bottom:10px;min-height:48px;font-weight:700;box-shadow:0 10px 24px -10px rgba(0,0,0,.5);transition:opacity var(--t1) var(--ease),visibility var(--t1),background-color var(--t1) var(--ease)}
+  .xsticky.is-off{opacity:0;visibility:hidden;pointer-events:none}
+}

@@ -1,0 +1,51 @@
+/* ============ /lp/answers/ · five questions and five answers, set as a conversation ============
+   White page, one column. A studio's question sits right in ink; our answer sits left in lilac.
+   The last message is a question back, and the reply box is the lead form. On a wide screen a
+   dock at the bottom keeps that question in reach: picking a stage there starts the reply. */
+[data-lp="answers"]{
+  --x-bg:#fff; --x-fg:#111114; --x-muted:#5C5C66; --x-hair:rgba(17,17,20,.14);
+  --lilac:#ECE6FF; --violet:#5A3BE0; --violet-press:#4527C2;
+  --pill-bg:var(--violet); --pill-fg:#fff; --pill-press:var(--violet-press); --focus:var(--violet);
+  --f-bg:#1E1E24; --f-fg:#fff; --f-bd:#4A4A55; --f-focus:#B7A6FF; --f-ph:#9A9AA6; --f-err:#FFB4AB; --f-ok:#B7A6FF; --f-r:16px;
+}
+.col{width:min(100% - 2*var(--gutter),780px);margin-inline:auto}
+.qa-hero{padding:clamp(32px,6vw,88px) 0 clamp(8px,2vw,24px)}
+.qa-hero h1{font-size:clamp(2.6rem,8.4vw,6rem);line-height:.94;font-weight:800;letter-spacing:-.05em}
+.lede{margin-top:clamp(16px,2.4vw,28px);font-size:clamp(1.125rem,1.8vw,1.375rem);line-height:1.4;max-width:36ch;color:var(--x-muted)}
+.thread{padding:clamp(24px,4vw,48px) 0 clamp(12px,2vw,24px)}
+.qa{display:grid;gap:10px;margin-bottom:clamp(22px,3.4vw,40px)}
+.q,.a{max-width:min(88%,560px);padding:clamp(14px,1.8vw,20px) clamp(18px,2.4vw,26px);border-radius:28px;font-size:clamp(1.1875rem,2.2vw,1.625rem);line-height:1.25;letter-spacing:-.015em}
+.q{justify-self:end;border-bottom-right-radius:8px;background:var(--x-fg);color:#fff;font-weight:700}
+.a{justify-self:start;border-bottom-left-radius:8px;background:var(--lilac);font-weight:600}
+.a sup a{text-decoration:underline}
+
+.turn{padding:0 0 clamp(48px,7vw,96px);scroll-margin-top:calc(var(--bar-h) + 12px)}
+.a--ask{margin:0;background:var(--violet);color:#fff;font-weight:700}
+.chips{margin-top:12px;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px}
+.chips button,.xdock button{min-height:46px;padding:8px 20px;border:2px solid var(--x-fg);border-radius:999px;background:#fff;color:var(--x-fg);font-size:1.0625rem;font-weight:700;transition:background-color var(--t0) var(--ease),color var(--t0) var(--ease)}
+.chips button:hover,.xdock button:hover{background:var(--lilac)}
+.chips button[aria-pressed="true"],.xdock button[aria-pressed="true"]{background:var(--x-fg);color:#fff}
+.composer{margin-top:16px;padding:clamp(18px,2.6vw,28px);border-radius:28px;background:var(--x-fg);color:#fff;--focus:#B7A6FF;--x-muted:#B5B5C0;--f-chip:rgba(255,255,255,.12)}
+.composer .form>div.field:nth-of-type(3){display:none}   /* the stage is chosen with the buttons above */
+.composer .form>div.field:nth-of-type(2){order:1}
+.composer .form>div.field:nth-of-type(1){order:2}
+.composer .form>*{order:3}
+.composer .form>.draft-note,.composer .form>.form-pack{order:0}
+.composer .field input:focus{background-color:#2A2A33}
+.composer .ct-send{min-height:58px}
+.composer-note{margin-top:14px;font-size:.9375rem;font-weight:700}
+.creds{margin-top:18px;display:flex;flex-wrap:wrap;gap:6px 26px;font-size:.9375rem;color:var(--x-muted)}
+.creds b{color:var(--x-fg);font-weight:800}
+
+/* the dock: the question back, always in reach on a wide screen */
+.xdock{position:fixed;z-index:60;left:50%;bottom:14px;translate:-50% 0;display:flex;align-items:center;gap:8px;padding:8px 8px 8px 22px;border-radius:999px;background:var(--violet);color:#fff;font-weight:700;box-shadow:0 18px 40px -18px rgba(40,20,120,.7);white-space:nowrap;transition:opacity var(--t1) var(--ease),visibility var(--t1)}
+.xdock span{margin-right:6px}
+.xdock button{min-height:40px;padding:6px 16px;border-color:#fff;font-size:.9375rem}
+.xdock button[aria-pressed="true"]{border-color:var(--x-fg)}
+.xdock.is-off{opacity:0;visibility:hidden;pointer-events:none}
+.xbar .pill,.xsticky{font-weight:700}
+
+@media (max-width:760px){
+  .xdock{display:none}   /* the sticky button does this job on a phone */
+  .q,.a{max-width:92%}
+}

@@ -130,6 +130,8 @@ export function initLeadForm({ stage: presetStage = '' } = {}) {
     if (sending) return;
     formSeen();
     const em = ctEmail.value.trim(), ln = ctLink.value.trim(), stage = ctStage.value, pack = packInput.value;
+    /* a landing page may add a hidden "note" field: something the visitor chose to send along (lpx.js) */
+    const note = form.elements.note ? form.elements.note.value.trim().slice(0, 300) : '';
     offerBooking(false);
     const fail = (input, field, text) => { mark(input, true); say(text, 'err'); input.focus(); track('lead_form_error', { field }); };
     if (!emailOK(em)) return fail(ctEmail, 'email', t('Add your work email so a Growth Lead can reply.'));
@@ -167,7 +169,7 @@ export function initLeadForm({ stage: presetStage = '' } = {}) {
           language: LANG,
           page: location.origin + location.pathname,
           botcheck: false
-        }, getAttribution()))
+        }, note ? { note } : null, getAttribution()))
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok || data.success === false) throw new Error('send failed');

@@ -1,0 +1,73 @@
+/* ============ /lp/proof/ · the scoreboard: three results at poster size ============
+   Forest green field, mint numerals. One game at a time, its D30 ROAS from baseline to result as the
+   biggest thing on the page. The measurement note sits right under it; the form closes the page. */
+[data-lp="proof"]{
+  --x-bg:#0F3D2E; --x-fg:#E6F7EC; --x-muted:#9CC4AE; --x-hair:rgba(230,247,236,.22);
+  --mint:#7DE0A6; --dim:#6E9C86; --pale:#DDF3E4; --forest:#0F3D2E;
+  --pill-bg:var(--mint); --pill-fg:#0B2C21; --pill-press:#A6EDC3; --focus:var(--mint);
+  --f-bg:#fff; --f-fg:#0B2C21; --f-bd:#0F3D2E; --f-focus:#0F3D2E; --f-ph:#5F7A6D; --f-ok:#17694C; --f-r:10px;
+}
+.xbar .logo{color:#fff}
+.sb{padding:clamp(24px,4vw,56px) 0 clamp(36px,5vw,72px)}
+.sb h1{font-size:clamp(1.5rem,2.9vw,2.4rem);line-height:1.12;font-weight:700;letter-spacing:-.025em;max-width:24ch}
+.sb-tabs{margin-top:clamp(20px,3vw,36px);display:flex;flex-wrap:wrap;gap:8px}
+.sb-tabs[hidden]{display:none}
+.sb-tabs button{min-height:44px;padding:8px 18px;border:1.5px solid var(--x-hair);border-radius:999px;background:none;color:var(--x-fg);font-weight:600;cursor:pointer;transition:background-color var(--t0) var(--ease),color var(--t0) var(--ease),border-color var(--t0) var(--ease)}
+.sb-tabs button:hover{border-color:var(--mint)}
+.sb-tabs button[aria-selected="true"]{background:var(--x-fg);border-color:var(--x-fg);color:var(--forest)}
+.game{margin-top:clamp(18px,2.4vw,28px)}
+.game[hidden]{display:none}
+.game+.game{padding-top:clamp(18px,2.4vw,28px);border-top:1px solid var(--x-hair)}
+.game h2{font-size:clamp(1.125rem,1.6vw,1.375rem);font-weight:700;letter-spacing:-.01em}
+.game h2 span{margin-left:.5em;font-weight:500;color:var(--x-muted)}
+.g-big{margin-top:.08em;display:flex;align-items:baseline;gap:.12em;font-size:clamp(4rem,16.5vw,15rem);line-height:.92;font-weight:800;letter-spacing:-.055em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.g-from{color:var(--dim)}
+.g-arrow{font-weight:400;font-size:.62em;color:var(--dim);letter-spacing:0;transform:translateY(-.08em)}
+.g-to{color:var(--mint)}
+.g-label{margin-top:.5em;font-size:clamp(1rem,1.5vw,1.25rem);font-weight:600}
+.g-rows{margin-top:clamp(18px,2.4vw,28px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--x-hair)}
+.g-rows div{padding:14px 16px 0 0}
+.g-rows dt{font-size:.875rem;color:var(--x-muted)}
+.g-rows dd{margin-top:2px;font-size:clamp(1.25rem,2.4vw,2rem);font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sb-cta{margin-top:clamp(24px,3.4vw,44px);display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.sb-cta .pill{min-height:56px;padding-inline:30px;font-size:1.0625rem;font-weight:800}
+.sb-cta span{font-size:.9375rem;color:var(--x-muted)}
+
+.method{padding:clamp(32px,5vw,64px) 0;border-top:1px solid var(--x-hair)}
+.method-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(20px,4vw,56px)}
+.method h2{font-size:clamp(1.5rem,2.8vw,2.25rem);line-height:1.08;font-weight:800;letter-spacing:-.03em;max-width:12ch}
+.m-rows{display:grid}
+.m-rows div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--x-hair)}
+.m-rows div:last-child{border-bottom:1px solid var(--x-hair)}
+.m-rows dt{color:var(--x-muted)}
+.m-rows dd{font-weight:700}
+
+/* the ask: the same field turned over, pale ground and forest ink */
+.ask{padding:clamp(40px,6vw,88px) 0;background:var(--pale);color:#0B2C21;--x-muted:#3F5E50;--focus:#0F3D2E;scroll-margin-top:var(--bar-h)}
+.ask-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:clamp(24px,5vw,72px);align-items:start}
+.ask h2{font-size:clamp(2.2rem,5.4vw,4.4rem);line-height:.96;font-weight:800;letter-spacing:-.045em;max-width:9ch}
+.ask-copy p{margin-top:16px;font-size:clamp(1.0625rem,1.5vw,1.25rem);line-height:1.4;max-width:34ch}
+.totals{margin-top:clamp(22px,3vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 24px;max-width:420px;font-size:.875rem;color:var(--x-muted)}
+.totals b{display:block;font-size:1.75rem;line-height:1.1;font-weight:800;letter-spacing:-.03em;color:#0B2C21}
+.ask .form-tile{padding:clamp(20px,2.6vw,30px);border-radius:18px;background:#fff;box-shadow:0 24px 50px -30px rgba(11,44,33,.55)}
+.ask .ct-send{--pill-bg:var(--forest);--pill-fg:#E6F7EC;--pill-press:#0A2B20;border-radius:10px}
+.foot-links a:hover,.foot-links button:hover{color:#fff}
+
+@media (max-width:900px){
+  .method-grid,.ask-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  /* the result takes the width; the baseline steps back above it */
+  .g-big{display:grid;gap:0;font-size:33vw;line-height:.9}
+  .g-from{font-size:.46em;letter-spacing:-.04em}
+  .g-arrow{display:none}
+  .g-rows{grid-template-columns:minmax(0,1fr)}
+  .g-rows div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid var(--x-hair)}
+  .m-rows div{grid-template-columns:minmax(0,1fr);gap:2px}
+  .sb-cta .pill{display:none}   /* the sticky button carries the same call to action on a phone */
+}
+@media (prefers-reduced-motion:no-preference){
+  .game.is-flip .g-big span{animation:flip .45s var(--ease-out) backwards}
+  .game.is-flip .g-to{animation-delay:.12s}
+  @keyframes flip{from{opacity:0;transform:translateY(.18em)}}
+}

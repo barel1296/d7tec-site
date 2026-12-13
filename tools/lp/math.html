@@ -1,0 +1,75 @@
+<!--lp {"kit": "x", "theme": "#2C64B4", "cta": "Send my numbers", "cta_short": "Send my numbers", "title": "Scale Math for Mobile Games: What One ROAS Point Is Worth | D7Tec", "description": "Set your monthly UA spend, CPI and D30 ROAS. The receipt does the arithmetic and you can send it to a D7Tec Growth Lead as it stands."} -->
+<section class="calc" id="top">
+  <div class="wrap calc-grid">
+    <div class="calc-copy">
+      <h1>What is one ROAS point worth at your spend?</h1>
+      <p class="lede">D7Tec scales mobile games on cohort ROAS, from soft launch to profitable scale. Set three numbers, read the receipt, and send it to a Growth Lead as it stands.</p>
+      <div class="knobs" data-calc>
+        <div class="knob">
+          <label for="kSpend">Monthly UA spend</label><output for="kSpend" data-o="spend">$100,000</output>
+          <input type="range" id="kSpend" min="0" max="16" step="1" value="7">
+        </div>
+        <div class="knob">
+          <label for="kCpi">CPI</label><output for="kCpi" data-o="cpi">$2.00</output>
+          <input type="range" id="kCpi" min="0.2" max="10" step="0.05" value="2">
+        </div>
+        <div class="knob">
+          <label for="kRoas">D30 ROAS</label><output for="kRoas" data-o="roas">40%</output>
+          <input type="range" id="kRoas" min="0" max="150" step="1" value="40">
+        </div>
+      </div>
+      <ul class="calc-proof">
+        <li><b>$420M+</b> ad spend managed</li>
+        <li><b>500M+</b> installs acquired</li>
+        <li><b>90+</b> games scaled</li>
+      </ul>
+    </div>
+
+    <div class="receipt">
+      <div class="r-paper">
+        <p class="r-title">Scale math</p>
+        <p class="r-sub">D7Tec, Tel Aviv and Warsaw</p>
+        <dl class="r-lines">
+          <div><dt>Monthly UA spend</dt><dd data-o="spend">$100,000</dd></div>
+          <div><dt>CPI</dt><dd data-o="cpi">$2.00</dd></div>
+          <div><dt>D30 ROAS</dt><dd data-o="roas">40%</dd></div>
+        </dl>
+        <dl class="r-lines r-out">
+          <div><dt>Installs a month</dt><dd data-o="installs">50,000</dd></div>
+          <div><dt>Revenue back by day 30</dt><dd data-o="back">$40,000</dd></div>
+          <div><dt>$0.10 off CPI, installs a month</dt><dd data-o="cpi10">+2,632</dd></div>
+          <div class="r-total"><dt>One more ROAS point, a month</dt><dd data-o="point">$1,000</dd></div>
+        </dl>
+        <p class="r-fine">Arithmetic on your inputs. Not a forecast and not a promise: we make no ROAS promises before we've audited your data.</p>
+        <div class="r-tear" aria-hidden="true"></div>
+        <div class="r-send" id="contact">
+          <h2>Send this receipt to a Growth Lead</h2>
+          <p class="r-note" data-calc-note hidden></p>
+          {{form}}
+          <p class="r-thanks">A Growth Lead replies within 24 hours. No sales pitch.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="moved" id="results">
+  <div class="wrap">
+    <h2>What those numbers did in three games<sup><a href="#fn3" aria-label="Footnote 3">3</a></sup></h2>
+    <ul class="slips">
+      <li>
+        <h3>Loop Lagoon</h3><p class="s-meta">Casual, 14 weeks</p>
+        <dl><div><dt>D30 ROAS</dt><dd>38% → 67%</dd></div><div><dt>CPI</dt><dd>−$0.74</dd></div><div><dt>Monthly spend</dt><dd>$40K → $280K</dd></div></dl>
+      </li>
+      <li>
+        <h3>Iron Fjord</h3><p class="s-meta">Strategy, 16 weeks</p>
+        <dl><div><dt>D30 ROAS</dt><dd>14% → 26%</dd></div><div><dt>CPI</dt><dd>−$1.90</dd></div><div><dt>Monthly spend</dt><dd>$90K → $520K</dd></div></dl>
+      </li>
+      <li>
+        <h3>Saltcrown</h3><p class="s-meta">Strategy, 10 weeks</p>
+        <dl><div><dt>D30 ROAS</dt><dd>19% → 31%</dd></div><div><dt>CPI</dt><dd>−$0.87</dd></div><div><dt>Monthly spend</dt><dd>$60K → $410K</dd></div></dl>
+      </li>
+    </ul>
+    <p class="moved-cta"><a class="pill" href="#contact" data-open-form>Send my numbers</a></p>
+  </div>
+</section>

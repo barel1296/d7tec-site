@@ -25,6 +25,12 @@ The first line of a source file is its settings, as JSON inside a comment:
 
     <!--lp {"title": "...", "description": "...", "tone": "light"} -->
 
+A page with "kit": "x" in its settings gets the second shell instead: it has its own look, so it
+loads assets/css/lpx/kit.css and assets/css/lpx/<name>.css in place of the home page styles, and
+assets/js/lpx.js. Its optional settings are "theme" (browser bar colour), "cta" and "cta_short"
+(the label of the call to action in the bar and on the phone-size sticky button) and "cta_href"
+(where that call to action goes: "#contact" unless the page starts its form somewhere else).
+
 Usage:
     python3 tools/build_lp.py     (tools/build.py runs it too)
 
@@ -99,6 +105,34 @@ SHELL = '''<!doctype html>
 </html>
 '''
 
+MODULES_X = ['lpx', 'site', 'lead', 'consent', 'analytics', 'a11y', 'i18n', 'config']
+HEAD_X = '''<meta name="theme-color" content="{theme}">
+{icons}
+<script src="/assets/js/boot.js"></script>
+<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/lpx/kit.css">
+<link rel="stylesheet" href="/assets/css/lpx/{name}.css">
+{preloads}
+</head>
+<body class="lpx" data-lp="{name}">'''
+BAR_X = '''<header class="xbar">
+  <div class="xbar-in">
+    <a class="logo" href="#top" aria-label="D7Tec, back to top"><svg viewBox="14 13 756 162" aria-hidden="true" focusable="false"><use href="#d7-wordmark"/></svg></a>
+    <a class="pill pill--sm" href="{cta_href}" data-open-form><span class="lbl-full">{cta}</span><span class="lbl-short">{cta_short}</span></a>
+  </div>
+</header>'''
+STICKY_X = '''<a class="pill xsticky" href="{cta_href}" data-open-form>{cta}</a>
+<script type="module" src="/assets/js/lpx.js"></script>'''
+
+
+def shell_x(shell):
+    """The second shell: the same document, with its own styles, bar, sticky button and script."""
+    head, rest = shell.split('<meta name="theme-color"', 1)
+    rest = rest.split('<body data-lp="{name}">', 1)[1]
+    bar_from, bar_to = rest.index('<header class="localbar'), rest.index('</header>') + len('</header>')
+    rest = rest[:bar_from] + BAR_X + rest[bar_to:]
+    return head + HEAD_X + rest.replace('<script type="module" src="/assets/js/lp.js"></script>', STICKY_X)
+
 
 def block(src, mark, nth=1):
     """The element whose opening line holds `mark`, through its closing tag at the same indentation."""
@@ -147,7 +181,8 @@ def main():
     sprite = block(home, '<svg width="0" height="0"')
     form = block(home, 'class="form-tile"')
     home_footer = block(home, '<footer class="foot"')
-    preloads = '\n'.join('<link rel="modulepreload" href="/assets/js/%s.js">' % m for m in MODULES)
+    preload = lambda mods: '\n'.join('<link rel="modulepreload" href="/assets/js/%s.js">' % m for m in mods)
+    preloads, shell_two = preload(MODULES), shell_x(SHELL)
 
     def token(m):
         if m.group(1) == 'form':
@@ -169,9 +204,14 @@ def main():
         if 'id="top"' not in body or 'id="contact"' not in body or body.count('<h1') != 1:
             raise SystemExit('build_lp: %s needs id="top", id="contact" and exactly one <h1>' % f.name)
         name = f.stem
-        page = SHELL.format(
-            csp=csp, icons=icons, sprite=sprite, preloads=preloads, body=body, footer=footer, name=name, site=SITE,
-            url='%s/lp/%s/' % (SITE, name), tone=meta.get('tone', 'light'),
+        kit_x = meta.get('kit') == 'x'
+        if kit_x and not (ROOT / 'assets' / 'css' / 'lpx' / (name + '.css')).exists():
+            raise SystemExit('build_lp: %s uses kit "x" but assets/css/lpx/%s.css is missing' % (f.name, name))
+        page = (shell_two if kit_x else SHELL).format(
+            csp=csp, icons=icons, sprite=sprite, preloads=preload(MODULES_X) if kit_x else preloads, body=body,
+            footer=footer, name=name, site=SITE, url='%s/lp/%s/' % (SITE, name), tone=meta.get('tone', 'light'),
+            theme=html.escape(meta.get('theme', '#FFFFFF')), cta=html.escape(meta.get('cta', 'Talk to a Growth Lead')),
+            cta_short=html.escape(meta.get('cta_short', 'Talk to us')), cta_href=html.escape(meta.get('cta_href', '#contact')),
             title=html.escape(meta['title'], quote=True), description=html.escape(meta['description'], quote=True))
         dest = OUT / name / 'index.html'
         dest.parent.mkdir(parents=True, exist_ok=True)

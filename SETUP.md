@@ -157,6 +157,23 @@ lead form, the footer and the blocks a page pulls in with `{{home:...}}` tokens 
 `index.html`, so rebuild after any change to the home page. The form logic is `assets/js/lead.js`,
 shared with the home page. To add a page, add a file to `tools/lp/` and rebuild.
 
+**Second set: five pages with their own look.** These five answer the same ad promises with a
+different design each and one extra way into the form. They are built by the same script from a
+source file that sets `"kit": "x"`, and they load `assets/css/lpx/kit.css` (bar, form, footer),
+`assets/css/lpx/<name>.css` (the page's own look) and `assets/js/lpx.js` instead of the home page styles.
+
+| Final URL | Ad headline it answers | The page, and its way into the form |
+|---|---|---|
+| `https://www.d7tec.com/lp/letter/` | Talk to a Mobile Game Growth Lead | A letter from the Growth Leads; the form is the reader's reply, a sentence with three blanks |
+| `https://www.d7tec.com/lp/math/` | From Soft Launch to Profitable Scale | Three sliders (spend, CPI, D30 ROAS) and a receipt; the numbers are sent with the lead as `note` |
+| `https://www.d7tec.com/lp/levels/` | From Soft Launch to Profitable Scale | The four stages as a level select; tapping a level is step one of a three-step form |
+| `https://www.d7tec.com/lp/proof/` | $420M+ Ad Spend, 90+ Games Scaled | One case study at a time at poster size, then how it was measured |
+| `https://www.d7tec.com/lp/answers/` | Your Accounts & Data. No Media Markup | Five questions and answers set as a conversation; the stage is picked with buttons |
+
+Two events exist only on these pages: `calc_use` (first slider move on `/lp/math/`) and `case_select`
+(a case study tab on `/lp/proof/`, with `case_name`). A lead from `/lp/math/` carries a `note` line
+with the three numbers once the visitor has moved a slider; no other page sends a note.
+
 **Keyword map** (starting point; validate volumes and CPCs in Keyword Planner before spending):
 
 | Ad group | Landing URL | Seed keywords (phrase / exact) |
