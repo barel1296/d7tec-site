@@ -69,7 +69,8 @@ and the event name is mirrored to Clarity. Add `?debug_tracking=1` to the URL to
 | `lead_draft_restored` | A saved draft was put back | none |
 | `a11y_menu_open`, `a11y_change` | Accessibility menu | `feature`, `state` |
 
-Every event also carries `lp_variant` when a `?focus=` headline variant is active (section 5).
+Every event also carries `lp_variant` when a `?focus=` headline variant is active or the visit is on a
+campaign landing page under `/lp/` (section 5).
 
 After the first data arrives, in GA4:
 
@@ -89,7 +90,8 @@ After the first data arrives, in GA4:
 Dashboard: "D7Tec Website Dashboard" in Data Studio (formerly Looker Studio), owned by the Pop Media
 Google account and private until shared from its Share button:
 <https://datastudio.google.com/reporting/0cfcdee8-4a52-4b97-8836-8a169548a344>. Seven pages, all on the
-GA4 property:
+GA4 property. The report's default date range is the last 28 days including today (File → Report
+settings), so a campaign shows on the day it starts:
 
 - Overview: users, sessions, views, key events, source, country, device, language.
 - Lead funnel: form opens to confirmed leads, errors by field, blocked or failed sends, open trigger.
@@ -135,6 +137,25 @@ Only these keys work; anything else shows the default page.
 | `https://www.d7tec.com/?focus=aso` | ASO for mobile games. |
 | `https://www.d7tec.com/?focus=softlaunch` | Soft launch your mobile game. |
 | `https://www.d7tec.com/?focus=launch` | Launch your mobile game. |
+
+**Campaign landing pages.** Five standalone pages under `/lp/`, one for each promise in the Demand Gen
+ad copy (the ad rotates five headlines). Each page has one call to action, the lead form, and no site
+navigation. They are English only, carry `noindex` and are not in the sitemap. Every event from a page
+carries `lp_variant = lp_<name>`, so the pages can be compared in GA4 by page path or by `lp_variant`.
+
+| Final URL | Ad headline it answers | First screen |
+|---|---|---|
+| `https://www.d7tec.com/lp/scale/` | We Scale Mobile Games | The UA control room on a phone |
+| `https://www.d7tec.com/lp/results/` | $420M+ Ad Spend, 90+ Games Scaled | The three case studies |
+| `https://www.d7tec.com/lp/soft-launch/` | From Soft Launch to Profitable Scale | The four stages; a stage link selects that stage in the form |
+| `https://www.d7tec.com/lp/ownership/` | Your Accounts & Data. No Media Markup | The ownership table and the squad |
+| `https://www.d7tec.com/lp/growth-lead/` | Talk to a Mobile Game Growth Lead | The lead form itself |
+
+The body of each page is `tools/lp/<name>.html`. `python3 tools/build.py` (or `python3 tools/build_lp.py`
+on its own) writes `lp/<name>/index.html`; do not edit those by hand. The Content-Security-Policy, the
+lead form, the footer and the blocks a page pulls in with `{{home:...}}` tokens are copied from
+`index.html`, so rebuild after any change to the home page. The form logic is `assets/js/lead.js`,
+shared with the home page. To add a page, add a file to `tools/lp/` and rebuild.
 
 **Keyword map** (starting point; validate volumes and CPCs in Keyword Planner before spending):
 

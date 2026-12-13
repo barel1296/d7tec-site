@@ -9,6 +9,8 @@ i18n/<lang>.json and writes the translated pages to /<lang>/, plus:
   sitemap.xml                every page in every language, with hreflang alternates
   i18n/source.json           the list of English strings to translate (for translators)
 
+It then runs tools/build_lp.py, which builds the campaign landing pages in /lp/ (English only).
+
 It also refreshes two generated blocks inside the English pages (between the <!--i18n:head--> and
 <!--i18n:switch--> markers): canonical / hreflang tags and the language switcher.
 
@@ -36,7 +38,7 @@ LANGS = {            # code: (name shown in the switcher, og:locale)
     'de': ('Deutsch', 'de_DE'),
     'es': ('Español', 'es_ES'),
 }
-JS_FILES = ['main.js', 'consent.js', 'a11y.js', 'site.js']
+JS_FILES = ['main.js', 'lead.js', 'consent.js', 'a11y.js', 'site.js']
 
 VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr'}
 BLOCK = {'address', 'article', 'aside', 'blockquote', 'details', 'div', 'dl', 'dd', 'dt', 'fieldset', 'figure',
@@ -369,6 +371,8 @@ def main():
     rows.append('</urlset>')
     (ROOT / 'sitemap.xml').write_text('\n'.join(rows) + '\n', encoding='utf-8')
     print('source: %d strings in i18n/source.json · sitemap: %d urls' % (total, len(PAGES) * len(built)))
+    import build_lp          # campaign landing pages (/lp/) reuse blocks of the English home page written above
+    build_lp.main()
     if strict and problems:
         raise SystemExit(1)
 

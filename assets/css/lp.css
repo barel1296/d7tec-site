@@ -1,0 +1,53 @@
+/* ============ D7Tec · campaign landing pages (/lp/) ============
+   Loaded after site.css and home.css: the pages are built from the home page's own pieces
+   (device, ledger, tiles, cases, form), so this file only adds what a landing page needs:
+   a bar with one action, a text-only hero, a hero on black and a form-first hero. */
+
+/* the bar: wordmark and one pill, nothing else to click */
+.lpbar .logo{color:inherit}
+/* on a black chapter the bar is solid: at the top of a page it sits above the hero, with the white body behind it */
+.lpbar[data-tone="black"]{background:#000}
+
+/* a headline set in lines chosen by hand */
+.ln{display:block}
+
+/* text-only hero: the words carry the first screen, the content starts right under it */
+.lp-text{padding-bottom:clamp(48px,6vw,88px)}
+.lp-text h1{max-width:16ch}
+.lp-text .sub{max-width:34ch}
+
+/* hero that opens a chapter (fog or black): headline, one action, then the proof in the same block */
+.lp-top{padding-top:clamp(48px,5.4vw,80px)}
+.lp-top .head{margin-bottom:clamp(40px,5vw,72px)}
+.lp-top .sub{max-width:36ch}
+.lp-after{margin-top:clamp(12px,1.4vw,20px)}
+
+/* form-first hero: the form is the first screen, the next steps sit beside it */
+.lp-lead{padding-block:clamp(36px,4.6vw,72px) clamp(64px,8vw,112px)}
+.lp-lead .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"copy form" "steps form";align-items:start;gap:clamp(24px,3vw,40px) clamp(32px,6vw,96px)}
+.lp-lead-copy{grid-area:copy;align-self:end}
+.lp-lead h1{margin:0;max-width:11ch;font-size:clamp(2.5rem,1.5rem + 3.6vw,4.75rem)}
+.lp-lead .sub{margin-inline:0;max-width:28ch;text-wrap:pretty}
+.lp-lead .form-tile{grid-area:form;align-self:center;width:100%;max-width:none;margin:0}
+.lp-steps{grid-area:steps;counter-reset:step;max-width:30rem}
+.lp-steps li{counter-increment:step;display:grid;grid-template-columns:2.4em minmax(0,1fr);padding:14px 0;border-top:1px solid var(--hair);line-height:1.35}
+.lp-steps li::before{content:counter(step);font-weight:600;color:var(--text2)}
+.lp-steps b{display:block;font-weight:600}
+.lp-steps span{display:block;margin-top:2px;color:var(--text2)}
+@media (max-width:900px){
+  .lp-lead .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"copy" "form" "steps"}
+  .lp-lead h1,.lp-lead .sub{max-width:none}
+  .lp-steps{max-width:none}
+}
+
+/* a list of "Where we buy" on its own, under a heading */
+.lp-buy{margin-top:clamp(44px,5.6vw,80px)}
+
+/* stage rows with no pinned story around them */
+.lp-stages{padding-top:0}
+.lp-stages .stages{margin-top:0}
+
+/* the form is the point of this page, so it is painted at once: only the line under the headline moves */
+@media (prefers-reduced-motion:no-preference){
+  .lp-lead .sub{animation:rise-in var(--t2) var(--ease-out) .14s backwards}
+}
