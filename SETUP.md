@@ -61,10 +61,12 @@ and the event name is mirrored to Clarity. Add `?debug_tracking=1` to the URL to
 | `footer_click` | Footer link | `link_text` |
 | `lead_form_open` | The form is first reached: scrolled into view, or opened from a button | `trigger` (`scroll`, `cta`, `stage`, `package`, `draft_restored`) |
 | `lead_form_start` | First focus in a field | none |
-| `lead_form_error` | Validation stops a send | `field` |
+| `lead_form_error` | Validation stops a send | `field` (`email_disposable`: a throwaway inbox was entered) |
 | `lead_form_blocked` | A bot check stops a send | `reason` |
 | `lead_form_submit` | A valid form starts sending | `stage`, `package` |
-| **`generate_lead`** | Web3Forms confirms delivery | `lead_id`, `form_id`, `stage`, `package`, `value`, `currency` |
+| **`generate_lead`** | Web3Forms confirms delivery of a lead with nothing against it | `lead_id`, `form_id`, `stage`, `package`, `value`, `currency` |
+| `lead_form_suspect` | Web3Forms confirms delivery, but the lead is held back from conversions | `reason`, `stage` |
+| `lead_form_duplicate` | The same email and game were already sent from this device in the last 24 hours; nothing is sent | `stage` |
 | `lead_form_fail` | Delivery failed | `reason` |
 | `lead_draft_restored` | A saved draft was put back | none |
 | `a11y_menu_open`, `a11y_change` | Accessibility menu | `feature`, `state` |
@@ -111,9 +113,24 @@ Each event table filters on the event name, so a new event needs its own table o
 
 Conversion after a form is sent: `generate_lead` (GA4) plus a Google Ads `conversion` event with
 `transaction_id = lead_id` (deduplication) and the hashed email for enhanced conversions. The Ads
-event fires on every sent lead; without marketing consent it goes out as a cookieless ping with no
+event fires on every sent lead that counts (see below); without marketing consent it goes out as a cookieless ping with no
 `transaction_id` and no email, which Google can only use for modelling. The same `lead_id` is in the lead email, so offline
 conversions (qualified lead, signed client) can be imported later against it.
+
+**Lead quality checks (`assets/js/lead.js`).** All of them run in the browser, so they stop mistakes
+and casual junk, not a determined sender.
+- A throwaway inbox (the `DISPOSABLE` list) is refused with a message asking for a work email. Free
+  mail such as Gmail is accepted.
+- The same email and game from the same device within 24 hours is answered with "we already have
+  your message" and is not sent again. Three sends an hour per device is still the ceiling.
+- A delivered lead with a sign against it is emailed with a `review` line naming the sign, and fires
+  `lead_form_suspect` instead of `generate_lead` and the Google Ads conversion. The signs:
+  `repeat_device` (this device already sent a lead in the last 24 hours), `placeholder_email`
+  (`test@…`, `…@example.com`), `own_team` (a d7tec.com address), `link_not_a_game` (the link is this
+  site or a placeholder) and `test_host` (the page runs on localhost).
+- Not in place: a CAPTCHA. Cloudflare Turnstile only helps when the token is checked on a server.
+  Web3Forms lists that check under its Pro features, and it needs the Turnstile hosts added to the
+  Content-Security-Policy of every page.
 
 ## 4. Lead form
 

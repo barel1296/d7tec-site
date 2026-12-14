@@ -11,6 +11,57 @@ const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
 /* replay a one-shot CSS animation that hangs on a class */
 const replay = (el, cls) => { el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); };
 
+/* Throwaway inboxes: a reply sent there is never read, so the form asks for another address.
+   Only services that exist to hand out temporary addresses are listed; aliases and free mail are not. */
+const DISPOSABLE = new Set(('mailinator.com mailinator.net mailinator2.com mailinater.com notmailinator.com binkmail.com ' +
+  'bobmail.info chammy.info devnullmail.com letthemeatspam.com reallymymail.com safetypost.de sendspamhere.com ' +
+  'sogetthis.com spamherelots.com spamhereplease.com spamthisplease.com suremail.info thisisnotmyrealemail.com ' +
+  'tradermail.info veryrealemail.com zippymail.info guerrillamail.com guerrillamail.net guerrillamail.org ' +
+  'guerrillamail.biz guerrillamail.de guerrillamail.info guerrillamailblock.com sharklasers.com grr.la pokemail.net ' +
+  'spam4.me 10minutemail.com 10minutemail.net 10minemail.com 20minutemail.com minuteinbox.com tempmail.com ' +
+  'tempmail.net tempmail.dev tempmail.plus temp-mail.org temp-mail.io tempmailo.com tempmailaddress.com tempail.com ' +
+  'tempr.email tempinbox.com tempemail.net tempemail.co tmpmail.org tmpmail.net mail-temp.com mailtemp.info ' +
+  'mytemp.email yopmail.com yopmail.fr yopmail.net cool.fr.nf jetable.fr.nf courriel.fr.nf moncourrier.fr.nf ' +
+  'monemail.fr.nf monmail.fr.nf nospam.ze.tc nomail.xl.cx mega.zik.dj speed.1s.fr trashmail.com trashmail.de ' +
+  'trashmail.net trashmail.me trashmail.io trash-mail.com mytrashmail.com easytrashmail.com getnada.com nada.email ' +
+  'maildrop.cc mailnesia.com mailcatch.com mintemail.com dispostable.com discard.email discardmail.com discardmail.de ' +
+  'throwawaymail.com throwaway.email fakeinbox.com fakemailgenerator.com fakemail.net emailfake.com email-fake.com ' +
+  'generator.email emailondeck.com mohmal.com moakt.com moakt.cc mailsac.com inboxkitten.com burnermail.io ' +
+  'harakirimail.com incognitomail.com incognitomail.org anonbox.net anonymbox.com deadaddress.com dropmail.me ' +
+  'filzmail.com getairmail.com jetable.org jetable.com kurzepost.de mailexpire.com mailforspam.com mailnull.com ' +
+  'mailzilla.com meltmail.com spamavert.com spambog.com spambox.us spamfree24.org spaml.com spamspot.com spam.la ' +
+  'armyspy.com cuvox.de dayrep.com einrot.com fleckens.hu gustr.com jourrapide.com rhyta.com superrito.com ' +
+  'teleworm.us 1secmail.com 1secmail.net 1secmail.org emltmp.com mailpoof.com mail7.io').split(' '));
+const emailDomain = v => v.slice(v.lastIndexOf('@') + 1).toLowerCase();
+/* a listed domain or any subdomain of one */
+export const isDisposable = v => emailDomain(v).split('.').some((_, i, parts) => i < parts.length - 1 && DISPOSABLE.has(parts.slice(i).join('.')));
+
+/* Signs that a delivered lead should not count as a conversion. The lead is still emailed, marked
+   for review; only the GA4 key event and the Google Ads conversion are held back, so a test or a
+   repeat does not teach the campaign. Free mail is not a sign: plenty of small studios use it. */
+const PLACEHOLDER_LOCAL = /^(test(ing|er)?\d*|asdf+|qwerty\w*|fake|spam|null|none|noemail|no-?reply|abc|a{3,}|x{3,}|123+)$/;
+const PLACEHOLDER_DOMAIN = /^(example\.(com|org|net)|test\.com|localhost)$/;
+const NOT_A_GAME = /^(d7tec\.com|example\.(com|org|net)|test\.com|localhost|google\.com)$/;
+const linkHost = v => { try { return new URL(/^https?:\/\//i.test(v) ? v : 'https://' + v).hostname.toLowerCase().replace(/^www\./, ''); } catch (e) { return ''; } };
+export function leadFlags(email, link, sentBefore) {
+  const local = email.slice(0, email.lastIndexOf('@')).toLowerCase(), domain = emailDomain(email), flags = [];
+  if (sentBefore) flags.push('repeat_device');
+  if (PLACEHOLDER_LOCAL.test(local) || PLACEHOLDER_DOMAIN.test(domain)) flags.push('placeholder_email');
+  if (domain === 'd7tec.com' || domain.endsWith('.d7tec.com')) flags.push('own_team');
+  if (link && NOT_A_GAME.test(linkHost(link))) flags.push('link_not_a_game');
+  if (/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) flags.push('test_host');
+  return flags;
+}
+/* what was sent from this device is remembered as a short hash, never as the address itself */
+export function fingerprint(email, link) {
+  let where = '';
+  try { const u = new URL(/^https?:\/\//i.test(link) ? link : 'https://' + link); where = link ? u.hostname.replace(/^www\./, '') + u.pathname.replace(/\/+$/, '') + u.search : ''; } catch (e) { where = link; }
+  const s = (email + '|' + where).toLowerCase();
+  let h = 0x811c9dc5;
+  for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 0x01000193);
+  return (h >>> 0).toString(36);
+}
+
 /* presetStage: a stage to select when the visitor has not picked one (PPC headline variants) */
 export function initLeadForm({ stage: presetStage = '' } = {}) {
   if (!$('#ctForm')) return;
@@ -135,6 +186,7 @@ export function initLeadForm({ stage: presetStage = '' } = {}) {
     offerBooking(false);
     const fail = (input, field, text) => { mark(input, true); say(text, 'err'); input.focus(); track('lead_form_error', { field }); };
     if (!emailOK(em)) return fail(ctEmail, 'email', t('Add your work email so a Growth Lead can reply.'));
+    if (isDisposable(em)) return fail(ctEmail, 'email_disposable', t('That looks like a temporary inbox. Use your work email so a Growth Lead can reply.'));
     if (!ln && !linkOptional()) return fail(ctLink, 'game_link', t('Add a link to your game. Not in a store yet? Pick Pre-launch as the stage.'));
     if (ln && !linkOK(ln)) return fail(ctLink, 'game_link', t('Add a link to your game: App Store, Google Play or a test build.'));
     if (!stage) return fail(ctStage, 'stage', t('Pick the stage your game is in.'));
@@ -145,8 +197,13 @@ export function initLeadForm({ stage: presetStage = '' } = {}) {
     if (trap) { track('lead_form_blocked', { reason: navigator.webdriver ? 'automation' : 'honeypot' }); say(okText, 'ok'); return; }
     /* soft signals: filled faster than a person can, or without touching the form. Ask for one more press. */
     if (performance.now() - openedAt < 2500 || human < 2) { track('lead_form_blocked', { reason: 'too_fast' }); say(t('That was quick. Give it a second and press send again.')); return; }
-    const recent = (store.get(SENT_KEY) || []).filter(ts => Date.now() - ts < 36e5);
-    if (recent.length >= 3) { say(t('We already have your message. A Growth Lead will reply within 24 hours.'), 'ok'); offerBooking(true, stage); return; }
+    /* what this device sent in the last day: [{ ts, fp }] (older installs stored bare timestamps) */
+    const sent = (store.get(SENT_KEY) || []).map(x => (typeof x === 'number' ? { ts: x } : x)).filter(x => x && Date.now() - x.ts < 864e5);
+    const fp = fingerprint(em, ln), already = t('We already have your message. A Growth Lead will reply within 24 hours.');
+    /* the same email and game again: it is already in the inbox, so nothing is sent or counted twice */
+    if (sent.some(x => x.fp === fp)) { track('lead_form_duplicate', { stage }); say(already, 'ok'); offerBooking(true, stage); return; }
+    if (sent.filter(x => Date.now() - x.ts < 36e5).length >= 3) { say(already, 'ok'); offerBooking(true, stage); return; }
+    const flags = leadFlags(em, ln, sent.length > 0);
 
     const btn = $('.ct-send', form);
     if (!/^[0-9a-f-]{36}$/i.test(CONFIG.web3formsKey)) { say(t('Sending is being connected right now. Please try again shortly.'), 'err'); track('lead_form_fail', { reason: 'not_configured' }); return; }
@@ -169,14 +226,16 @@ export function initLeadForm({ stage: presetStage = '' } = {}) {
           language: LANG,
           page: location.origin + location.pathname,
           botcheck: false
-        }, note ? { note } : null, getAttribution()))
+        }, note ? { note } : null, flags.length ? { review: flags.join(', ') } : null, getAttribution()))
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok || data.success === false) throw new Error('send failed');
       say(okText, 'ok');
       offerBooking(true, stage);
-      trackLead({ leadId, stage, pack, email: em });
-      store.set(SENT_KEY, recent.concat(Date.now()));
+      /* the conversion: only for a lead with nothing against it (see leadFlags) */
+      if (flags.length) track('lead_form_suspect', { reason: flags.join(','), stage });
+      else trackLead({ leadId, stage, pack, email: em });
+      store.set(SENT_KEY, sent.concat({ ts: Date.now(), fp }));
       clearDraft(); form.reset(); syncLink(); setPack('');
       $$('.field', form).forEach(f => f.classList.remove('good', 'bad'));
     } catch (err) {
